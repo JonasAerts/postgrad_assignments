@@ -1,0 +1,2448 @@
+customer_id,signup_date,region,age,acquisition_channel,plan,monthly_price,discount_code_used,newsletter_opt_in,support_tickets,satisfaction_score,churned,churn_date
+C12222,2024-11-22,Antwerpen,54.0,Organic,Discovery,"19,99",N,Yes,0,8.0,No,
+C11228,2023-09-21,Antwerpen,35.0,Instagram,Classic,23.99,Y,Yes,2,,No,
+C11159,2023-01-02,Oost-Vlaanderen,40.0,Referral,Classic,"23,99",Yes,No,1,7.0,No,
+C11957,2024-03-11,Liège,32.0,Facebook Ads,Premium,35.99,yes,Yes,1,8.0,Yes,2025-06-14
+C10879,2024-02-07,LIMBURG,50.0,Referral,Discovery,"19,99",No,No,1,7.0,Yes,2025-08-13
+C11786,2025-09-15,Brussels,999.0,Facebook Ads,Classic,29.99,no,Yes,1,,Yes,2026-07-01
+C11477,2025-06-06,Oost-Vlaanderen,40.0,Facebook Ads,Classic,23.99,Yes,Yes,0,,Yes,2025-10-30
+C10668,2023-03-25,Liège,41.0,Organic,Classic,29.99,N,Yes,1,5.0,Yes,2026-07-02
+C11050,2025-05-07,Henegouwen,28.0,Google Ads,Classic,29.99,N,Yes,2,5.0,Yes,2025-09-03
+C12081,2023-03-28,Brussels,50.0,Facebook Ads,Classic,29.99 EUR,No,Yes,2,7.0,Yes,2024-04-18
+C10237,2025-09-28,Brussels,47.0,Instagram,Premium,35.99,Yes,Yes,0,8.0,No,
+C11598,2025-12-06,Liège,52.0,Referral,Premium,€ 35.99,Yes,Yes,3,,Yes,2026-03-01
+C10422,2023-09-26,East Flanders,35.0,Facebook Ads,Classic,23.99,Yes,No,0,9.0,Yes,2023-12-07
+C12087,2025-05-05,Limburg,20.0,Instagram,Premium,"€44,99",No,Yes,3,,Yes,2026-03-27
+C11666,26/04/2025,West-Vlaanderen,41.0,Influencer,Classic,29.99,N,Yes,0,,Yes,2026-06-08
+C12016,26/02/2026,Limburg,46.0,Instagram,Discovery,15.99,Yes,Yes,2,7.0,No,
+C12273,01/10/2025,Oost-Vlaanderen,53.0,Google Ads,Premium,"44,99",FALSE,Yes,1,,No,
+C11113,2025-05-19,West Flanders,29.0,Organic,Premium,"€44,99",No,No,2,8.0,No,
+C10416,02/10/2024,BXL,25.0,Organic,Classic,29.99,No,No,0,7.0,No,
+C10507,2023-10-26,Hainaut,43.0,,Discovery,"15,99",Yes,Yes,0,6.0,Yes,2026-06-13
+C11258,2023-11-01,West-Vlaanderen,34.0,Organic,Discovery,"€19,99",N,No,3,7.0,No,
+C12230,2023-12-09,Limburg,23.0,google ads,Discovery,"€19,99",no,No,0,,Yes,2025-05-01
+C11915,2025-10-19,West Vlaanderen,40.0,Facebook Ads,Classic,"€29,99",N,No,1,,Yes,2026-06-14
+C10111,07/01/2024,Antwerpen,31.0,Facebook Ads,Classic,"29,99",No,Yes,0,,No,
+C10800,2025-11-27,Hainaut,27.0,Facebook Ads,Classic,"€23,99",yes,Yes,2,4.0,Yes,2025-12-20
+C11383,15/01/2026,West-Vlaanderen,39.0,Instagram,Discovery,19.99,no,Yes,2,6.0,No,
+C12110,26/04/2025,brussels,28.0,Instagram,Discovery,19.99,No,No,1,7.0,No,
+C10610,2026-04-09,Liège,33.0,Facebook Ads,Discovery,19.99 EUR,No,Yes,1,8.0,Yes,2026-08-25
+C12275,25/12/2024,Antwerpen,21.0,Organic,Classic,23.99,1,No,1,8.0,No,
+C12036,2024-06-25,Antwerpen,48.0,Instagram,Classic,23.99,Yes,Yes,1,9.0,No,
+C10093,2023-10-29,hainaut ,38.0,Influencer,Classic,29.99,no,Yes,4,,Yes,2026-02-08
+C12260,08/11/2025,Brussels,24.0,Organic,Discovery,19.99,No,No,0,8.0,No,
+C11720,2025-11-13,Namen,48.0,Facebook Ads,Premium,44.99,N,Yes,4,,Yes,2026-04-20
+C10056,2026-05-19,Limburg,19.0,Influencer,Classic,"29,99",no,Yes,0,8.0,Yes,2026-09-22
+C11200,21/10/2025,LIMBURG,39.0,Organic,Premium,"€44,99",FALSE,Yes,0,,No,
+C10461,2025-01-13,Liège,35.0,Google Ads,Discovery,"19,99",N,Yes,0,6.0,Yes,2026-06-01
+C11811,2024-11-24,Brabant wallon,36.0,Referral,Premium,44.99,No,Yes,0,7.0,No,
+C11858,2026-05-27,Vlaams-Brabant,40.0,Influencer,Discovery,19.99,FALSE,Yes,1,4.0,No,
+C11871,2023-01-18,Oost-Vlaanderen,49.0,Instagram,Classic,"€29,99",No,No,0,9.0,No,
+C10781,2026-05-21,Brussels,30.0,Influencer,Classic,"€23,99",yes,No,1,,No,
+C11561,2024-02-01,Brabant wallon,37.0,Google Ads,Classic,29.99,0,Yes,1,8.0,No,
+C11894,2023-03-08,Namur,35.0,Instagram,Discovery,19.99,No,Yes,0,8.0,Yes,2025-06-02
+C11662,2024-07-03,Antwerpen,38.0,Google Ads,Classic,,Yes,Yes,1,7.0,Yes,2025-08-11
+C10733,2023-06-14,Liège,49.0,Influencer,Classic,"23,99",TRUE,No,1,,Yes,2024-06-21
+C10173,2024-11-07,Brussels,38.0,Google Ads,Classic,,Yes,Yes,3,6.0,Yes,2025-12-15
+C11286,10/06/2025,Henegouwen,24.0,INSTAGRAM,Discovery,19.99,No,No,1,4.0,Yes,2026-01-06
+C10952,28/05/2023,Waals-Brabant,49.0, Facebook Ads,Discovery,19.99 EUR,0,Yes,1,7.0,Yes,2025-06-01
+C10817,2023-08-13,Brabant wallon,45.0,Organic,Classic,"29,99",0,Yes,0,6.0,No,
+C11723,2026-01-07,Oost-Vlaanderen,22.0,Referral,Discovery,19.99,no,Yes,2,,No,
+C11551,2025-10-09,Brussels,29.0,,Classic,"€29,99",No,No,3,10.0,Yes,2026-03-06
+C10787,29/03/2024,Liège,52.0,Google Ads,Classic,€ 29.99,no,Yes,2,,No,
+C12386,2026-06-27,Antw.,18.0,Google Ads,Premium,35.99,TRUE,No,0,,No,
+C10044,2025-03-13,Brussels,57.0,Google Ads,Classic,"29,99",No,Yes,1,6.0,No,
+C12280,2025-12-31,Brussels,23.0,Facebook Ads,Classic,"23,99",Yes,No,0,8.0,No,
+C10324,2024-03-13,Liege,38.0,Facebook Ads,Discovery,19.99,No,No,1,,Yes,2026-03-30
+C12014,18/06/2026,Hainaut,19.0,Google Ads,Classic,23.99,1,Yes,5,5.0,Yes,2026-07-05
+C11225,2025-02-14,Henegouwen,30.0,Facebook Ads,Classic,"€29,99",No,Yes,4,4.0,Yes,2026-08-26
+C11783,05/07/2025,BXL,,Google Ads,Discovery,"€19,99",0,No,0,7.0,No,
+C11360,2026-05-24,Liège,38.0,Organic,Premium,44.99,No,Yes,2,,No,
+C12026,2025-11-05,Liege,38.0,referral,Discovery,19.99,0,Yes,3,5.0,Yes,2026-08-13
+C10979,17/01/2023,Antwerpen,25.0,Organic,Discovery,19.99,No,No,0,6.0,Yes,2023-03-08
+C10246,02/05/2024,Antwerpen,36.0,Organic,Premium,"€44,99",N,No,2,6.0,No,
+C10647,2023-02-14,West-Vlaanderen,35.0,Instagram,Discovery,19.99,No,No,1,6.0,No,
+C11055,19/05/2023,ANTWERPEN,27.0,Facebook Ads,Classic,29.99,0,Yes,1,,No,
+C11488,2026-06-12,West-Vlaanderen,,Referral,Classic,29.99,N,No,1,8.0,No,
+C11944,2026-05-24,Antwerpen,48.0,Instagram,Premium,"€44,99",No,Yes,0,,No,
+C10179,06/03/2023,Limburg,40.0,Facebook_Ads,Premium,"35,99",Yes,No,1,6.0,Yes,2024-02-23
+C11455,2025-10-12,Brabant wallon,46.0,Instagram,Classic,29.99,no,No,1,5.0,No,
+C11691,2024-10-24,West-Vlaanderen,18.0,Facebook Ads,Discovery,19.99,N,Yes,0,6.0,No,
+C10654,2026-03-13,Oost-Vlaanderen,35.0,Referral,Classic,29.99,no,No,0,7.0,No,
+C11791,16/01/2026,Oost-Vlaanderen,39.0,Influencer,Premium,44.99,FALSE,Yes,1,3.0,No,
+C11933,24/11/2024,Antwerpen,41.0,Organic,Classic,"23,99",Y,No,1,7.0,No,
+C11788,02/12/2025,East Flanders,34.0, Facebook Ads,Premium,35.99 EUR,Y,Yes,1,,No,
+C10252,2023-08-07,Antwerpen,25.0,Instagram,Classic,29.99,N,Yes,0,6.0,No,
+C11858,2026-05-27,Vlaams-Brabant,40.0,Influencer,Discovery,19.99,FALSE,Yes,1,4.0,No,
+C10296,2025-06-18,Flemish Brabant,41.0,Influencer,Classic,"23,99",Yes,Yes,0,,No,
+C10637,2025-05-20,Antwerpen,44.0,Facebook Ads,Discovery,19.99,0,No,1,7.0,Yes,2026-04-28
+C11295,26/07/2023,hainaut ,27.0,GOOGLE ADS,Premium,"€44,99",no,No,0,8.0,Yes,2025-08-13
+C10188,2023-02-13,Brussel,54.0,Influencer,Discovery,15.99,1,Yes,0,8.0,Yes,2025-08-03
+C11888,2024-10-13,Oost-Vlaanderen,23.0,Organic,Discovery,"€19,99",No,Yes,1,8.0,No,
+C11624,13/03/2024,Luik,32.0,Google Ads,Discovery,19.99,No,Yes,1,8.0,Yes,2024-09-05
+C10361,2025-04-21,West Vlaanderen,47.0,Influencer,Classic,"23,99",Yes,Yes,2,70.0,Yes,2026-09-16
+C11594,05/12/2024,Brussel,39.0,Organic,Discovery,15.99,1,No,1,9.0,Yes,2025-02-14
+C10883,2023-01-27,,,Organic,Classic,23.99,Yes,Yes,0,7.0,No,
+C11196,2025-02-09,Namur,32.0,Influencer,Premium,"35,99",Yes,No,2,6.0,Yes,2026-02-14
+C11170,2024-04-04,Limburg,43.0,Influencer,Classic,"€23,99",1,Yes,1,6.0,Yes,2024-11-17
+C10218,07/01/2024,Hainaut,37.0,Google Ads,Classic,29.99,No,No,1,,No,
+C11467,2024-02-14,Liège,53.0,Referral,Discovery,19.99 EUR,No,No,0,9.0,Yes,2024-10-27
+C12351,2026-03-04,Brussels,, Influencer,Premium,"€35,99",Yes,Yes,1,7.0,No,
+C10940,09/07/2023,Oost-Vlaanderen,49.0,Referral,Premium,"44,99",no,No,0,7.0,Yes,2023-09-26
+C10565,2023-12-18,Brussels,53.0,Google Ads,Classic,29.99,no,No,1,8.0,Yes,2024-05-29
+C10096,2025-01-17,West Vlaanderen,53.0,Google Ads,Discovery,19.99,0,No,0,,No,
+C10509,2026-03-03,BXL,28.0,Referral,Discovery,"15,99",Yes,Yes,0,9.0,No,
+C10367,20/05/2025,Limburg,29.0,Instagram,Classic,29.99,No,Yes,1,8.0,Yes,2026-08-25
+C11177,23/01/2023,Brabant wallon,50.0,Facebook Ads,Discovery,15.99,Yes,Yes,0,6.0,Yes,2024-06-06
+C10632,2023-10-10,Oost-Vlaanderen,18.0,Organic,Discovery,19.99,No,Yes,0,8.0,Yes,2026-02-06
+C12151,2023-11-28,Antwerpen,27.0,Instagram,Discovery,15.99,Yes,Yes,0,6.0,Yes,2024-02-17
+C11660,2024-02-22,Antwerpen,27.0,Instagram,Classic,29.99 EUR,FALSE,Yes,2,5.0,No,
+C12246,2025-10-08,Antwerpen,,Referral,Classic,29.99,No,No,0,8.0,No,
+C10575,2024-03-28,West-Vlaanderen,57.0,Facebook Ads,Discovery,15.99,Yes,No,0,8.0,Yes,2024-04-08
+C10251,2023-09-09,Vlaams Brabant,41.0,Organic,Classic,"€23,99",Y,No,0,6.0,No,
+C11766,06/09/2025,LIMBURG,32.0,Instagram,Premium,€ 35.99,TRUE,No,2,8.0,No,
+C10831,2024-05-15,Flemish Brabant,34.0,Organic,Classic,29.99,FALSE,Yes,1,10.0,No,
+C10420,2024-09-06,ANTWERPEN,36.0, Facebook Ads,Classic,23.99,Yes,Yes,2,,Yes,2026-04-10
+C11765,2026-03-12,West Flanders,18.0,Referral,Classic,"29,99",No,Yes,1,,No,
+C12313,2025-08-28,Antwerpen,18.0,google ads,Classic,"€29,99",No,Yes,2,,No,
+C10210,2024-09-05,Waals-Brabant,33.0,Influencer,Premium,44.99,No,No,0,6.0,No,
+C11116,07/10/2023,Namur,42.0,Facebook Ads,Classic,29.99 EUR,No,No,0,8.0,Yes,2024-09-16
+C11089,26/05/2025,NAMUR,35.0,Instagram,Premium,35.99,Yes,No,4,4.0,Yes,2026-08-12
+C11790,2025-07-08,Antwerpen,35.0,Organic,Premium,"€44,99",FALSE,Yes,1,6.0,No,
+C11378,2023-04-25,Vlaams Brabant,29.0,Organic,Classic,29.99 EUR,no,Yes,1,,Yes,2025-04-12
+C10620,06/11/2025,Oost-Vlaanderen,32.0,Organic,Premium,35.99,Yes,No,0,8.0,No,
+c10901 ,2023-10-02,Antwerpen,42.0,Facebook Ads,Classic,29.99,No,No,0,7.0,Yes,2025-03-25
+C11742,2023-04-19,Antw.,36.0,Organic,Classic,"29,99",N,No,1,8.0,No,
+C12299,2025-07-07,Namen,,Google Ads,Classic,29.99,No,No,0,6.0,Yes,2025-12-20
+C11161,10/12/2023,Oost-Vlaanderen,30.0,,Premium,44.99,No,Yes,1,8.0,Yes,2025-01-13
+C10387,01/06/2026,Antwerpen,30.0,Google Ads,Premium,44.99,no,No,3,5.0,No,
+C11185,2023-12-14,brussels,37.0,Google Ads,Discovery,"19,99",No,No,1,8.0,No,
+C11506,2025-07-18,Hainaut,36.0,Referral,Classic,29.99,N,Yes,0,,No,
+C10410,2026-01-06,Brussels,24.0,Google Ads,Classic,29.99,0,No,2,6.0,No,
+C11255,2025-08-09,Hainaut,21.0,Google Ads,Premium,44.99,No,Yes,4,,Yes,2025-09-14
+C12337,2025-10-11,Brabant wallon,41.0,Instagram,Discovery,19.99 EUR,0,Yes,1,6.0,Yes,2026-07-01
+C11125,03/01/2026,Vlaams Brabant,30.0,Google Ads,Classic,29.99,No,Yes,0,9.0,No,
+C10408,03/07/2024,Flemish Brabant,32.0,Influencer,Classic,29.99,No,No,4,7.0,No,
+C11784,2026-01-02,Gent,47.0,Influencer,Discovery,19.99,0,Yes,0,7.0,No,
+C11647,2023-04-16,West Flanders,27.0,Instagram,Discovery,15.99,yes,Yes,0,8.0,No,
+C11223,24/01/2024,Liège,23.0,Organic,Discovery,15.99 EUR,1,No,0,7.0,Yes,2025-08-29
+C11270,2023-02-14,ANTWERPEN,45.0,Google_Ads,Discovery,19.99,FALSE,No,3,,Yes,2025-11-08
+C12183,2024-02-04,Liege,35.0,Facebook Ads,Classic,29.99 EUR,No,No,1,6.0,Yes,2025-06-07
+C10941,2025-09-16,Antwerp,25.0,Organic,Discovery,"19,99",No,No,2,6.0,No,
+C11793,2023-08-12,Limburg,22.0,Referral,Discovery,19.99,No,Yes,1,9.0,No,
+C10134,2025-05-02,Antwerpen,30.0,Google Ads,Premium,"35,99",yes,Yes,0,8.0,Yes,2025-11-20
+C11171,2026-02-11,East Flanders,49.0,Referral,Discovery,"19,99",FALSE,No,1,6.0,Yes,2026-06-16
+C11338,2024-04-13,Oost-Vlaanderen,48.0,Instagram,Classic,29.99 EUR,No,Yes,0,,No,
+C12367,2025-07-26,Vlaams-Brabant,,Influencer,Premium,35.99,Yes,Yes,3,6.0,No,
+C12323,28/01/2024,Antwerpen,53.0,REFERRAL,Discovery,"€19,99",No,No,0,9.0,No,
+C10247,2026-03-06,limburg,48.0,Influencer,Classic,23.99,Yes,No,2,7.0,No,
+C11656,08/04/2024,limburg,33.0,Influencer,Discovery,19.99,No,Yes,0,9.0,Yes,2025-07-14
+C10861,2026-01-22,BXL,26.0,Facebook Ads,Premium,€ 35.99,Yes,Yes,0,,No,
+C10607,2025-10-01,Antw.,40.0,Organic,Premium,44.99,No,Yes,1,8.0,No,
+C10527,2025-11-12,Antwerpen,48.0,Influencer,Discovery,15.99,Yes,Yes,2,9.0,Yes,2025-12-21
+C10486,2023-01-29,brussels,37.0,Referral,Classic,"€23,99",TRUE,Yes,1,6.0,No,
+C12154,2023-12-12,Antwerpen,20.0,ORGANIC,Classic,29.99,0,No,1,9.0,No,
+C10782,2025-05-20,Brussels,37.0,Referral,Discovery,"€19,99",No,No,0,7.0,No,
+C10412,2024-09-15,Gent,24.0,Organic,Classic,29.99,No,Yes,2,8.0,No,
+C11472,2023-11-25,Liège,31.0,Organic,Discovery,19.99,No,No,0,,Yes,2023-12-29
+C11590,2023-01-24,Brussel,48.0,influencer,Classic,23.99 EUR,Yes,No,1,,No,
+C10321,2023-09-19,Bruxelles,43.0,Organic,Discovery,"19,99",No,No,0,7.0,No,
+C10532,2025-02-04,Brussels,31.0,Facebook Ads,Discovery,"15,99",Yes,No,0,,Yes,2026-07-28
+C11075,15/10/2023,Antwerpen,23.0,Facebook Ads,Discovery,"15,99",Y,No,0,9.0,Yes,2024-02-09
+C11878,2024-10-04,Hainaut,37.0, Referral,Classic,"€29,99",No,No,2,6.0,No,
+C11429,27/12/2024,Brussels,43.0,ORGANIC,Classic,29.99,N,No,0,7.0,Yes,2025-09-21
+C11503,2023-05-15,Antwerpen,45.0,Instagram,Discovery,€ 15.99,Yes,Yes,0,9.0,No,
+C10810,2026-01-20,West-Vlaanderen,27.0, Organic,Classic,29.99 EUR,No,Yes,0,9.0,No,
+C11064,2023-01-08,West Flanders,38.0,ORGANIC,Discovery,"19,99",0,Yes,0,8.0,Yes,2023-05-03
+C11199,12/10/2023,Vlaams Brabant,30.0,Instagram,Classic,29.99,No,No,0,7.0,Yes,2024-10-20
+C11616,17/12/2025,Antwerp,47.0,Influencer,Classic,"€29,99",no,No,1,7.0,No,
+C11839,2024-01-01,Namur,38.0,Google Ads,Discovery,19.99 EUR,No,Yes,2,,Yes,2026-05-21
+C10178,10/09/2024,Limburg,26.0,Referral,Classic,"€29,99",0,Yes,2,,Yes,2025-12-14
+C11847,2024-04-06,Antwerpen,43.0,Referral,Premium,"44,99",No,Yes,0,,No,
+C11128,2026-03-12,Hainaut,44.0,Instagram,Classic,"€23,99",Yes,No,1,7.0,Yes,2026-09-30
+C11882,2023-04-28,Brussels,36.0,Referral,Classic,29.99,No,Yes,0,6.0,No,
+C11730,2025-10-28,Antwerpen,42.0,Facebook Ads,Discovery,"€15,99",Yes,No,1,7.0,No,
+C12084,2023-07-29,Hainaut,42.0,Influencer,Discovery,15.99,yes,Yes,2,7.0,Yes,2023-08-12
+C11572,2024-08-12,Liège,28.0,Referral,Discovery,19.99,No,No,0,6.0,Yes,2025-09-20
+C10902,19/02/2024,West-Vlaanderen,29.0,Referral,Premium,"€44,99",No,No,2,6.0,No,
+C11269,2024-07-04,Antwerpen,31.0,Referral,Discovery,15.99,Yes,No,3,5.0,Yes,2025-03-24
+C10100,15/06/2024,Brussels,32.0, Instagram,Discovery,19.99 EUR,No,No,0,8.0,Yes,2025-02-20
+C10621,2024-09-11,Liège,38.0,Instagram,Discovery,15.99,yes,No,3,6.0,Yes,2024-11-27
+C10755,17/08/2025,Brussels,38.0,Instagram,Classic,"€23,99",Y,Yes,1,,No,
+C12015,2023-08-26,Vlaams Brabant,43.0,Instagram,Discovery,19.99 EUR,No,Yes,0,7.0,No,
+C10170,2025-05-27,Liège,37.0,FACEBOOK ADS,Discovery,19.99,no,Yes,1,,Yes,2026-02-12
+C11452,2024-12-04,Oost-Vlaanderen,,Influencer,Discovery,"€19,99",No,No,0,6.0,Yes,2025-10-31
+C11602,06/03/2023,Antwerpen,43.0,Organic,Discovery,15.99,Yes,Yes,1,8.0,Yes,2025-04-24
+C11501,11/12/2023,Namur,27.0,Influencer,Discovery,"19,99",No,Yes,0,9.0,Yes,2026-02-22
+C10518,2024-03-22,Vlaams-Brabant,42.0,Google Ads,Discovery,19.99,No,No,1,7.0,Yes,2024-08-14
+C11298,17/05/2023,Antwerpen,44.0,Facebook Ads,Premium,35.99,Yes,No,0,7.0,No,
+C11744,14/02/2024,ANTWERPEN,66.0,Instagram,Discovery,"€19,99",No,Yes,2,7.0,Yes,2025-05-29
+C11739,2025-02-08,Brussels,26.0,Referral,Discovery,19.99,no,Yes,1,6.0,No,
+C10765,07/05/2025,NAMUR,35.0,Influencer,Discovery,15.99,Y,Yes,4,4.0,Yes,2026-06-11
+C10239,2024-11-26,Antwerpen,37.0,Referral,Classic,"29,99",No,Yes,0,5.0,No,
+C10282,2025-01-14,Brussels,38.0,Referral,Classic,"23,99",Y,No,1,8.0,No,
+C11745,2025-04-08,Antwerpen,36.0,Instagram,Classic,"€23,99",Yes,Yes,0,8.0,Yes,2026-04-18
+C10564,2026-03-27,Antwerp,35.0,Instagram,Classic,23.99,Yes,Yes,0,7.0,No,
+C11301,2024-11-22,West-Vlaanderen,18.0,Influencer,Discovery,19.99,No,Yes,0,7.0,No,
+C11958,21/07/2023,Vlaams-Brabant,26.0,Facebook Ads,Premium,35.99,yes,Yes,1,7.0,Yes,2024-12-31
+C11852,2025-01-20,Hainaut,37.0,Referral,Premium,35.99,Yes,Yes,2,6.0,Yes,2026-06-01
+C11814,2023-06-24,Brussels,32.0,Influencer,Discovery,€ 15.99,Yes,Yes,1,5.0,Yes,2025-05-08
+C10907,2024-10-15,Vlaams-Brabant,31.0,Organic,Premium,"€44,99",No,Yes,2,6.0,No,
+C11047,12/10/2024,Liège,47.0,Facebook Ads,Premium,35.99,Yes,Yes,3,,Yes,2026-05-23
+C11112,2026-06-10,Oost-Vlaanderen,48.0, Google Ads,Premium,44.99,No,No,0,,No,
+C11756,26/04/2026,Oost-Vlaanderen,37.0,Organic,Premium,"35,99",Yes,No,0,,No,
+C11913,2026-03-01,Brabant wallon,37.0,Referral,Premium,44.99 EUR,N,Yes,0,7.0,No,
+C11029,24/01/2024,East Flanders,24.0,Referral,Classic,29.99 EUR,No,Yes,2,8.0,No,
+C11772,11/11/2023,Antwerpen,26.0,Influencer,Discovery,"€15,99",yes,Yes,2,6.0,Yes,2025-02-04
+C11530,2024-11-11,Hainaut,47.0,Facebook Ads,Premium,"€35,99",yes,Yes,1,8.0,Yes,2025-06-27
+C11001,08/06/2025,Liège,50.0,Facebook Ads,Classic,29.99,No,No,4,6.0,Yes,2026-06-15
+C11532,2024-10-20,liège,21.0,Facebook Ads,Classic,"€29,99",No,No,2,7.0,Yes,2025-04-04
+C10700,2023-04-15,Brussel,39.0,Facebook Ads,Premium,44.99,No,Yes,1,5.0,Yes,2025-04-28
+C12189,2023-01-07,brussels,57.0,Instagram,Premium,"€35,99",Yes,Yes,0,7.0,Yes,2026-02-16
+C12380,2024-06-17,liège,41.0,Influencer,Classic,23.99,Yes,Yes,0,7.0,Yes,2024-09-13
+C10930,2024-12-16,West-Vlaanderen,23.0,FACEBOOK ADS,Discovery,19.99 EUR,N,Yes,0,7.0,Yes,2025-11-06
+C11405,2025-04-29,Vlaams-Brabant,39.0,Influencer,Classic,"23,99",TRUE,Yes,0,80.0,No,
+C11336,2024-04-22,West-Vlaanderen,28.0,Instagram,Classic,"€23,99",Yes,Yes,0,,Yes,2025-04-18
+C10678,2023-04-05,Oost-Vlaanderen,36.0,Google Ads,Classic,"29,99",No,No,0,,No,
+C11352,2023-01-05,East Flanders,39.0,Organic,Classic,"€29,99",No,Yes,1,8.0,No,
+C10495,2026-01-22,East Flanders,53.0,influencer,Classic,23.99,yes,Yes,1,,No,
+C10211,2025-06-15,Namur,39.0,,Discovery,15.99,TRUE,Yes,0,8.0,Yes,2025-06-18
+C10599,2026-06-28,Vlaams-Brabant,46.0,Google Ads,Classic,"29,99",0,No,2,7.0,No,
+C10521,2025-04-07,Oost-Vlaanderen,37.0,Facebook Ads,Discovery,"€15,99",Y,Yes,0,,Yes,2025-07-02
+C10998,2025-12-31,ANTWERPEN,44.0,Instagram,Classic,29.99,No,No,1,8.0,No,
+C12021,01/08/2023,Namur,35.0,instagram,Classic,"€23,99",Yes,No,2,5.0,Yes,2026-08-22
+C10472,2025-06-27,Gent,63.0,Referral,Classic,"29,99",no,Yes,0,7.0,No,
+C10690,2025-08-20,Hainaut,41.0,influencer,Discovery,"15,99",yes,No,1,5.0,Yes,2026-04-08
+C11272,2023-08-05,Antw.,29.0,Google_Ads,Discovery,"€15,99",Yes,No,2,8.0,No,
+C10812,2024-01-10,West-Vlaanderen,24.0,Referral,Premium,"35,99",Yes,Yes,0,6.0,No,
+C11456,2024-07-25,Waals-Brabant,37.0,REFERRAL,Discovery,15.99 EUR,Yes,Yes,0,8.0,No,
+C10611,2026-03-10,Vlaams-Brabant,45.0,Google Ads,Premium,35.99,Y,No,1,7.0,No,
+C11857,2024-05-28,limburg,52.0,Organic,Classic,29.99,No,Yes,1,8.0,No,
+C10353,2025-09-16,ANTWERPEN,37.0,Facebook Ads,Discovery,19.99,no,No,0,10.0,Yes,2026-04-30
+C12338,2025-07-05,Liège,26.0,INFLUENCER,Classic,"23,99",Yes,Yes,4,8.0,Yes,2026-04-20
+C12118,2025-02-27,Oost Vlaanderen,21.0,Influencer,Premium,"35,99",Yes,No,0,10.0,No,
+C11565,2023-01-05,Oost-Vlaanderen,22.0,Instagram,Discovery,15.99,yes,Yes,0,8.0,Yes,2023-05-31
+C12055,2025-11-08,Brussels,36.0,Organic,Discovery,19.99 EUR,No,Yes,2,,No,
+C10554,2024-04-24,Oost-Vlaanderen,18.0,Influencer,Discovery,"15,99",yes,No,0,8.0,No,
+C10643,2024-06-19,hainaut ,29.0,Referral,Discovery,"€19,99",No,Yes,0,8.0,Yes,2025-12-27
+C10196,26/04/2025,Brabant wallon,36.0,Referral,Premium,35.99 EUR,Yes,Yes,0,10.0,Yes,2026-05-04
+C11726,12/04/2024,BXL,43.0,Instagram,Classic,23.99 EUR,Yes,No,1,8.0,Yes,2025-11-02
+C11621,2025-09-09,Antw.,,Instagram,Premium,"35,99",yes,Yes,0,6.0,No,
+C11607,2024-06-22,Waals-Brabant,46.0,Instagram,Discovery,,yes,No,2,7.0,No,
+C12178,25/06/2026,Vlaams-Brabant,22.0,Facebook_Ads,Premium,"€44,99",FALSE,No,0,,No,
+C10254,2025-08-26,West Vlaanderen,46.0,Google Ads,Classic,23.99,Y,Yes,0,,Yes,2025-11-13
+C12295,22/11/2023,Antwerpen,35.0,Google Ads,Premium,€ 44.99,FALSE,Yes,0,7.0,No,
+C10029,09/01/2026,Oost-Vlaanderen,41.0,Instagram,Premium,44.99,No,No,0,8.0,No,
+C11927,2023-04-15,Oost-Vlaanderen,35.0,Instagram,Classic,€ 23.99,Y,No,2,3.0,Yes,2023-04-22
+C10435,22/05/2026,ANTWERPEN,45.0,Influencer,Classic,23.99,TRUE,No,0,8.0,No,
+C10528,2023-05-23,Vlaams-Brabant,33.0,Google Ads,Classic,23.99,Yes,No,1,,Yes,2023-06-06
+C10208,2025-04-23,Henegouwen,29.0,Organic,Discovery,19.99,No,No,0,8.0,Yes,2026-01-18
+C11487,12/11/2025,Antwerpen,38.0, Facebook Ads,Classic,"€23,99",Yes,No,0,6.0,No,
+C10350,02/01/2024,Oost-Vlaanderen,37.0,Google Ads,Discovery,"€19,99",FALSE,Yes,2,7.0,Yes,2026-02-12
+C10332,2024-11-26,Oost Vlaanderen,37.0,Referral,Discovery,"€15,99",Yes,Yes,2,,No,
+C11266,2023-02-16,Vlaams-Brabant,62.0,Influencer,Premium,44.99,No,Yes,0,7.0,No,
+C10259,2025-12-11,Henegouwen,49.0,Referral,Classic,"€29,99",No,Yes,1,7.0,No,
+C11826,2025-01-29,Limburg,48.0,Facebook Ads,Classic,"€29,99",FALSE,Yes,1,7.0,No,
+C11961,2026-04-08,Hainaut,41.0,Facebook Ads,Classic,"23,99",Yes,No,4,2.0,Yes,2026-09-24
+C11925,2023-01-18,Limburg,58.0,Google Ads,Classic,"€23,99",Y,Yes,1,,No,
+C11846,2024-03-21,Brussel,,Facebook Ads,Discovery,15.99,Yes,Yes,0,,No,
+C10279,2023-10-15,,26.0,google ads,Discovery,19.99,No,No,0,,No,
+C10043,2025-07-12,Luik,47.0,Referral,Classic,"€29,99",N,Yes,1,6.0,No,
+C10729,2026-03-26,Brabant wallon,18.0,Facebook Ads,Premium,35.99 EUR,1,Yes,1,7.0,No,
+C11544,2025-10-17,Oost Vlaanderen,58.0,Google Ads,Discovery,,N,No,2,8.0,No,
+C10480,2023-01-02,Oost Vlaanderen,42.0,Google Ads,Classic,29.99,No,Yes,1,8.0,No,
+C10199,02/11/2024,antwerpen ,36.0,Instagram,Classic,"€29,99",N,Yes,1,,Yes,2025-04-16
+C10229,29/06/2024,Antwerpen,43.0,Referral,Classic,29.99,No,Yes,1,7.0,No,
+C11815,12/06/2024,Brussels,37.0,Facebook Ads,Classic,"29,99",No,No,0,,No,
+C11896,2026-04-01,Namur,24.0,Facebook Ads,Discovery,15.99,Y,No,6,3.0,Yes,2026-04-25
+C10927,2025-06-11,Namen,33.0,Google Ads,Classic,23.99,Yes,No,2,2.0,Yes,2025-08-03
+C11490,2024-11-08,Brabant wallon,30.0,Influencer,Classic,"29,99",No,No,1,6.0,Yes,2025-01-04
+C10485,02/07/2025,Antwerpen,42.0,Instagram,Classic,29.99,0,Yes,2,6.0,No,
+C10886,11/02/2024,West-Vlaanderen,47.0,Facebook Ads,Classic,€ 23.99,Y,No,1,,Yes,2025-03-08
+C10298,2025-02-21,antwerpen ,23.0,Google Ads,Discovery,,No,Yes,2,,Yes,2026-06-26
+C10809,2023-04-21,Antwerpen,,instagram,Classic,"29,99",no,Yes,0,6.0,No,
+C10069,2023-01-13,liège,57.0,INSTAGRAM,Classic,29.99,No,Yes,3,7.0,No,
+C11591,23/09/2023,Antwerpen,37.0,Referral,Classic,"€23,99",TRUE,Yes,2,8.0,No,
+C10440,2025-08-01,Oost-Vlaanderen,20.0,Referral,Classic,29.99 EUR,No,Yes,0,7.0,No,
+C11017,17/05/2026,Brussels,24.0,Facebook Ads,Classic,29.99,N,No,0,7.0,Yes,2026-07-22
+C12188,2025-11-02,Namur,,Google Ads,Classic,29.99 EUR,No,Yes,3,,Yes,2026-01-25
+C11855,12/03/2023,BXL,41.0,Facebook Ads,Classic,23.99,yes,No,2,6.0,Yes,2024-07-09
+C12319,05/08/2024,Brussels,25.0,Google_Ads,Discovery,19.99,no,Yes,1,7.0,Yes,2025-08-08
+C11914,2023-08-10,Vlaams Brabant,29.0,Facebook Ads,Premium,35.99,yes,Yes,1,6.0,No,
+C10961,2025-07-28,Brussels,21.0,Facebook Ads,Discovery,"15,99",Yes,Yes,0,,Yes,2026-03-23
+C11805,2023-06-22,Oost-Vlaanderen,27.0,,Premium,"€44,99",No,Yes,0,,No,
+C10756,2024-03-26,brussels,32.0,Instagram,Discovery,15.99,1,No,2,,Yes,2026-03-05
+C10478,06/03/2023,West-Vlaanderen,21.0,Google Ads,Classic,€ 29.99,No,Yes,2,8.0,Yes,2026-09-16
+C11356,2024-09-21,West Vlaanderen,44.0,,Discovery,19.99,no,Yes,0,7.0,Yes,2025-05-14
+C11518,2024-05-28,West Flanders,35.0,Instagram,Discovery,"15,99",Yes,No,1,,Yes,2024-07-25
+C12171,2023-03-31,Liège,36.0,Organic,Discovery,19.99,No,Yes,1,6.0,No,
+C10582,2023-09-28,Namur,34.0,Referral,Discovery,"19,99",no,Yes,0,7.0,Yes,2026-01-14
+C10636,26/04/2023,Brussels,41.0,Facebook Ads,Classic,29.99 EUR,FALSE,Yes,1,5.0,Yes,2023-12-08
+C11380,2023-06-21,Liège,42.0,Instagram,Discovery,"15,99",Yes,No,0,8.0,Yes,2024-05-28
+C11292,2025-09-04,East Flanders,50.0,Instagram,Discovery,15.99,Yes,No,1,,Yes,2025-10-13
+C12245,2025-04-13,brussels,63.0,Organic,Premium,44.99 EUR,No,Yes,1,,No,
+C12136,2026-02-09,Vlaams-Brabant,28.0,Influencer,Classic,"29,99",FALSE,No,2,5.0,No,
+C11977,2024-05-03,West-Vlaanderen,49.0,Google Ads,Premium,"€44,99",N,No,2,9.0,Yes,2026-04-13
+C10840,11/02/2026,Namur,25.0,Google Ads,Discovery,19.99,No,Yes,1,4.0,Yes,2026-03-02
+C12216,16/02/2026,West Vlaanderen,55.0,Facebook Ads,Discovery,15.99 EUR,Yes,No,0,9.0,Yes,2026-05-11
+C11513,2023-12-02,Hainaut,44.0,Facebook Ads,Premium,"44,99",No,Yes,0,7.0,Yes,2025-09-05
+C11427,15/02/2023,Brussels,45.0,Organic,Premium,44.99,FALSE,Yes,0,,No,
+C11658,29/04/2026,Oost Vlaanderen,43.0,Instagram,Classic,"23,99",Yes,No,1,6.0,No,
+C10694,27/10/2023,West-Vlaanderen,57.0,Referral,Classic,"29,99",N,No,1,6.0,No,
+C10999,2023-08-04,Brussels,36.0,Instagram,Classic,29.99 EUR,No,Yes,0,70.0,Yes,2025-06-19
+C10414,2024-01-28,Oost-Vlaanderen,34.0,Influencer,Classic,23.99 EUR,Yes,No,2,8.0,Yes,2024-08-10
+C10149,2024-04-02,Liège,18.0,instagram,Premium,44.99,No,Yes,0,7.0,Yes,2026-07-26
+C11133,13/08/2024,West Flanders,37.0,Instagram,Discovery,15.99 EUR,Yes,No,1,7.0,Yes,2024-09-27
+C10479,2024-03-14,Limburg,56.0,Facebook Ads,Classic,"€23,99",1,Yes,0,4.0,Yes,2024-07-02
+C11797,2025-09-21,Brussels,24.0,Facebook Ads,Premium,44.99,no,Yes,0,8.0,No,
+C12159,2025-01-10,Oost-Vlaanderen,32.0,Influencer,Classic,23.99,Yes,No,0,,No,
+C11299,2025-08-25,Brussels,38.0,Google Ads,Discovery,"€19,99",FALSE,Yes,0,6.0,No,
+C11525,2025-01-18,Brussel,45.0,Google Ads,Discovery,"15,99",Yes,Yes,0,,No,
+C10808,2025-06-02,Liège,28.0,Google Ads,Premium,44.99,no,Yes,2,6.0,No,
+C10790,03/01/2023,Hainaut,22.0,Google Ads,Classic,29.99,FALSE,Yes,3,9.0,Yes,2025-08-26
+C11004,2026-03-11,West-Vlaanderen,18.0,Facebook Ads,Classic,"€29,99",No,Yes,2,8.0,No,
+C10163,2023-06-25,Vlaams Brabant,25.0,,Discovery,19.99,0,No,0,9.0,Yes,2023-11-30
+C12124,26/07/2023,Antwerpen,51.0,INSTAGRAM,Discovery,"€15,99",yes,No,0,,Yes,2025-04-09
+C11311,2025-02-05,Hainaut,33.0,Instagram,Classic,€ 29.99,No,Yes,3,5.0,No,
+C11879,2026-01-14,liège,52.0,Referral,Premium,44.99,0,No,2,6.0,No,
+C11178,2025-07-14,Brabant wallon,,Organic,Discovery,"€19,99",N,No,1,,No,
+C11015,2024-04-04,Antwerpen,43.0,Referral,Classic,"€29,99",N,No,0,,No,
+C10430,17/05/2023,Brussels,33.0,GOOGLE ADS,Premium,€ 44.99,No,Yes,1,,No,
+C11090,2026-02-16,Antwerpen,52.0,,Classic,"23,99",Yes,No,2,4.0,Yes,2026-03-05
+C10049,2025-11-22,Antwerpen,45.0,Facebook Ads,Discovery,"15,99",Y,No,1,5.0,Yes,2026-03-29
+C10067,10/05/2026,Brussels,30.0,Referral,Classic,23.99,Yes,No,2,8.0,No,
+C11419,2026-05-28,Oost-Vlaanderen,23.0,Instagram,Discovery,"€19,99",N,Yes,2,7.0,No,
+C11357,2026-04-10,Brussels,52.0,Influencer,Premium,"35,99",1,No,2,6.0,No,
+C10048,22/05/2023,West Vlaanderen,45.0,Referral,Discovery,"19,99",No,Yes,2,7.0,Yes,2025-11-05
+C12281,2024-05-21,Brussels,32.0,Instagram,Classic,€ 23.99,Yes,No,3,,No,
+C10602,13/03/2024,West-Vlaanderen,40.0,Google Ads,Classic,"29,99",No,Yes,0,8.0,No,
+C11135,2025-05-16,Bruxelles,45.0,Referral,Classic,29.99,no,No,1,7.0,No,
+C12332,2026-03-10,West-Vlaanderen,57.0,Influencer,Classic,23.99,yes,Yes,0,,No,
+C10124,2025-07-23,Liège,51.0,Google Ads,Classic,29.99,N,No,1,5.0,Yes,2026-07-17
+C10544,2024-02-12,Brussels,48.0,Instagram,Discovery,19.99,N,No,2,10.0,No,
+C12013,2026-05-17,Hainaut,38.0,facebook ads,Premium,44.99,No,No,0,6.0,No,
+C11499,24/12/2023,Brabant wallon,31.0,Google Ads,Discovery,19.99,No,Yes,0,8.0,Yes,2024-10-10
+C11954,11/06/2023,Limburg,43.0,Google Ads,Classic,"€29,99",No,Yes,2,6.0,Yes,2026-02-19
+C10471,2024-10-26,Antwerpen,33.0,INSTAGRAM,Premium,35.99 EUR,Y,No,0,,No,
+C10450,2023-12-29,West-Vlaanderen,48.0,,Discovery,"15,99",TRUE,Yes,0,,Yes,2026-01-07
+C10942,2024-08-15,Antwerpen,35.0,Google Ads,Classic,29.99,0,Yes,0,7.0,No,
+C11083,2025-12-02,LIMBURG,36.0,Google Ads,Premium,"44,99",no,Yes,0,7.0,No,
+C12291,17/07/2024,brussels,36.0,Instagram,Classic,23.99 EUR,Y,Yes,1,6.0,Yes,2024-08-09
+C11071,25/11/2024,antwerpen ,25.0,Organic,Classic,"29,99",N,Yes,1,8.0,No,
+C11556,2024-02-06,Limburg,41.0,Google Ads,Classic,"€29,99",N,Yes,0,7.0,No,
+C11483,2025-11-24,Bruxelles,38.0,facebook ads,Discovery,"19,99",No,Yes,0,8.0,No,
+C11103,2023-02-27,Oost-Vlaanderen,39.0,Facebook Ads,Classic,"29,99",No,No,2,5.0,Yes,2025-03-20
+C10859,2024-01-11,Oost-Vlaanderen,38.0,Referral,Discovery,19.99,FALSE,No,0,8.0,Yes,2025-09-06
+C11891,2026-06-25,Limburg,34.0,facebook ads,Premium,44.99,No,Yes,3,,No,
+C11940,2024-08-04,Brussels,44.0,Organic,Discovery,"19,99",No,Yes,1,10.0,Yes,2025-05-29
+C10854,21/12/2023,West-Vlaanderen,27.0,Instagram,Classic,"€23,99",Yes,Yes,0,8.0,No,
+C10581,2023-06-26,Antwerp,,Facebook Ads,Premium,44.99,No,Yes,1,8.0,Yes,2025-11-20
+C10240,21/06/2025,Limburg,29.0,Google Ads,Classic,29.99,N,No,0,9.0,No,
+C10617,2025-01-12,Antwerp,39.0,Facebook Ads,Premium,"€44,99",0,Yes,1,,No,
+C10070,2023-12-08,East Flanders,37.0, Google Ads,Classic,"€29,99",No,Yes,0,80.0,No,
+C11706,27/12/2024,Namur,23.0,Influencer,Premium,35.99,yes,No,2,,Yes,2026-01-06
+C11670,05/03/2026,Antwerpen,38.0,Facebook Ads,Discovery,"€15,99",Yes,Yes,1,,Yes,2026-07-13
+C10073,01/05/2026,LIMBURG,34.0, Facebook Ads,Premium,44.99 EUR,no,No,0,,No,
+C11104,2026-06-09,Oost-Vlaanderen,20.0,Facebook Ads,Classic,"23,99",Y,No,1,8.0,No,
+C12239,2025-10-24,Vlaams Brabant,37.0,Instagram,Discovery,19.99,0,Yes,1,,No,
+C10464,2025-03-24,Antwerpen,40.0,Instagram,Discovery,"€15,99",TRUE,Yes,1,,No,
+C11569,2025-03-18,Brussels,33.0,Google Ads,Classic,,FALSE,Yes,1,7.0,No,
+C10432,2025-02-02,antwerpen ,50.0,Facebook Ads,Classic,23.99,Y,Yes,0,9.0,No,
+C10438,2023-12-31,Vlaams-Brabant,39.0,Instagram,Classic,"23,99",Yes,Yes,0,8.0,Yes,2026-07-17
+C11226,2024-09-07,Vlaams Brabant,38.0,facebook ads,Discovery,"€15,99",Yes,Yes,0,,No,
+C11893,27/03/2024,hainaut ,42.0,referral,Discovery,"15,99",Yes,Yes,1,,No,
+C10157,2024-07-08,Hainaut,36.0,Google Ads,Classic,"29,99",FALSE,Yes,0,7.0,Yes,2025-07-01
+C11124,2024-10-07,Vlaams-Brabant,59.0,Referral,Discovery,15.99,Yes,No,1,6.0,No,
+C11953,2024-01-27,Brussels,,Google Ads,Discovery,15.99,yes,Yes,1,7.0,Yes,2024-08-08
+C11194,26/06/2023,Gent,38.0,Google Ads,Discovery,15.99,Yes,Yes,1,,No,
+C10407,2024-02-10,West Vlaanderen,57.0,Facebook Ads,Discovery,15.99,Yes,Yes,0,,No,
+C11207,2025-10-14,Liege,,Organic,Classic,29.99,No,No,3,5.0,No,
+C12205,27/02/2025,West-Vlaanderen,32.0,Google Ads,Premium,44.99,N,Yes,0,6.0,Yes,2025-12-19
+C10024,28/05/2026,Limburg,41.0,Instagram,Classic,"€29,99",FALSE,No,3,3.0,No,
+C11975,2025-08-08,Brussels,31.0,Google Ads,Classic,€ 23.99,yes,No,0,8.0,No,
+C10051,2026-06-06,Oost-Vlaanderen,53.0,Referral,Premium,44.99,0,Yes,1,7.0,No,
+C11948,2023-05-25,LIMBURG,36.0,,Discovery,19.99,N,No,0,9.0,Yes,2024-06-13
+C10482,2025-09-21,Antwerpen,38.0,REFERRAL,Classic,29.99,0,Yes,0,8.0,No,
+C11099,2024-01-16,West-Vlaanderen,,Google Ads,Premium,"44,99",No,Yes,0,9.0,No,
+C12147,2023-01-17,Hainaut,25.0,Instagram,Premium,35.99,TRUE,No,0,9.0,No,
+C11898,2025-09-20,Brussels,46.0,Organic,Discovery,15.99,TRUE,No,0,7.0,No,
+C10845,2024-02-24,Limburg,36.0,Organic,Premium,44.99 EUR,No,Yes,3,,No,
+C11436,2025-12-19,West-Vlaanderen,45.0,Instagram,Classic,"29,99",N,Yes,0,9.0,No,
+C11825,2023-05-25,Vlaams-Brabant,47.0,Facebook Ads,Classic,23.99,Y,No,2,7.0,Yes,2024-12-14
+C11836,18/03/2024,Antw.,29.0,Instagram,Discovery,19.99,0,No,0,7.0,Yes,2025-11-28
+C10291,02/10/2025,Antwerpen,56.0,Google Ads,Classic,23.99,Yes,Yes,0,8.0,Yes,2026-04-08
+C12240,2024-03-25,Vlaams-Brabant,30.0,GOOGLE ADS,Discovery,"15,99",Yes,Yes,0,7.0,No,
+C11779,29/10/2024,Antwerpen,21.0,Google Ads,Classic,29.99,No,No,0,7.0,No,
+C11192,27/09/2023,Antwerpen,29.0,Facebook Ads,Classic,"€23,99",yes,No,1,,No,
+C12192,2023-03-28,Namur,32.0,Instagram,Premium,35.99,Y,No,4,,Yes,2024-04-05
+C10497,17/10/2023,Antwerpen,19.0,Influencer,Classic,23.99,Yes,Yes,0,7.0,Yes,2025-06-29
+C10695,2023-09-15,limburg,50.0,Facebook_Ads,Premium,"44,99",No,Yes,0,5.0,No,
+C11137,2024-06-21,Limburg,30.0,Google Ads,Premium,€ 44.99,No,Yes,0,9.0,No,
+C12357,2024-10-03,Oost-Vlaanderen,38.0,Google Ads,Discovery,15.99,yes,No,0,,Yes,2025-03-16
+C10605,2023-10-21,NAMUR,36.0,Google Ads,Discovery,19.99,0,Yes,1,,Yes,2025-10-11
+C10463,2025-03-15,Liège,37.0,Referral,Premium,44.99,no,Yes,2,7.0,Yes,2025-10-01
+C11211,2023-04-01,Namur,58.0,Instagram,Classic,"23,99",Y,Yes,1,5.0,No,
+C10342,2023-01-26,West-Vlaanderen,41.0,Google Ads,Classic,"€29,99",No,Yes,0,5.0,Yes,2025-05-23
+C11645,2025-11-04,Oost-Vlaanderen,32.0,Influencer,Discovery,15.99,Yes,No,0,,Yes,2026-05-14
+C12099,2025-01-23,Luik,30.0,Instagram,Classic,29.99 EUR,No,Yes,2,5.0,Yes,2025-09-07
+C11376,09/03/2023,Vlaams-Brabant,47.0,Google Ads,Discovery,15.99 EUR,Y,Yes,0,7.0,Yes,2023-06-19
+C10299,2026-03-18,Antwerpen,29.0,Referral,Classic,29.99,0,No,2,5.0,No,
+C11620,2023-04-05,Vlaams-Brabant,31.0,Referral,Discovery,19.99,FALSE,No,2,6.0,No,
+C11176,2025-09-29,BXL,49.0,Facebook Ads,Classic,"€23,99",Y,No,0,,No,
+C11355,2024-11-10,East Flanders,44.0,INSTAGRAM,Classic,"23,99",Yes,Yes,0,,Yes,2026-09-25
+C10522,2025-11-15,East Flanders,44.0,Instagram,Discovery,15.99,Yes,No,1,7.0,No,
+C10839,02/04/2023,Brussels,38.0,Facebook_Ads,Classic,29.99,No,Yes,0,9.0,Yes,2025-07-18
+C12132,2025-03-04,Oost-Vlaanderen,30.0,Influencer,Classic,23.99,Yes,Yes,1,10.0,No,
+C10220,2023-05-20,Antwerpen,32.0,Influencer,Discovery,15.99 EUR,TRUE,No,1,7.0,No,
+C10598,2024-05-15,Waals-Brabant,52.0,Organic,Premium,44.99,No,Yes,3,,No,
+C11864,2023-06-21,Antwerpen,40.0,,Discovery,"19,99",No,Yes,0,7.0,Yes,2024-11-12
+C10798,17/10/2023,Brabant wallon,32.0,facebook ads,Classic,23.99,Yes,Yes,0,5.0,Yes,2026-07-02
+C12315,2025-05-31,ANTWERPEN,38.0,Influencer,Classic,23.99,Y,Yes,0,,No,
+C10084,13/08/2024,East Flanders,18.0,Instagram,Classic,"23,99",TRUE,Yes,1,,No,
+C10937,12/07/2024,Gent,36.0,Instagram,Classic,"€29,99",No,Yes,0,,Yes,2025-09-01
+C11963,2024-02-06,Liège,41.0,Google Ads,Discovery,15.99 EUR,Yes,No,0,7.0,Yes,2024-07-01
+C11313,2024-01-20,ANTWERPEN,40.0,Influencer,Discovery,15.99,Yes,Yes,0,7.0,No,
+C10109,09/03/2023,Hainaut,25.0,Google Ads,Discovery,"€15,99",Y,Yes,1,,Yes,2025-10-31
+C10354,23/01/2026,Vlaams-Brabant,48.0,Influencer,Premium,€ 44.99,0,No,0,7.0,No,
+C11027,2023-10-10,Limburg,38.0,Facebook Ads,Classic,"€29,99",No,No,1,,Yes,2025-05-26
+C11761,26/09/2025,Antwerpen,30.0,Organic,Classic,"29,99",No,Yes,0,10.0,No,
+C10290,19/09/2023,Oost Vlaanderen,41.0,Influencer,Discovery,19.99 EUR,no,Yes,0,8.0,Yes,2024-02-10
+C11283,13/02/2024,West-Vlaanderen,18.0,INSTAGRAM,Classic,23.99,Yes,Yes,0,7.0,Yes,2024-05-25
+C11220,2025-06-28,Oost-Vlaanderen,36.0,Facebook Ads,Discovery,"€15,99",Yes,No,0,,No,
+C10613,21/05/2024,Brussels,40.0,Influencer,Discovery,19.99,N,No,1,7.0,No,
+C12243,2023-06-09,Henegouwen,36.0,Google Ads,Classic,29.99,No,No,3,7.0,No,
+C10402,2025-03-12,Vlaams-Brabant,28.0,Google Ads,Discovery,"19,99",No,No,0,5.0,Yes,2025-05-07
+C11741,01/11/2024,Gent,40.0,Referral,Classic,€ 29.99,FALSE,Yes,0,6.0,No,
+C11210,2024-12-30,Antwerpen,46.0,Facebook Ads,Premium,"44,99",N,Yes,0,7.0,No,
+C12395,2024-05-20,West-Vlaanderen,42.0,Instagram,Classic,29.99,No,No,0,8.0,Yes,2025-03-18
+C10821,2023-04-14,Brussels,36.0,Referral,Classic,29.99 EUR,No,No,1,,No,
+C12368,22/03/2026,Antwerpen,36.0,Instagram,Classic,€ 29.99,N,No,0,,Yes,2026-04-07
+C11010,2023-11-30,NAMUR,34.0,Facebook Ads,Classic,23.99,1,No,1,5.0,Yes,2026-01-08
+C10212,2025-02-02,Antw.,46.0,Instagram,Discovery,"19,99",No,Yes,1,8.0,Yes,2025-09-08
+C10443,2025-10-31,West-Vlaanderen,28.0,Referral,Classic,23.99,Y,No,2,,No,
+C10869,2025-09-17,Antw.,41.0,Referral,Classic,29.99,No,No,1,9.0,No,
+C10707,2026-02-24,hainaut ,43.0,Google Ads,Discovery,19.99,no,No,1,6.0,Yes,2026-07-07
+C11632,2023-07-24,,36.0, Influencer,Classic,29.99,No,No,2,8.0,Yes,2026-06-12
+c11036 ,18/03/2026,Antwerpen,39.0,Organic,Discovery,"€19,99",No,Yes,0,7.0,No,
+C10965,2026-03-19,Brussels,58.0,Influencer,Classic,"29,99",No,Yes,1,8.0,No,
+C11091,2023-08-25,Oost-Vlaanderen,20.0,Facebook Ads,Discovery,19.99,0,No,1,,Yes,2024-03-22
+C11985,25/07/2023,antwerpen ,46.0,Instagram,Classic,"€23,99",yes,Yes,0,10.0,No,
+C12207,23/01/2023,LIMBURG,28.0,Instagram,Classic,"23,99",1,No,0,8.0,Yes,2025-11-28
+C10540,09/09/2025,Brussels,51.0,Referral,Classic,29.99,No,No,1,,No,
+C10018,2025-07-16,West-Vlaanderen,38.0,Instagram,Premium,44.99,No,No,0,9.0,Yes,2025-08-23
+C11795,2026-03-07,Brabant Wallon,41.0,Referral,Classic,29.99,no,Yes,1,9.0,No,
+C11828,2025-08-23,Brussels,23.0,Google Ads,Classic,29.99,No,No,0,9.0,No,
+C11263,09/10/2023,Henegouwen,37.0,Instagram,Classic,"€23,99",yes,Yes,1,8.0,Yes,2025-07-13
+C11244,2024-08-31,Hainaut,56.0,Instagram,Classic,"€29,99",No,Yes,2,6.0,Yes,2025-06-21
+C11127,2026-06-26,Brabant wallon,47.0,Instagram,Discovery,"€15,99",Y,Yes,0,10.0,No,
+C12114,06/11/2023,West-Vlaanderen,39.0,Google Ads,Classic,"29,99",No,No,2,5.0,No,
+C10926,2024-10-17,Brussels,45.0,Referral,Classic,29.99 EUR,FALSE,Yes,0,8.0,Yes,2025-11-08
+C10076,2025-01-04,liège,18.0,Referral,Discovery,"19,99",No,No,5,,Yes,2025-11-24
+C11033,2025-03-04,antwerpen ,41.0,Google Ads,Classic,"€29,99",No,Yes,1,6.0,No,
+C11674,2025-08-19,Antwerpen,25.0,Instagram,Classic,29.99,No,Yes,0,9.0,No,
+C12112,2026-04-16,West-Vlaanderen,47.0,Facebook Ads,Classic,23.99,Yes,No,1,5.0,No,
+C10903,2023-04-25,Antwerpen,37.0,Google Ads,Classic,29.99,No,Yes,3,9.0,No,
+C10931,2024-01-19,limburg,29.0,Facebook Ads,Classic,"€29,99",No,No,0,9.0,No,
+C10168,2026-04-17,West-Vlaanderen,27.0,Influencer,Classic,"€23,99",yes,No,1,4.0,No,
+C10834,24/01/2025,Antwerpen,38.0,Google Ads,Classic,"29,99",FALSE,Yes,1,8.0,No,
+C11924,2025-06-24,Brussels,46.0,Google Ads,Discovery,15.99,Yes,Yes,0,10.0,Yes,2025-09-16
+C11713,2024-10-23,hainaut ,69.0,Referral,Classic,29.99,No,No,1,,No,
+C11897,20/08/2024,Limburg,37.0,Influencer,Discovery,15.99,Y,Yes,1,8.0,Yes,2025-03-30
+C11770,2023-04-06,Henegouwen,18.0,Influencer,Classic,29.99,No,Yes,1,,Yes,2025-08-16
+C10219,2024-10-31,Oost-Vlaanderen,34.0,google ads,Premium,44.99,no,Yes,0,,No,
+C10445,2023-08-07,Antw.,33.0,Referral,Discovery,"19,99",No,Yes,1,6.0,No,
+C11302,2025-03-30,Liège,45.0,Facebook Ads,Classic,"€29,99",FALSE,Yes,3,5.0,Yes,2026-09-08
+C12221,2023-03-10,Brussels,25.0, Facebook Ads,Classic,"23,99",Yes,Yes,1,7.0,No,
+C11121,2023-05-09,Hainaut,34.0,Influencer,Classic,"29,99",0,No,0,8.0,Yes,2026-07-16
+C10303,2025-04-19,Flemish Brabant,31.0,Referral,Classic,29.99,No,Yes,0,9.0,No,
+C12017,11/02/2025,West-Vlaanderen,44.0, Facebook Ads,Classic,"€29,99",No,Yes,1,,No,
+C11018,2024-10-26,Antwerpen,20.0,Organic,Premium,"€35,99",Yes,No,0,,No,
+C10555,2023-04-13,Brussels,35.0,Referral,Classic,29.99,No,No,0,6.0,No,
+C11364,2023-05-30,Henegouwen,23.0,Instagram,Discovery,"15,99",yes,No,0,7.0,Yes,2025-07-12
+C10530,2024-07-19,Brabant wallon,35.0,Facebook Ads,Premium,"35,99",Yes,No,1,,No,
+C11494,13/10/2025,Antwerpen,51.0,Organic,Premium,"€44,99",No,No,1,9.0,No,
+C11905,03/08/2023,Antwerpen,32.0,Referral,Premium,"44,99",No,Yes,0,,No,
+C10988,2024-06-01,Flemish Brabant,27.0,Referral,Classic,"29,99",No,Yes,3,5.0,No,
+C12304,2025-02-16,Liège,22.0,Google Ads,Classic,€ 23.99,yes,Yes,0,7.0,Yes,2025-11-22
+C10906,30/12/2024,Oost-Vlaanderen,42.0,Facebook_Ads,Classic,"€29,99",0,No,0,8.0,No,
+C11964,2024-08-23,,26.0,Instagram,Discovery,15.99,Yes,Yes,1,4.0,No,
+C10368,2025-06-01,Antwerpen,46.0,Organic,Discovery,"19,99",0,No,3,5.0,No,
+C10231,2026-04-20,Vlaams-Brabant,41.0,Google Ads,Premium,44.99,No,No,0,,No,
+C12326,03/05/2024,Liège,40.0,Facebook Ads,Discovery,"€19,99",No,Yes,1,6.0,Yes,2025-12-24
+C10135,01/10/2024,limburg,49.0,Facebook Ads,Classic,"€23,99",yes,No,1,8.0,No,
+C10025,26/07/2024,Antwerpen,37.0,Google_Ads,Classic,29.99,FALSE,Yes,0,7.0,Yes,2024-11-17
+C12153,2026-03-06,Liege,18.0,Referral,Discovery,"€15,99",yes,No,1,7.0,No,
+C11271,2025-05-06,Brussels,28.0,Referral,Classic,23.99,Yes,No,1,,No,
+C12229,2024-08-01,Brussels,27.0,Instagram,Classic,29.99,No,Yes,0,9.0,No,
+C11146,2024-02-19,Hainaut,19.0,Instagram,Classic,29.99,No,No,3,5.0,Yes,2026-07-16
+C10457,2023-07-23,Antwerpen,43.0,Facebook Ads,Discovery,15.99,Yes,Yes,1,7.0,Yes,2025-03-13
+C10508,2023-09-28,Hainaut,45.0,,Classic,23.99,Yes,Yes,2,9.0,No,
+C10964,2023-08-15,Brabant Wallon,33.0,Influencer,Premium,35.99,TRUE,No,0,,No,
+C10727,2024-02-22,Vlaams Brabant,52.0,Google Ads,Discovery,"€15,99",Yes,No,3,6.0,Yes,2024-04-01
+C11044,16/12/2023,Antwerpen,32.0,Referral,Discovery,15.99,yes,Yes,1,6.0,Yes,2026-08-05
+C10192,19/07/2024,Antwerpen,31.0,Instagram,Classic,,Y,No,2,,No,
+C10289,21/09/2024,limburg,57.0,Facebook Ads,Classic,29.99,No,Yes,1,8.0,No,
+C10174,2023-10-04,Liège,22.0,Influencer,Discovery,19.99,no,No,0,5.0,Yes,2023-11-29
+C10679,2024-06-25,Hainaut,44.0,INSTAGRAM,Classic,"€29,99",No,Yes,0,,No,
+C11430,2025-05-27,Antwerpen,41.0,Influencer,Premium,44.99,N,No,1,,No,
+C11809,2024-08-27,Antwerpen,38.0,Facebook Ads,Classic,"29,99",no,Yes,1,,No,
+C10618,2025-07-23,Oost-Vlaanderen,33.0,Google Ads,Classic,"€29,99",no,Yes,3,,No,
+C11694,21/03/2026,NAMUR,46.0,Instagram,Premium,"€35,99",Yes,Yes,5,4.0,No,
+C10651,2023-11-23,Henegouwen,44.0,Instagram,Classic,23.99 EUR,Y,Yes,0,,Yes,2026-09-18
+C10128,2023-01-15,Namur,48.0,Organic,Premium,44.99 EUR,No,No,0,6.0,Yes,2025-06-18
+C10340,27/03/2023,antwerpen ,24.0,Influencer,Discovery,€ 15.99,Yes,Yes,1,5.0,Yes,2023-12-19
+C11592,2024-07-22,Oost-Vlaanderen,23.0,Influencer,Premium,"35,99",TRUE,No,0,9.0,No,
+C10596,2026-04-11,Oost-Vlaanderen,40.0,Organic,Classic,"29,99",N,Yes,1,9.0,No,
+C10993,09/06/2025,Brabant wallon,35.0,Organic,Discovery,19.99 EUR,FALSE,No,1,5.0,No,
+C10233,27/08/2025,Limburg,33.0,INSTAGRAM,Premium,"35,99",1,No,1,8.0,No,
+C10433,28/08/2024,West Vlaanderen,31.0,Organic,Premium,44.99,no,No,3,7.0,No,
+C12018,2024-10-09,Oost-Vlaanderen,56.0,instagram,Classic,23.99 EUR,yes,Yes,0,6.0,Yes,2024-11-18
+C10307,2024-05-21,liège,22.0,Facebook Ads,Premium,"€44,99",no,Yes,1,8.0,Yes,2025-08-08
+C10719,25/10/2025,Oost Vlaanderen,40.0,Instagram,Classic,23.99,1,No,1,9.0,No,
+C12094,02/06/2026,Antwerpen,37.0,Organic,Classic,29.99,No,No,0,8.0,No,
+C10383,17/11/2024,Limburg,49.0, Facebook Ads,Discovery,"€15,99",1,No,0,8.0,Yes,2025-08-12
+C11642,2025-01-23,Henegouwen,36.0,Facebook Ads,Classic,23.99,Y,Yes,2,5.0,Yes,2025-09-03
+C11025,2025-12-12,Oost-Vlaanderen,47.0, Organic,Premium,44.99,No,No,0,9.0,No,
+C12375,2026-04-10,Brussels,18.0,Google Ads,Classic,"29,99",No,Yes,1,7.0,No,
+C11993,2024-03-17,Oost-Vlaanderen,23.0,Influencer,Discovery,"19,99",No,No,0,5.0,Yes,2024-03-27
+C10406,2024-04-12,West-Vlaanderen,23.0,Organic,Classic,23.99,Yes,Yes,0,8.0,Yes,2025-01-24
+C10177,2024-03-01,Brussels,33.0,Instagram,Discovery,"15,99",yes,Yes,1,7.0,Yes,2024-03-15
+C10426,2025-06-22,Oost-Vlaanderen,25.0,Organic,Discovery,"€19,99",N,Yes,1,7.0,No,
+C11575,2024-12-18,Vlaams-Brabant,40.0,Google Ads,Discovery,19.99 EUR,0,No,0,7.0,Yes,2025-10-14
+C11657,2023-07-24,limburg,31.0,Referral,Classic,29.99,FALSE,No,1,10.0,No,
+C11817,20/06/2025,LIMBURG,29.0, Facebook Ads,Discovery,"€19,99",FALSE,No,1,6.0,No,
+C11395,2023-12-27,ANTWERPEN,18.0,Referral,Classic,29.99,0,Yes,2,6.0,No,
+C10184,2024-02-08,Limburg,25.0,Instagram,Premium,44.99,No,Yes,0,8.0,No,
+C11459,2024-12-08,West Vlaanderen,27.0,Organic,Discovery,"19,99",N,No,0,,Yes,2025-11-01
+C12144,27/06/2025,Vlaams Brabant,61.0,Instagram,Discovery,19.99,N,Yes,0,7.0,Yes,2026-07-23
+C11552,2025-05-10,Limburg,18.0, Google Ads,Discovery,"€15,99",TRUE,No,0,6.0,Yes,2026-04-16
+C10630,2026-04-05,Gent,51.0,GOOGLE ADS,Discovery,"€19,99",No,No,2,,No,
+C12378,2026-03-31,Antwerpen,34.0,Referral,Discovery,"€19,99",No,No,1,,No,
+C10789,13/10/2025,Antwerpen,26.0,Google Ads,Discovery,19.99,no,No,1,9.0,Yes,2025-05-12
+C11061,2024-05-21,Liège,49.0,Organic,Discovery,19.99,No,No,1,7.0,Yes,2025-01-17
+C10944,2024-07-31,Waals-Brabant,38.0,Facebook Ads,Classic,29.99,No,Yes,0,,Yes,2024-11-03
+C11848,20/02/2026,BXL,31.0,Instagram,Discovery,15.99,Yes,No,0,9.0,No,
+C11719,2025-10-13,Brabant wallon,67.0,Facebook Ads,Discovery,"15,99",Yes,Yes,0,7.0,Yes,2026-04-29
+C12206,2023-05-21,Antwerpen,49.0,Organic,Discovery,15.99,1,Yes,0,10.0,Yes,2023-07-24
+C11242,2026-06-16,Namen,53.0,Organic,Discovery,19.99 EUR,0,Yes,0,8.0,No,
+C11560,08/03/2023,Antwerpen,50.0,Google Ads,Classic,23.99 EUR,Y,No,1,5.0,Yes,2025-11-14
+C11403,2023-03-19,Antwerpen,36.0,Referral,Premium,44.99,No,Yes,0,8.0,No,
+C11418,04/11/2023,Antw.,31.0,Organic,Classic,"€29,99",No,Yes,0,10.0,Yes,2025-03-16
+C10118,2024-02-03,Limburg,37.0,Google Ads,Discovery,19.99,No,Yes,0,,No,
+C11471,2025-03-01,Limburg,30.0,INSTAGRAM,Classic,29.99,No,Yes,1,7.0,No,
+C10281,23/01/2025,Oost-Vlaanderen,26.0,Facebook Ads,Discovery,19.99,N,No,1,,Yes,2025-03-04
+C10949,25/09/2024,Liège,40.0,Referral,Classic,,No,Yes,0,6.0,Yes,2026-07-17
+C11023,2026-04-13,Brussels,43.0,Instagram,Classic,23.99,Y,Yes,0,8.0,No,
+C11743,2025-10-25,Brussels,40.0,Referral,Classic,"€29,99",N,Yes,0,8.0,No,
+C10929,21/02/2023,Vlaams-Brabant,44.0,Organic,Discovery,"19,99",FALSE,Yes,0,,No,
+C12174,10/05/2024,Antwerpen,18.0,Facebook Ads,Discovery,15.99,yes,No,0,7.0,Yes,2024-07-18
+C10366,12/12/2025,Antwerpen,32.0,INSTAGRAM,Classic,"29,99",no,Yes,0,,Yes,2026-08-02
+C11593,14/11/2024,Antwerpen,54.0,Google Ads,Classic,"23,99",Yes,No,0,8.0,No,
+C12385,2026-02-04,Antwerpen,52.0,Google Ads,Discovery,15.99,yes,Yes,3,4.0,Yes,2026-03-13
+C11818,2023-09-04,BXL,24.0,Google Ads,Discovery,"€19,99",No,Yes,0,,Yes,2024-06-13
+C11216,07/06/2023,Vlaams-Brabant,35.0,Organic,Classic,29.99,No,No,2,7.0,No,
+C10203,2025-11-04,West-Vlaanderen,23.0, Google Ads,Classic,€ 29.99,0,Yes,0,,No,
+C11883,2025-06-23,Antwerpen,21.0,Referral,Premium,"44,99",No,No,0,,No,
+C10120,2026-02-08,Vlaams-Brabant,37.0,Referral,Classic,"€29,99",No,Yes,1,7.0,No,
+C10283,2025-11-24,Gent,38.0, Google Ads,Discovery,"15,99",yes,No,0,5.0,No,
+C11232,09/06/2026,BXL,65.0,Referral,Discovery,"15,99",Yes,No,1,6.0,No,
+C11450,11/07/2024,limburg,35.0,Instagram,Discovery,"15,99",Yes,Yes,0,9.0,Yes,2024-08-05
+C10275,2024-11-29,Brussels,37.0,Influencer,Premium,44.99,N,Yes,2,,No,
+C10856,2024-09-02,Hainaut,50.0,REFERRAL,Discovery,"19,99",No,Yes,2,7.0,Yes,2025-12-25
+C10855,2024-10-19,Vlaams-Brabant,27.0,Facebook Ads,Discovery,15.99,Y,Yes,3,8.0,Yes,2025-06-06
+C10360,2023-08-09,Luik,41.0,Instagram,Premium,35.99,TRUE,No,0,5.0,No,
+C11749,2024-05-21,Brussels,44.0,ORGANIC,Discovery,19.99,no,Yes,1,7.0,No,
+C11462,01/10/2025,Antwerpen,47.0,Organic,Classic,"€29,99",no,Yes,0,9.0,No,
+C10705,2024-07-25,Brabant wallon,19.0,Instagram,Premium,"44,99",N,Yes,0,,No,
+C10286,14/02/2026,West-Vlaanderen,27.0,Influencer,Classic,"€23,99",TRUE,Yes,1,8.0,No,
+C11374,26/05/2023,Oost-Vlaanderen,48.0,Organic,Classic,"€23,99",Y,Yes,0,10.0,No,
+C10629,06/02/2023,Oost-Vlaanderen,56.0,Instagram,Classic,23.99,1,Yes,1,,Yes,2023-05-21
+C10785,2024-08-09,Gent,46.0,Organic,Classic,€ 23.99,Yes,Yes,0,7.0,No,
+C10423,2025-01-14,Limburg,,Organic,Classic,"€29,99",No,Yes,0,8.0,No,
+C11717,2025-05-24,Gent,33.0,Facebook Ads,Discovery,"15,99",Y,No,2,5.0,Yes,2025-08-06
+C10911,2023-11-11,West-Vlaanderen,45.0,Instagram,Classic,29.99,No,No,0,,No,
+C11505,2024-01-07,Limburg,24.0,Organic,Classic,29.99,No,No,1,7.0,No,
+C10742,2023-02-13,Brussels,25.0,Google Ads,Classic,"€29,99",no,Yes,0,6.0,No,
+C10065,2025-11-17,Hainaut,999.0,Google Ads,Classic,29.99,N,Yes,2,5.0,No,
+C11559,2024-05-23,Brussels,24.0,Referral,Discovery,"€15,99",1,Yes,0,8.0,No,
+C11929,07/01/2025,Bruxelles,39.0,Facebook Ads,Discovery,"19,99",N,Yes,1,6.0,Yes,2026-05-16
+C10764,2023-11-14,Antwerpen,42.0,Referral,Discovery,19.99,N,Yes,2,7.0,Yes,2024-05-02
+C10642,2024-01-08,ANTWERPEN,46.0,Google Ads,Classic,29.99,No,Yes,1,6.0,Yes,2026-07-15
+C10230,2025-02-20,Liège,39.0, Instagram,Classic,"€23,99",yes,Yes,6,,No,
+C11537,2023-05-13,Vlaams Brabant,48.0,Google Ads,Classic,"29,99",No,No,0,9.0,Yes,2024-10-08
+C11655,2025-04-30,Vlaams-Brabant,38.0,Google Ads,Classic,"29,99",no,No,0,,Yes,2026-08-31
+C10786,2023-11-23,Vlaams-Brabant,42.0,Referral,Discovery,19.99,N,Yes,3,7.0,Yes,2026-02-19
+C11249,2026-01-19,Brabant wallon,38.0,Referral,Classic,"29,99",no,Yes,0,7.0,No,
+C12293,2024-03-31,Oost-Vlaanderen,33.0,Referral,Premium,44.99,No,No,2,7.0,No,
+C11514,02/03/2023,Henegouwen,31.0,Instagram,Premium,"44,99",No,Yes,2,4.0,Yes,2026-01-27
+C11011,2025-12-18,Brabant wallon,37.0,Facebook Ads,Classic,"€23,99",Yes,Yes,1,7.0,No,
+C10374,2026-05-03,Brussels,33.0,Facebook Ads,Premium,"44,99",no,No,2,8.0,No,
+C12172,2023-09-02,Bruxelles,33.0,Facebook Ads,Classic,29.99,no,No,2,,Yes,2026-07-10
+C11446,2023-04-24,Oost-Vlaanderen,38.0,Instagram,Discovery,19.99,0,Yes,2,7.0,Yes,2025-12-14
+C11175,24/04/2024,Liège,28.0,Facebook Ads,Discovery,19.99,0,Yes,1,9.0,Yes,2025-09-14
+C10297,2023-07-18,Liège,49.0,Instagram,Premium,€ 44.99,N,No,2,7.0,Yes,2026-01-28
+C11820,16/08/2024,Hainaut,43.0,Instagram,Classic,23.99,Yes,No,1,,Yes,2024-10-12
+C10099,15/02/2023,LIMBURG,44.0,Instagram,Classic,"29,99",no,No,0,8.0,No,
+C11379,2023-08-05,Antwerp,22.0,Referral,Classic,"€23,99",Yes,Yes,0,8.0,No,
+C11870,2026-02-16,Vlaams-Brabant,999.0,Facebook Ads,Discovery,"€19,99",No,No,2,7.0,No,
+C11173,2025-01-28,Liège,27.0,Instagram,Premium,"€35,99",Y,Yes,0,6.0,No,
+C10529,2026-01-28,BXL,44.0,Google Ads,Classic,"€29,99",N,Yes,0,8.0,No,
+C11840,15/11/2024,Limburg,37.0, Instagram,Classic,29.99,No,No,0,7.0,No,
+C12259,2024-08-16,West Flanders,41.0,Referral,Classic,29.99,No,No,0,,No,
+C12148,2024-04-21,Limburg,,Facebook Ads,Premium,"€35,99",TRUE,No,1,,Yes,2024-11-13
+C10185,2025-08-31,liège,43.0,Facebook Ads,Classic,23.99 EUR,1,Yes,6,2.0,Yes,2025-11-20
+C11316,12/07/2025,Liège,31.0,Organic,Discovery,"€19,99",0,No,3,,Yes,2025-07-23
+C10836,2026-02-23,NAMUR,37.0,Instagram,Discovery,"19,99",N,Yes,3,,No,
+C12010,30/09/2023,Oost Vlaanderen,43.0,Referral,Classic,€ 29.99,No,No,0,10.0,No,
+C11398,01/08/2024,Antwerpen,25.0,Google Ads,Discovery,"19,99",No,No,0,9.0,No,
+C11688,2023-10-22,Brabant wallon,22.0,Facebook Ads,Classic,29.99,No,No,0,8.0,No,
+C10511,13/01/2024,Brussels,53.0,Facebook Ads,Premium,44.99,no,No,3,8.0,Yes,2025-08-05
+C11341,2026-02-22,West Flanders,18.0, Referral,Classic,"€29,99",0,Yes,1,7.0,No,
+C11078,17/01/2026,LIMBURG,34.0,Facebook Ads,Classic,23.99,Yes,Yes,1,7.0,No,
+C11322,2024-12-25,Limburg,22.0,Facebook Ads,Discovery,15.99,Yes,Yes,0,9.0,Yes,2025-02-02
+C12213,2024-12-16,Oost-Vlaanderen,39.0,Organic,Discovery,15.99 EUR,Yes,Yes,1,,No,
+C10151,30/07/2025,Antwerpen,34.0,Instagram,Premium,35.99 EUR,1,No,0,7.0,No,
+C11475,17/08/2024,Liege,42.0,Facebook Ads,Classic,"€29,99",N,Yes,0,6.0,Yes,2025-12-11
+C11123,2024-08-21,Brussel,39.0,Instagram,Discovery,"€19,99",0,No,1,,Yes,2025-08-06
+C11053,2025-11-28,Hainaut,,,Classic,"€29,99",No,Yes,1,4.0,No,
+C11609,2024-03-05,Liège,41.0,Organic,Classic,29.99,no,Yes,1,,Yes,2025-04-30
+C12226,2023-07-15,Vlaams Brabant,50.0, Google Ads,Classic,29.99,0,Yes,2,,No,
+C10023,10/04/2023,Limburg,25.0,Instagram,Discovery,"15,99",Yes,No,2,,No,
+C10158,2026-04-22,Vlaams-Brabant,22.0,INSTAGRAM,Discovery,€ 15.99,Y,Yes,1,,No,
+C12270,2024-03-01,Antwerpen,18.0, Referral,Classic,29.99,No,Yes,1,7.0,Yes,2025-03-13
+C10873,2023-05-29,antwerpen ,51.0,referral,Classic,"€29,99",N,No,0,9.0,No,
+C12358,08/04/2025,,18.0,Google Ads,Classic,"€29,99",No,Yes,2,,No,
+C12040,13/02/2026,NAMUR,45.0,Referral,Discovery,19.99,no,No,0,,Yes,2026-06-04
+C11882,2023-04-28,Brussels,36.0,Referral,Classic,29.99,No,Yes,0,6.0,No,
+C12034,14/03/2023,brussels,59.0,Facebook_Ads,Classic,23.99 EUR,Yes,No,0,7.0,No,
+C11370,2024-09-18,Liège,29.0,Organic,Classic,"29,99",N,No,2,,Yes,2026-03-29
+C10311,2026-05-15,Liège,46.0,Referral,Premium,"44,99",No,No,0,6.0,No,
+C10351,2024-04-14,Oost-Vlaanderen,,Instagram,Premium,€ 44.99,No,Yes,0,8.0,No,
+C10548,2024-11-11,Namur,22.0,Influencer,Premium,44.99,FALSE,No,1,,Yes,2026-04-25
+C11612,2025-09-01,Brussels,38.0,Google Ads,Discovery,15.99 EUR,Yes,No,0,8.0,No,
+C10306,26/11/2024,Vlaams-Brabant,,Facebook Ads,Discovery,15.99 EUR,Y,No,0,7.0,Yes,2026-02-09
+C10287,2023-10-21,Brabant wallon,,Google Ads,Classic,29.99 EUR,0,No,1,6.0,No,
+C12058,2025-02-20,Oost-Vlaanderen,39.0,Instagram,Classic,€ 29.99,FALSE,No,0,7.0,No,
+C10841,2025-01-08,Liège,34.0,Organic,Classic,29.99,No,Yes,0,6.0,No,
+C11317,2025-11-18,Hainaut,28.0,,Classic,€ 29.99,FALSE,Yes,3,,No,
+C12210,2026-06-08,Brussels,38.0,Instagram,Classic,"29,99",No,No,1,,No,
+C10670,2024-07-05,Brussels,32.0,Instagram,Discovery,"15,99",Y,No,1,7.0,Yes,2024-10-14
+C11808,15/11/2023,West Vlaanderen,,Google Ads,Discovery,"€19,99",0,No,0,70.0,Yes,2024-07-19
+C10693,2023-01-29,Antw.,42.0,REFERRAL,Classic,23.99,Yes,No,4,5.0,No,
+C11917,2025-11-30,Liège,23.0,Influencer,Premium,44.99,No,Yes,0,7.0,Yes,2026-06-03
+C10741,2023-12-31,Vlaams Brabant,39.0,Facebook Ads,Discovery,19.99,No,No,0,9.0,No,
+C11237,12/03/2025,Liège,28.0,Influencer,Discovery,€ 15.99,Y,Yes,1,,Yes,2026-08-20
+C11886,2024-07-19,Liège,45.0,Facebook Ads,Discovery,15.99,Yes,Yes,1,5.0,Yes,2026-05-16
+C10013,09/10/2023,hainaut ,32.0,Google Ads,Discovery,19.99,No,No,1,5.0,No,
+C11333,2024-12-30,Antwerpen,40.0,facebook ads,Discovery,15.99,TRUE,No,0,,No,
+C10514,2024-06-28,Oost-Vlaanderen,47.0,Instagram,Premium,35.99,TRUE,No,3,5.0,No,
+C10409,10/03/2026,West-Vlaanderen,32.0,Referral,Premium,"44,99",No,Yes,1,7.0,No,
+C10761,06/06/2025,Oost-Vlaanderen,54.0,Instagram,Classic,"€29,99",No,No,0,8.0,No,
+C10313,2023-09-21,Antwerpen,41.0,Facebook Ads,Premium,35.99 EUR,1,Yes,0,,No,
+C11775,07/12/2025,Oost-Vlaanderen,70.0,Influencer,Classic,"23,99",1,Yes,1,8.0,No,
+C11057,15/04/2026,West Flanders,57.0,Organic,Classic,"€29,99",0,No,0,7.0,No,
+C10649,2024-11-17,Antwerpen,44.0,Instagram,Classic,€ 23.99,Yes,Yes,1,6.0,No,
+C11689,25/09/2023,ANTWERPEN,38.0,Google Ads,Classic,23.99,Yes,Yes,3,6.0,No,
+C11453,2024-10-16,Liège,44.0,Instagram,Discovery,"15,99",Yes,Yes,0,6.0,Yes,2026-05-20
+C10382,19/11/2023,Antwerpen,32.0,Organic,Discovery,19.99,No,No,0,,No,
+C11605,2026-02-09,Liege,30.0,,Classic,"29,99",No,No,1,6.0,Yes,2026-05-21
+C11538,2023-04-27,Antwerpen,,Facebook Ads,Premium,44.99,No,No,2,,No,
+C10650,2023-01-09,East Flanders,46.0,Facebook Ads,Classic,23.99,Yes,No,0,9.0,Yes,2026-07-05
+C12064,22/01/2024,Brabant wallon,63.0,Instagram,Classic,23.99,Y,No,1,8.0,No,
+C10891,14/04/2026,Brussels,43.0,Organic,Discovery,"€19,99",No,No,0,7.0,No,
+C10263,2024-08-30,East Flanders,19.0, Facebook Ads,Classic,23.99,Yes,Yes,0,,Yes,2026-09-06
+C12111,2024-10-17,Antw.,41.0,Influencer,Classic,"29,99",No,Yes,0,9.0,No,
+C11509,2025-04-24,Brussels,,Instagram,Classic,29.99,no,Yes,2,8.0,No,
+C10415,2025-10-06,Hainaut,28.0,Referral,Discovery,19.99,FALSE,Yes,4,,Yes,2025-11-27
+C11340,2025-08-31,Gent,,Google_Ads,Classic,"€29,99",no,No,1,5.0,No,
+C10358,08/09/2024,Oost-Vlaanderen,34.0,Instagram,Classic,23.99 EUR,yes,No,1,,Yes,2025-11-02
+C11114,2025-02-13,Antwerpen,40.0,Influencer,Classic,"23,99",Yes,No,1,8.0,No,
+C10008,2024-02-06,Brussels,36.0,Referral,Premium,€ 35.99,TRUE,Yes,2,7.0,No,
+C11394,2025-04-20,Antwerpen,31.0, Instagram,Classic,29.99,FALSE,Yes,1,10.0,No,
+C10316,2024-05-22,Antwerpen,59.0,Google Ads,Classic,"29,99",0,No,1,6.0,No,
+C10304,22/11/2025,Liège,23.0,Google Ads,Classic,23.99,Yes,Yes,6,4.0,Yes,2026-02-15
+C10427,2026-06-08,Limburg,33.0,Instagram,Classic,29.99,0,Yes,2,6.0,No,
+C10105,2023-11-16,Hainaut,65.0,Google Ads,Discovery,15.99,Yes,No,2,5.0,Yes,2023-11-27
+C11413,2025-09-05,Brussels,43.0,Google Ads,Premium,"€44,99",no,No,1,,No,
+C10121,18/02/2025,Brussels,51.0,Organic,Classic,29.99,N,No,0,8.0,No,
+C12082,2025-08-16,liège,47.0,Google Ads,Discovery,19.99,No,Yes,2,,Yes,2026-07-19
+C11234,2023-10-10,Vlaams-Brabant,30.0,Google Ads,Classic,29.99,no,Yes,1,,No,
+C11832,2023-01-28,Bruxelles,44.0,Organic,Discovery,"19,99",0,Yes,0,7.0,No,
+C10944,2024-07-31,Waals-Brabant,38.0,Facebook Ads,Classic,29.99,No,Yes,0,,Yes,2024-11-03
+C11541,2024-12-16,Hainaut,26.0,Referral,Classic,29.99,FALSE,Yes,0,,Yes,2025-06-21
+C10115,2024-12-24,Namur,38.0,Organic,Classic,29.99,FALSE,No,1,,Yes,2026-01-13
+C10838,09/06/2026,Brussels,53.0,,Premium,35.99,Y,No,1,6.0,No,
+C11476,06/09/2023,Antwerpen,25.0,Facebook Ads,Premium,"€44,99",FALSE,Yes,0,6.0,No,
+C12282,2025-12-04,Bruxelles,26.0,Google Ads,Premium,44.99,N,No,1,10.0,No,
+C10807,2023-09-06,Antwerpen,26.0,Google Ads,Classic,,0,Yes,0,,Yes,2023-11-13
+C10672,2023-05-04,Antwerpen,39.0,Instagram,Discovery,19.99,N,Yes,1,7.0,No,
+C10976,2025-10-13,Antw.,46.0,Instagram,Classic,29.99,No,Yes,0,7.0,No,
+C10874,2023-09-20,BXL,30.0,Referral,Discovery,"€19,99",No,Yes,2,7.0,No,
+C11876,02/01/2026,Namur,44.0,Instagram,Discovery,15.99 EUR,Y,Yes,0,6.0,Yes,2026-01-24
+C10973,2025-05-16,Limburg,45.0,Facebook Ads,Classic,23.99 EUR,yes,Yes,2,8.0,Yes,2026-03-12
+C10591,2023-09-13,West Flanders,32.0,Organic,Premium,44.99,N,Yes,1,,No,
+C11289,24/07/2025,liège,42.0,Google Ads,Classic,€ 29.99,No,Yes,1,,Yes,2026-07-30
+C11641,2024-05-25,West-Vlaanderen,38.0,Google Ads,Classic,"23,99",Yes,Yes,1,7.0,Yes,2025-11-12
+C12131,21/12/2023,Brussels,38.0,INSTAGRAM,Discovery,€ 19.99,No,Yes,0,,Yes,2025-02-13
+C12227,2024-12-20,Oost-Vlaanderen,39.0,Organic,Discovery,15.99,TRUE,No,1,9.0,No,
+C10801,2025-06-06,Oost-Vlaanderen,,Google Ads,Discovery,19.99,no,Yes,0,8.0,Yes,2025-08-27
+C10552,16/01/2025,Antwerpen,31.0,Instagram,Classic,"29,99",N,Yes,0,60.0,No,
+C10087,2023-04-04,Liège,35.0,influencer,Premium,"35,99",yes,No,1,,Yes,2023-09-24
+C11604,2024-01-11,ANTWERPEN,48.0,Influencer,Discovery,15.99,yes,No,0,8.0,Yes,2024-03-08
+C12361,2024-07-17,Antwerpen,38.0,Referral,Premium,44.99,No,No,0,,No,
+C11567,2023-05-31,West-Vlaanderen,39.0,Organic,Classic,"29,99",FALSE,Yes,0,7.0,Yes,2024-11-09
+C11102,2025-06-27,Brussels,45.0,Organic,Classic,"€23,99",Yes,No,1,9.0,No,
+C12308,2023-03-01,West-Vlaanderen,42.0,Google Ads,Premium,"44,99",0,Yes,1,,Yes,2024-06-05
+C10986,26/01/2026,Hainaut,66.0,Referral,Classic,29.99,no,No,4,,No,
+C10543,2023-11-21,Oost-Vlaanderen,51.0,Facebook Ads,Classic,"29,99",no,Yes,0,8.0,Yes,2026-06-07
+C12187,12/05/2026,Liège,27.0,Influencer,Classic,29.99 EUR,No,No,4,4.0,No,
+C12168,14/08/2023,Brussels,39.0,GOOGLE ADS,Classic,"29,99",0,Yes,0,7.0,Yes,2024-04-20
+C10494,30/01/2024,Vlaams-Brabant,35.0,Facebook Ads,Classic,"23,99",yes,No,0,,Yes,2024-09-21
+C12365,12/03/2025,Antw.,43.0,Google Ads,Classic,23.99,yes,Yes,0,8.0,No,
+C12209,2025-10-09,West Vlaanderen,50.0,Influencer,Discovery,"€19,99",N,Yes,0,7.0,Yes,2026-01-25
+C11468,2023-06-27,Antwerpen,38.0,Influencer,Premium,€ 44.99,no,No,0,8.0,No,
+C10273,15/09/2023,Hainaut,29.0,Referral,Classic,29.99,no,No,0,8.0,No,
+C10071,2026-05-22,West-Vlaanderen,43.0,Instagram,Premium,"44,99",0,Yes,1,9.0,No,
+C10063,05/05/2026,Henegouwen,37.0,Facebook Ads,Discovery,19.99,0,Yes,3,,Yes,2026-07-18
+C11451,30/06/2024,West-Vlaanderen,34.0,Instagram,Discovery,19.99,No,No,1,6.0,No,
+C10736,2023-05-01,West-Vlaanderen,41.0,Instagram,Discovery,€ 19.99,No,No,0,,Yes,2026-07-26
+C11845,2025-08-07,Oost-Vlaanderen,34.0,Google Ads,Discovery,€ 19.99,N,No,1,,No,
+C11303,2025-06-21,Limburg,49.0,Referral,Discovery,"€19,99",No,No,0,6.0,Yes,2026-01-11
+C11309,2023-01-25,Hainaut,,Google Ads,Classic,23.99,Yes,Yes,0,7.0,Yes,2026-08-19
+C10500,2025-05-12,Oost-Vlaanderen,38.0,Organic,Discovery,"15,99",Yes,Yes,2,8.0,No,
+C10677,03/12/2025,Vlaams-Brabant,33.0,Instagram,Classic,23.99 EUR,Yes,No,1,,Yes,2026-03-17
+C10915,2024-10-16,Liège,38.0,Organic,Discovery,19.99,No,Yes,4,,Yes,2025-08-20
+C11447,2023-05-22,brussels,37.0,Instagram,Classic,23.99,Yes,Yes,0,8.0,Yes,2024-11-12
+C10272,2024-12-12,LIMBURG,20.0,Influencer,Classic,"€23,99",Yes,Yes,2,8.0,No,
+C10819,2025-10-19,NAMUR,51.0,Referral,Classic,"€29,99",No,No,2,5.0,No,
+C10205,2024-03-21,Brussels,22.0,Influencer,Discovery,"15,99",Yes,No,0,9.0,Yes,2024-12-18
+C11054,2026-06-05,Limburg,27.0,Google Ads,Discovery,€ 19.99,N,Yes,0,7.0,No,
+C10744,23/06/2023,brussels,22.0,Instagram,Discovery,15.99,Yes,Yes,0,9.0,No,
+C10557,05/06/2025,Oost-Vlaanderen,,Influencer,Classic,23.99,1,Yes,0,7.0,No,
+C10377,2026-06-19,Namur,37.0,Instagram,Premium,"€44,99",no,Yes,2,4.0,No,
+C10535,2023-06-30,Liège,18.0,Referral,Classic,29.99,No,Yes,2,,Yes,2025-12-14
+C11381,2023-06-10,Brussels,50.0,Referral,Discovery,"€15,99",TRUE,No,2,8.0,Yes,2025-12-03
+C11908,11/05/2023,Liège,51.0,Instagram,Premium,35.99 EUR,Yes,Yes,0,,Yes,2025-07-25
+C10881,2023-05-25,West-Vlaanderen,33.0,Instagram,Classic,29.99,No,Yes,1,5.0,Yes,2023-10-30
+C10198,2024-11-05,Liège,44.0,Google Ads,Classic,29.99,No,No,2,,Yes,2026-09-18
+C10561,11/11/2024,Limburg,23.0,Influencer,Discovery,15.99,Yes,Yes,4,4.0,Yes,2024-11-30
+C10685,03/01/2025,Oost-Vlaanderen,39.0,Facebook Ads,Classic,29.99,No,Yes,0,80.0,Yes,2026-05-15
+C12366,2025-12-29,Oost-Vlaanderen,33.0,Facebook Ads,Discovery,"€15,99",1,Yes,0,,No,
+C10590,2026-03-17,Liege,30.0,Referral,Classic,29.99,0,No,2,4.0,No,
+C10519,2023-09-02,Vlaams-Brabant,52.0,Influencer,Premium,"35,99",Yes,Yes,0,9.0,Yes,2025-05-23
+C10308,2025-11-07,Limburg,36.0,Facebook Ads,Discovery,"€15,99",1,No,0,,Yes,2025-11-24
+C12029,2023-01-30,Vlaams-Brabant,44.0,Influencer,Discovery,19.99,N,Yes,0,7.0,No,
+C12106,2025-03-24,Antwerpen,32.0,Referral,Classic,"23,99",TRUE,Yes,0,80.0,No,
+C12030,2023-07-28,Liège,18.0,Instagram,Classic,29.99 EUR,No,Yes,0,10.0,Yes,2024-06-21
+C10059,2026-01-04,West-Vlaanderen,33.0,Organic,Discovery,19.99 EUR,N,Yes,0,7.0,No,
+C11997,2025-01-22,Brussels,61.0,Influencer,Discovery,19.99,FALSE,Yes,1,7.0,No,
+C10759,2025-10-18,West-Vlaanderen,23.0,Referral,Classic,29.99 EUR,N,No,1,6.0,No,
+C10207,13/02/2026,Antwerpen,47.0,Referral,Discovery,15.99,yes,Yes,0,7.0,No,
+C11918,2023-06-17,West-Vlaanderen,48.0,Influencer,Discovery,€ 15.99,Yes,No,0,9.0,Yes,2024-11-09
+C10767,2024-03-05,West-Vlaanderen,42.0,Organic,Discovery,"15,99",Y,Yes,0,6.0,Yes,2025-09-10
+C10802,14/02/2024,Namur,29.0,Influencer,Premium,"35,99",Y,Yes,0,,No,
+C10162,2024-04-11,Oost-Vlaanderen,,Google Ads,Premium,44.99,FALSE,Yes,1,7.0,No,
+C11928,2025-04-21,West-Vlaanderen,18.0,Instagram,Premium,35.99,Yes,Yes,0,8.0,No,
+C10526,2026-01-18,Antwerpen,35.0,Instagram,Classic,"23,99",Yes,No,0,,No,
+C11889,2024-06-30,Namur,18.0,Facebook Ads,Classic,23.99,Yes,No,2,5.0,No,
+C10256,2025-09-25,Antwerpen,44.0,Google Ads,Premium,44.99 EUR,no,Yes,2,8.0,No,
+C10506,2023-03-25,Flemish Brabant,34.0,Facebook Ads,Discovery,"15,99",1,No,3,5.0,Yes,2023-04-08
+C11859,31/10/2024,Namur,41.0,Influencer,Classic,29.99,No,Yes,2,,Yes,2025-07-19
+C12072,2025-03-19,Oost Vlaanderen,45.0,Organic,Classic,29.99,No,Yes,2,9.0,No,
+C12179,2026-04-06,Vlaams-Brabant,35.0,Google Ads,Discovery,"€15,99",Y,Yes,0,10.0,Yes,2026-04-26
+C10788,2025-05-08,Vlaams-Brabant,38.0,Google Ads,Discovery,"€15,99",1,Yes,3,4.0,Yes,2025-05-29
+C11731,2024-04-02,Namur,45.0,Facebook Ads,Classic,23.99,Yes,Yes,1,7.0,Yes,2025-07-19
+C10020,2023-02-13,Brussels,55.0,Instagram,Classic,"23,99",Yes,Yes,2,,No,
+C11330,2025-02-10,Vlaams-Brabant,45.0,Google Ads,Classic,"23,99",Yes,Yes,1,6.0,No,
+C10990,2023-02-05,Brussels,52.0,Google Ads,Discovery,19.99,N,Yes,0,8.0,Yes,2023-11-15
+C12310,2024-05-08,Antwerpen,20.0,Instagram,Classic,"€29,99",0,No,2,8.0,No,
+C10381,24/06/2026,West-Vlaanderen,29.0, Referral,Discovery,"€15,99",TRUE,Yes,0,7.0,No,
+C11195,2026-03-28,NAMUR,38.0,Influencer,Classic,23.99 EUR,Y,Yes,3,4.0,Yes,2026-05-21
+C10538,2025-09-17,Antwerpen,33.0,Instagram,Classic,"23,99",Yes,No,1,10.0,No,
+C12350,2026-05-15,Antwerpen,47.0,Google Ads,Discovery,15.99,Y,No,0,,No,
+C12348,07/09/2023,Namur,28.0,Influencer,Classic,29.99 EUR,No,Yes,2,,Yes,2024-06-22
+C10083,2024-01-22,Hainaut,50.0,Google Ads,Classic,29.99,0,Yes,0,8.0,No,
+C10792,2025-05-13,Antwerpen,43.0, Instagram,Discovery,"€15,99",TRUE,Yes,1,,No,
+C12165,2023-07-01,Antwerpen,30.0, Google Ads,Premium,35.99,1,Yes,2,6.0,No,
+C11163,2024-09-07,Brussels,21.0,Google Ads,Classic,29.99,FALSE,Yes,0,7.0,No,
+C12252,2026-03-05,Brussels,38.0,Instagram,Discovery,15.99,1,Yes,0,7.0,No,
+C10270,2023-02-03,Namen,33.0,Influencer,Discovery,"€19,99",No,No,1,,Yes,2026-02-27
+C12232,2024-10-31,Brussels,46.0,Instagram,Premium,"35,99",yes,Yes,0,,Yes,2024-12-10
+C11085,2024-10-18,Hainaut,38.0,Facebook Ads,Classic,23.99,Yes,No,1,7.0,Yes,2025-01-08
+C11973,2026-05-02,Gent,22.0,Referral,Classic,"€29,99",FALSE,Yes,1,7.0,No,
+C11387,2024-02-26,Brabant wallon,47.0,Google Ads,Classic,23.99,1,Yes,0,,Yes,2025-01-20
+C11517,2023-08-05,BXL,50.0,Facebook Ads,Discovery,19.99 EUR,no,No,1,7.0,No,
+C12376,23/02/2023,Namur,46.0,Google Ads,Classic,23.99,Yes,Yes,0,,Yes,2025-07-12
+C11777,17/01/2023,West-Vlaanderen,34.0,Instagram,Classic,29.99,No,Yes,0,8.0,Yes,2023-12-03
+C10429,2024-08-15,Henegouwen,45.0,Google Ads,Discovery,19.99,No,Yes,1,5.0,Yes,2025-11-22
+C11117,2025-03-19,Antwerpen,34.0,Google Ads,Discovery,"€15,99",TRUE,No,0,,Yes,2025-05-03
+C12145,2026-01-15,West-Vlaanderen,18.0,Facebook Ads,Classic,29.99,N,Yes,0,9.0,No,
+C12156,2024-11-24,Limburg,38.0,Organic,Classic,"€29,99",No,No,0,,No,
+C10458,2023-10-04,liège,51.0,Google Ads,Discovery,"19,99",No,Yes,0,7.0,Yes,2025-06-26
+C10078,2024-03-12,LIMBURG,24.0,Instagram,Classic,29.99,no,Yes,0,,Yes,2025-06-07
+C11151,2025-12-27,Liège,57.0,Facebook Ads,Classic,23.99,yes,Yes,2,,No,
+C10032,22/05/2024,Antwerpen,35.0,Google Ads,Discovery,19.99,N,No,0,8.0,Yes,2025-05-03
+C11037,21/03/2026,Hainaut,38.0,Influencer,Classic,23.99,Yes,Yes,0,,Yes,2026-04-14
+C10857,09/05/2026,Brussels,31.0,Instagram,Premium,35.99,Yes,Yes,0,6.0,No,
+C12194,27/12/2024,West-Vlaanderen,43.0,Google Ads,Classic,"29,99",No,No,1,,No,
+C10380,02/02/2024,Oost-Vlaanderen,18.0,referral,Classic,€ 29.99,FALSE,No,1,6.0,Yes,2025-04-12
+C10226,2026-05-30,East Flanders,34.0, Facebook Ads,Discovery,"€19,99",No,Yes,0,7.0,No,
+c10082 ,2025-12-20,Antwerpen,49.0,Referral,Classic,23.99,yes,Yes,0,,No,
+C11131,2024-02-29,Hainaut,38.0,Instagram,Classic,29.99,no,Yes,1,,Yes,2025-12-12
+C10715,2025-02-28,ANTWERPEN,40.0,Organic,Classic,29.99,No,No,3,,No,
+C11260,2023-11-27,Limburg,43.0,Referral,Discovery,€ 19.99,No,No,1,8.0,No,
+C10686,31/08/2023,West-Vlaanderen,18.0,Facebook Ads,Premium,35.99,yes,Yes,0,9.0,Yes,2023-10-05
+C12083,2025-08-18,Brussels,28.0,Facebook Ads,Discovery,15.99 EUR,Y,Yes,0,8.0,Yes,2025-08-27
+C11435,10/09/2025,Antwerpen,25.0,Instagram,Discovery,"19,99",No,Yes,2,,Yes,2025-12-22
+C10305,2023-08-04,West Vlaanderen,40.0,Influencer,Premium,44.99,FALSE,Yes,0,8.0,No,
+C10209,2023-04-21,Brussels,24.0,Instagram,Premium,€ 44.99,FALSE,Yes,0,9.0,Yes,2024-08-24
+C12242,2024-02-19,Oost-Vlaanderen,42.0,Influencer,Discovery,19.99,N,Yes,0,8.0,No,
+C11583,18/11/2023,Antwerpen,41.0,Instagram,Classic,23.99,Yes,No,0,,No,
+C11683,2026-06-23,Namur,33.0,Facebook Ads,Discovery,"€19,99",no,Yes,3,,Yes,2026-08-12
+C11673,2023-02-21,Limburg,55.0,Google Ads,Classic,"€29,99",N,No,1,7.0,Yes,2024-01-30
+C11080,2024-07-04,East Flanders,29.0,Google Ads,Classic,"29,99",No,No,0,7.0,No,
+C10008,2024-02-06,Brussels,36.0,Referral,Premium,€ 35.99,TRUE,Yes,2,7.0,No,
+C10829,2025-03-27,Vlaams Brabant,43.0,Instagram,Premium,44.99,no,Yes,0,,No,
+C12002,2024-05-12,Vlaams-Brabant,30.0,Organic,Discovery,19.99,0,Yes,0,7.0,No,
+C12096,2024-05-18,Antwerpen,51.0,Instagram,Premium,"€35,99",Yes,No,0,9.0,No,
+C11014,2024-02-11,Brabant Wallon,48.0,Instagram,Discovery,,Y,Yes,2,8.0,No,
+C11361,2025-11-17,West-Vlaanderen,18.0,Instagram,Premium,"35,99",Yes,No,0,10.0,Yes,2026-03-04
+C10483,2024-03-30,East Flanders,45.0,Instagram,Discovery,19.99,N,Yes,1,6.0,Yes,2025-04-20
+C11861,2024-07-01,Luik,35.0,Instagram,Classic,29.99,N,Yes,1,5.0,Yes,2024-08-26
+C10277,2025-11-03,Antwerp,50.0,Facebook Ads,Classic,"€23,99",Y,Yes,3,6.0,No,
+C11807,05/10/2025,Gent,34.0,Organic,Classic,"29,99",No,No,0,,No,
+C10221,2026-06-18,Antwerpen,60.0,Referral,Premium,"44,99",no,Yes,0,9.0,No,
+C11187,2025-08-09,Bruxelles,48.0,Instagram,Discovery,15.99,yes,Yes,2,,No,
+C10571,08/11/2025,East Flanders,24.0,Instagram,Premium,35.99,Yes,Yes,0,9.0,No,
+C10411,2026-05-11,Antw.,40.0,Instagram,Premium,44.99,No,No,1,,No,
+C10506,2023-03-25,Flemish Brabant,34.0,Facebook Ads,Discovery,"15,99",1,No,3,5.0,Yes,2023-04-08
+C11869,2023-01-05,Namen,27.0,Instagram,Classic,29.99,no,Yes,2,,Yes,2023-12-27
+C10585,24/03/2025,Limburg,57.0,Google Ads,Discovery,"19,99",N,Yes,0,,No,
+C11989,2025-10-18,Liège,27.0,Facebook Ads,Discovery,19.99 EUR,No,No,3,4.0,Yes,2025-12-03
+C11041,03/10/2025,East Flanders,20.0,Instagram,Discovery,19.99,No,Yes,0,7.0,No,
+c11625 ,2024-10-29,Antw.,52.0,FACEBOOK ADS,Discovery,"€19,99",No,No,2,7.0,Yes,2025-07-11
+C11728,2025-12-30,Antwerpen,32.0,Organic,Classic,"€29,99",N,Yes,1,7.0,No,
+C10674,18/05/2026,Limburg,38.0,Facebook_Ads,Discovery,15.99,Y,Yes,0,7.0,No,
+C11449,05/05/2023,Flemish Brabant,50.0,Instagram,Premium,"€35,99",Yes,No,0,6.0,No,
+C10447,2023-02-16,Oost-Vlaanderen,35.0,Organic,Discovery,19.99 EUR,No,Yes,0,,Yes,2025-12-26
+C11073,2024-01-12,Vlaams-Brabant,38.0,Facebook Ads,Discovery,19.99,FALSE,Yes,1,8.0,Yes,2024-09-06
+C10222,2024-11-05,Vlaams-Brabant,38.0,Instagram,Premium,"€35,99",yes,Yes,1,8.0,No,
+C12050,2024-10-07,Namur,52.0,Referral,Classic,"€29,99",No,Yes,0,7.0,No,
+C12176,19/03/2025,antwerpen ,37.0,Organic,Classic,"29,99",No,No,3,7.0,Yes,2025-10-26
+c12181 ,2024-04-23,Antwerpen,42.0,Referral,Premium,"€35,99",Yes,Yes,0,10.0,Yes,2024-12-26
+C11873,05/11/2025,ANTWERPEN,37.0,Instagram,Classic,"23,99",1,Yes,0,8.0,No,
+C11991,20/03/2026,Vlaams-Brabant,41.0,Instagram,Premium,35.99 EUR,yes,No,0,10.0,No,
+C10045,02/02/2025,Brussels,46.0,Referral,Classic,23.99 EUR,Yes,No,3,9.0,No,
+C12141,2023-04-06,Oost-Vlaanderen,41.0,Influencer,Discovery,15.99,1,No,0,8.0,Yes,2023-09-27
+C10932,24/05/2024,Antwerpen,18.0,Google Ads,Premium,44.99,No,Yes,1,8.0,Yes,2025-03-20
+C10294,2025-08-14,Vlaams-Brabant,48.0,Instagram,Classic,23.99,1,No,0,5.0,Yes,2025-09-27
+C11100,27/06/2024,Brabant wallon,32.0,Influencer,Classic,23.99,yes,No,0,8.0,Yes,2025-01-09
+C10588,2026-02-19,Liège,26.0,Influencer,Discovery,€ 15.99,Yes,Yes,0,7.0,Yes,2026-09-27
+C11960,2025-07-02,BXL,39.0,Organic,Premium,"€35,99",Yes,Yes,1,7.0,No,
+C10257,2023-04-05,Vlaams-Brabant,46.0,Referral,Discovery,15.99,Yes,Yes,2,9.0,Yes,2026-04-16
+C10862,2025-12-23,hainaut ,46.0,Instagram,Discovery,19.99,No,Yes,1,7.0,Yes,2026-01-05
+C11547,2024-12-13,Antwerpen,30.0,Facebook Ads,Classic,29.99,No,No,1,9.0,Yes,2025-08-30
+C12070,08/03/2025,limburg,43.0,Instagram,Discovery,"19,99",N,No,1,8.0,No,
+C12373,2025-01-15,Oost-Vlaanderen,48.0,Facebook Ads,Discovery,"15,99",yes,No,1,,Yes,2025-04-21
+C10436,14/02/2024,Antwerpen,27.0,FACEBOOK ADS,Classic,"€29,99",No,No,1,8.0,No,
+C10867,2024-12-18,antwerpen ,24.0,Organic,Discovery,15.99,Yes,No,0,7.0,No,
+C11629,2024-05-15,Brussels,33.0,Facebook Ads,Discovery,"19,99",No,Yes,0,8.0,Yes,2025-11-24
+C10393,2024-05-03,Luik,41.0,Organic,Classic,29.99,No,Yes,2,8.0,Yes,2025-09-27
+C10425,2024-11-04,Oost Vlaanderen,30.0,Google Ads,Classic,29.99,N,No,1,,No,
+C10534,2024-11-21,Antwerpen,18.0,Organic,Premium,"44,99",N,Yes,1,10.0,No,
+C10030,2023-04-08,Vlaams Brabant,,instagram,Classic,23.99,1,Yes,1,,Yes,2023-05-27
+C12071,2025-08-10,LIMBURG,35.0,Google Ads,Classic,"€29,99",0,Yes,0,,No,
+C12019,2025-10-04,Limburg,38.0,Instagram,Premium,35.99,Y,Yes,2,8.0,No,
+C11983,2025-10-11,Liège,18.0,Facebook Ads,Classic,23.99,yes,No,2,,Yes,2025-12-21
+C10746,2023-11-11,Namur,44.0,Instagram,Classic,"€29,99",no,Yes,3,8.0,Yes,2025-12-07
+C11868,2024-11-17,antwerpen ,23.0,Referral,Discovery,15.99,yes,Yes,0,,Yes,2025-05-03
+C11935,29/01/2024,Oost-Vlaanderen,32.0,Facebook Ads,Classic,29.99,No,Yes,0,,Yes,2024-04-25
+C11293,2025-10-21,Henegouwen,30.0,Referral,Discovery,19.99,FALSE,Yes,1,5.0,Yes,2026-04-11
+C11909,08/06/2023,Flemish Brabant,42.0,Google Ads,Classic,29.99,0,No,0,8.0,No,
+C12063,2023-12-14,Hainaut,26.0,Facebook Ads,Classic,29.99,No,Yes,0,7.0,Yes,2025-08-18
+C12164,2025-11-13,Vlaams-Brabant,29.0,Organic,Classic,23.99,Yes,No,1,8.0,No,
+C11337,2024-05-22,Brussels,36.0,Referral,Classic,29.99,No,Yes,1,,No,
+C10916,2026-05-26,Vlaams Brabant,47.0,Google Ads,Discovery,19.99,N,Yes,0,9.0,No,
+C11247,2023-04-19,Oost-Vlaanderen,34.0,Organic,Discovery,"19,99",no,No,0,8.0,No,
+C10344,2026-02-12,Luik,44.0,Google Ads,Premium,44.99,No,Yes,2,4.0,Yes,2026-04-24
+C10556,2025-05-28,Vlaams-Brabant,37.0,Facebook Ads,Discovery,"15,99",Yes,Yes,1,,No,
+C12392,2024-02-27,Oost-Vlaanderen,45.0,Google Ads,Discovery,"19,99",No,Yes,1,7.0,No,
+C12045,2025-09-16,West-Vlaanderen,27.0,Organic,Premium,"€44,99",FALSE,No,0,,No,
+C10680,2023-03-24,Antwerpen,42.0,Organic,Classic,29.99,No,No,1,7.0,No,
+C12180,2025-12-25,Namur,61.0,Facebook Ads,Premium,44.99,FALSE,Yes,0,6.0,No,
+C11437,2023-03-07,Brussels,34.0,Instagram,Premium,"€44,99",N,No,0,8.0,No,
+C10978,2024-06-04,Limburg,59.0,Facebook Ads,Premium,35.99 EUR,Yes,No,0,,No,
+C10352,2025-05-20,Liège,44.0,Google Ads,Classic,23.99,yes,Yes,2,,No,
+C10091,2024-02-02,Vlaams-Brabant,35.0,Referral,Discovery,19.99,0,Yes,1,,Yes,2026-01-05
+C11874,2024-05-13,Liège,25.0,Instagram,Classic,29.99,No,No,1,7.0,No,
+C12059,2025-03-24,Oost-Vlaanderen,31.0,Organic,Classic,29.99 EUR,No,No,0,7.0,No,
+C11204,04/04/2024,,46.0,Facebook Ads,Premium,35.99 EUR,Y,Yes,3,7.0,No,
+C11106,2023-01-10,Brabant Wallon,37.0,Instagram,Premium,35.99,Yes,No,0,9.0,No,
+C10261,22/12/2023,Vlaams-Brabant,34.0,Organic,Classic,29.99,no,Yes,1,,No,
+C11386,2024-12-04,Vlaams-Brabant,60.0, Referral,Classic,"29,99",FALSE,Yes,2,,No,
+C10748,04/11/2023,Limburg,30.0,Instagram,Classic,"29,99",no,No,0,9.0,Yes,2025-06-14
+C11912,07/04/2023,Limburg,35.0,Influencer,Discovery,"19,99",No,Yes,0,,Yes,2025-08-16
+C11838,2024-05-08,Brussels,33.0,Instagram,Classic,23.99,Yes,Yes,1,8.0,No,
+C11221,2024-08-21,West-Vlaanderen,30.0,Instagram,Classic,23.99,Yes,Yes,1,9.0,No,
+C11862,2024-04-26,brussels,32.0, Instagram,Classic,23.99 EUR,1,Yes,1,8.0,No,
+C10567,19/03/2024,ANTWERPEN,34.0,Instagram,Premium,44.99,No,No,0,,Yes,2025-03-24
+C10923,2023-04-24,Antw.,35.0,Google Ads,Classic,"€23,99",TRUE,No,0,7.0,Yes,2023-05-04
+C11798,2024-04-17,Brussels,24.0,Instagram,Premium,35.99,Yes,No,0,,No,
+C12023,26/05/2025,Vlaams-Brabant,57.0,Google Ads,Discovery,15.99,Yes,Yes,0,7.0,No,
+C10348,2025-05-14,Hainaut,42.0,Instagram,Classic,29.99 EUR,FALSE,Yes,2,4.0,Yes,2025-09-30
+C11034,2023-08-08,Liège,43.0,Instagram,Classic,23.99,yes,No,0,6.0,Yes,2026-06-15
+C12067,30/01/2024,West Vlaanderen,48.0,Instagram,Classic,23.99,Yes,No,1,8.0,Yes,2025-09-21
+C10300,2023-03-03,Oost-Vlaanderen,39.0,Facebook Ads,Premium,35.99,TRUE,Yes,1,,No,
+C10913,2026-03-28,Namur,39.0,instagram,Classic,29.99,0,Yes,1,8.0,Yes,2026-05-14
+C11502,2023-02-22,Antwerpen,18.0,Instagram,Classic,"€23,99",yes,No,0,7.0,No,
+C11287,2025-10-14,Antwerpen,37.0,Organic,Classic,23.99 EUR,Yes,No,0,9.0,No,
+C12318,08/11/2023,West Flanders,40.0,Google Ads,Discovery,€ 19.99,No,No,0,6.0,Yes,2025-02-17
+C11279,2024-03-28,hainaut ,36.0,Google Ads,Classic,"€23,99",yes,No,2,7.0,No,
+C10315,21/03/2024,Hainaut,37.0,Organic,Discovery,19.99,No,Yes,0,9.0,Yes,2025-05-18
+C11990,2024-02-29,Antwerpen,30.0,Referral,Premium,"44,99",No,Yes,0,9.0,No,
+C10453,2023-08-28,Antwerpen,51.0,Facebook Ads,Discovery,19.99 EUR,FALSE,Yes,0,7.0,Yes,2024-04-08
+C10601,2026-03-10,Oost-Vlaanderen,19.0,Facebook Ads,Discovery,19.99,N,No,0,,No,
+C10175,2025-06-30,Antwerpen,44.0,Instagram,Discovery,19.99,No,No,3,6.0,No,
+C10900,21/05/2024,Flemish Brabant,27.0,FACEBOOK ADS,Classic,23.99,Yes,No,2,5.0,Yes,2024-08-11
+C11711,2025-03-23,Oost-Vlaanderen,34.0,Google Ads,Classic,"€23,99",TRUE,Yes,0,7.0,No,
+C11229,22/10/2023,Oost-Vlaanderen,46.0,Referral,Classic,23.99 EUR,1,No,1,8.0,Yes,2026-05-25
+C10037,2024-01-15,Oost Vlaanderen,34.0,Google Ads,Classic,29.99,No,Yes,1,,No,
+C10123,31/07/2024,Antwerpen,39.0,Referral,Discovery,19.99,No,No,4,7.0,No,
+C11278,2023-05-13,Limburg,42.0, Organic,Classic,29.99,No,No,0,8.0,No,
+C10394,2023-09-04,Antwerpen,27.0,Organic,Classic,"23,99",Yes,No,0,9.0,No,
+C11457,2023-07-31,West Vlaanderen,43.0,Instagram,Classic,29.99,No,No,3,6.0,Yes,2026-03-03
+C11962,17/06/2025,West-Vlaanderen,31.0,,Classic,29.99 EUR,No,Yes,0,,No,
+C10039,2024-02-18,Henegouwen,59.0,Google Ads,Classic,"€23,99",yes,No,3,,No,
+C10462,26/02/2025,Oost-Vlaanderen,50.0,Instagram,Premium,44.99,No,Yes,1,7.0,No,
+C11264,2026-05-29,Limburg,35.0,Instagram,Discovery,15.99,Y,Yes,2,10.0,No,
+C11910,2026-05-21,,32.0,Google Ads,Classic,29.99,No,Yes,1,9.0,No,
+C10331,2025-09-17,Oost Vlaanderen,42.0,Referral,Discovery,19.99,0,Yes,0,6.0,No,
+C11831,2024-08-23,West-Vlaanderen,35.0,Facebook Ads,Discovery,19.99,N,No,2,9.0,Yes,2024-11-18
+C10194,2025-05-12,Oost-Vlaanderen,44.0,GOOGLE ADS,Premium,35.99,Yes,Yes,0,8.0,No,
+C12298,18/08/2025,Namur,37.0,Referral,Classic,"€29,99",FALSE,No,3,4.0,No,
+C10303,2025-04-19,Flemish Brabant,31.0,Referral,Classic,29.99,No,Yes,0,9.0,No,
+C10634,20/03/2025,Bruxelles,22.0,Facebook Ads,Premium,"35,99",1,No,2,9.0,Yes,2026-08-08
+C10322,2024-03-02,Brabant wallon,35.0,Google Ads,Classic,29.99,no,Yes,2,6.0,Yes,2025-03-13
+C12022,2023-09-06,Waals-Brabant,45.0,Referral,Premium,44.99 EUR,No,No,0,7.0,Yes,2024-05-25
+C10266,2025-12-31,Vlaams-Brabant,40.0,Referral,Classic,"29,99",no,Yes,0,7.0,No,
+C12125,2023-08-16,brussels,36.0,FACEBOOK ADS,Classic,23.99,1,Yes,0,,Yes,2025-02-24
+C12066,16/11/2023,Brabant wallon,45.0,referral,Classic,29.99,No,No,0,9.0,Yes,2025-03-13
+C11992,2025-04-22,Brabant Wallon,51.0,Google Ads,Premium,44.99,No,No,2,9.0,No,
+C10579,2024-07-14,Antwerpen,20.0,Influencer,Discovery,19.99,No,Yes,0,8.0,Yes,2024-11-07
+C11454,14/10/2024,Brussels,18.0,Organic,Discovery,"19,99",0,No,1,,No,
+C11422,2026-04-02,Brussels,43.0,Instagram,Classic,"€23,99",Yes,No,1,6.0,No,
+C10892,2023-09-30,Liège,51.0,Influencer,Premium,"€35,99",yes,Yes,2,6.0,Yes,2026-07-02
+C12105,30/06/2026,Vlaams-Brabant,51.0,Referral,Premium,"44,99",No,No,0,6.0,No,
+C10780,2024-11-08,Hainaut,18.0,Referral,Discovery,"€19,99",no,No,2,,No,
+C11043,30/08/2025,Antwerpen,41.0,Facebook Ads,Discovery,15.99,Y,No,2,8.0,Yes,2026-05-20
+C10159,2024-04-10,Hainaut,36.0,Organic,Classic,29.99,FALSE,Yes,2,6.0,No,
+C11389,2025-08-18,Antwerpen,18.0,Google Ads,Classic,"29,99",no,Yes,0,6.0,Yes,2025-12-11
+C11951,2024-01-06,Brussels,34.0,google ads,Discovery,"€19,99",N,No,1,8.0,Yes,2025-01-15
+C11410,10/04/2024,Oost-Vlaanderen,18.0,Referral,Classic,"€29,99",No,Yes,0,,No,
+C11056,31/10/2024,Brussels,30.0,Instagram,Premium,44.99,N,Yes,0,9.0,No,
+C10849,2024-08-01,antwerpen ,37.0,Instagram,Classic,"€23,99",Yes,No,0,7.0,No,
+C11463,08/05/2024,Limburg,51.0,Instagram,Classic,"€29,99",No,Yes,2,6.0,No,
+C12359,08/05/2023,Namur,18.0,Referral,Discovery,19.99,No,No,0,,Yes,2024-03-02
+C10489,30/07/2024,Antwerpen,22.0,Referral,Discovery,19.99,0,Yes,0,8.0,Yes,2024-10-03
+C11946,2026-05-26,brussels,30.0,Referral,Discovery,19.99 EUR,N,Yes,0,5.0,No,
+C10572,2025-01-25,Vlaams-Brabant,50.0,Organic,Discovery,19.99,no,Yes,1,10.0,No,
+C10962,2023-08-01,liège,60.0,Instagram,Classic,"€23,99",TRUE,No,0,9.0,No,
+C10889,07/04/2023,Brussels,57.0,Facebook Ads,Classic,"29,99",FALSE,Yes,1,6.0,Yes,2024-07-17
+C12137,2026-06-05,Liège,38.0,Google_Ads,Discovery,"19,99",N,No,6,1.0,Yes,2026-09-24
+C12259,2024-08-16,West Flanders,41.0,Referral,Classic,29.99,No,No,0,,No,
+C11942,11/04/2026,Namur,43.0,Google Ads,Discovery,19.99,No,No,3,4.0,No,
+C12025,2025-10-03,hainaut ,999.0,Organic,Classic,29.99,FALSE,No,2,,No,
+C11070,2024-04-05,Antwerp,41.0,Facebook Ads,Discovery,,Yes,Yes,1,5.0,Yes,2024-04-27
+C11084,2023-03-08,Liege,21.0,Influencer,Premium,"€35,99",1,Yes,0,7.0,No,
+C10053,2024-08-01,Antwerp,,Facebook Ads,Discovery,15.99,Yes,Yes,0,9.0,No,
+C10772,06/01/2023,LIMBURG,44.0,Referral,Premium,44.99 EUR,N,No,1,,No,
+C11382,09/08/2025,Vlaams-Brabant,47.0,Influencer,Classic,"€29,99",0,No,2,,No,
+C12116,2025-10-26,Brabant wallon,46.0,Facebook Ads,Classic,29.99,FALSE,Yes,1,5.0,No,
+C11334,2025-12-19,Oost-Vlaanderen,54.0,Organic,Discovery,19.99,no,Yes,2,8.0,No,
+C11465,2025-06-12,Oost-Vlaanderen,57.0,Facebook Ads,Classic,23.99,Yes,No,1,9.0,No,
+C10505,2026-06-10,antwerpen ,54.0,Influencer,Discovery,19.99,No,Yes,1,9.0,No,
+C10752,2025-09-26,Liège,54.0, Referral,Classic,29.99,FALSE,No,1,3.0,Yes,2026-03-31
+C11308,2024-01-02,Vlaams-Brabant,30.0,Instagram,Discovery,19.99 EUR,No,No,0,9.0,Yes,2025-03-26
+C12155,2023-08-19,Antwerpen,39.0,Instagram,Classic,"€23,99",Yes,Yes,0,,Yes,2023-09-24
+C12108,17/12/2024,Luik,48.0,Referral,Discovery,"€19,99",No,No,4,6.0,No,
+C11652,2023-03-31,Liège,53.0,Instagram,Discovery,15.99 EUR,Y,Yes,0,,Yes,2025-07-24
+C11600,31/03/2026,Antw.,36.0,Instagram,Discovery,€ 19.99,No,No,0,8.0,No,
+C11094,2023-04-27,Liège,,Facebook Ads,Discovery,"19,99",No,Yes,1,9.0,Yes,2025-08-15
+C10365,2025-08-14,LIMBURG,40.0,Referral,Discovery,19.99,no,Yes,1,6.0,No,
+C11486,2023-09-29,Hainaut,47.0,INSTAGRAM,Discovery,"€19,99",no,No,1,8.0,Yes,2025-08-06
+C11508,2023-02-21,Brussel,31.0,Instagram,Discovery,€ 15.99,Yes,No,0,8.0,Yes,2025-03-24
+C11952,2024-03-12,Oost Vlaanderen,,Referral,Discovery,15.99,Yes,Yes,1,7.0,No,
+C10309,2024-03-14,antwerpen ,70.0,Organic,Discovery,19.99 EUR,N,Yes,0,6.0,No,
+C11307,2024-01-29,Antwerp,51.0,Influencer,Discovery,"15,99",Y,No,2,6.0,Yes,2026-08-24
+c11065 ,2024-02-12,Antwerpen,32.0,organic,Classic,29.99 EUR,no,No,0,,No,
+C12256,2023-12-18,Liege,42.0,Influencer,Discovery,15.99,Yes,Yes,1,7.0,Yes,2025-07-10
+C10583,2026-02-18,Namur,39.0,Influencer,Premium,35.99 EUR,Y,No,0,6.0,No,
+C10570,2023-09-12,Antwerpen,26.0,Google Ads,Classic,"29,99",No,No,1,,No,
+C10771,30/03/2023,West-Vlaanderen,33.0, Organic,Discovery,19.99 EUR,No,No,2,,No,
+C12287,2023-04-06,Brussels,46.0,Influencer,Classic,23.99,Yes,No,3,,Yes,2023-10-10
+C11867,2026-04-20,Antwerpen,31.0,Referral,Discovery,"19,99",no,No,1,8.0,No,
+C10152,18/01/2026,Waals-Brabant,35.0,Influencer,Classic,23.99 EUR,TRUE,Yes,0,6.0,Yes,2026-09-29
+C12185,2023-08-02,West-Vlaanderen,28.0,Referral,Classic,"€29,99",0,Yes,1,7.0,Yes,2025-04-24
+C11526,2023-10-29,Vlaams-Brabant,19.0,Organic,Classic,29.99,No,No,1,8.0,Yes,2025-04-08
+C11978,08/04/2024,Namur,34.0,Google Ads,Classic,29.99,No,Yes,0,7.0,Yes,2025-01-03
+C12130,2023-09-29,Vlaams-Brabant,32.0,Organic,Classic,"29,99",N,Yes,2,,No,
+C11000,2024-09-30,Bruxelles,49.0,REFERRAL,Classic,29.99,No,Yes,1,7.0,No,
+C11349,2025-06-29,Namur,60.0,Instagram,Classic,"29,99",No,Yes,4,,No,
+C10318,2026-03-28,Antwerpen,44.0,Google Ads,Discovery,19.99,No,Yes,1,,No,
+C10439,2025-09-09,Hainaut,24.0,Facebook Ads,Classic,"€23,99",yes,Yes,1,4.0,Yes,2025-10-26
+C11332,2024-02-12,Oost-Vlaanderen,55.0,Instagram,Premium,€ 44.99,No,No,1,,No,
+C11087,2024-04-30,Antwerpen,51.0,Facebook Ads,Classic,"€29,99",No,Yes,1,,Yes,2025-05-19
+C12372,2025-02-26,East Flanders,20.0,Facebook Ads,Classic,"29,99",No,Yes,1,8.0,No,
+C11109,13/02/2023,Oost-Vlaanderen,39.0,Instagram,Discovery,19.99,0,Yes,2,6.0,Yes,2024-04-27
+C11110,18/09/2024,Waals-Brabant,34.0,Referral,Classic,"29,99",No,Yes,3,,No,
+C11058,27/12/2023,Vlaams-Brabant,35.0,Organic,Classic,23.99,Y,Yes,1,5.0,Yes,2024-11-01
+c10894 ,2026-01-06,Brabant wallon,,Influencer,Classic,23.99 EUR,1,No,1,9.0,No,
+C12220,02/05/2024,Oost-Vlaanderen,25.0,Referral,Classic,29.99 EUR,No,Yes,0,8.0,No,
+C10963,2023-11-06,Limburg,32.0,organic,Classic,"29,99",No,Yes,1,90.0,No,
+C10343,2026-01-14,Brussels,37.0,Referral,Discovery,15.99,Y,Yes,1,8.0,No,
+C10888,13/11/2024,West-Vlaanderen,37.0,Instagram,Classic,29.99,No,Yes,1,8.0,No,
+C11920,2023-05-11,,33.0,,Discovery,"19,99",no,No,0,,Yes,2023-09-24
+C10398,2025-05-24,Antwerpen,51.0,Influencer,Classic,23.99 EUR,Y,No,1,,Yes,2025-04-20
+C10584,05/01/2023,Antwerpen,27.0,Organic,Discovery,15.99,Yes,Yes,1,8.0,No,
+C10974,2024-12-03,Brabant wallon,40.0,Instagram,Discovery,19.99,N,No,1,8.0,No,
+C11005,2026-05-17,Antwerp,29.0,organic,Premium,35.99,Y,No,1,,No,
+C10948,13/03/2024,Antwerp,49.0, Google Ads,Discovery,19.99,No,No,1,9.0,No,
+C10704,2025-10-21,Oost-Vlaanderen,60.0,Facebook Ads,Discovery,19.99 EUR,no,No,0,7.0,No,
+C10431,2025-02-10,Brussels,22.0,Referral,Premium,"€44,99",no,No,2,,No,
+C11411,2023-10-05,Hainaut,36.0,Facebook Ads,Classic,29.99 EUR,No,Yes,5,,No,
+C10292,2024-01-07,Limburg,29.0,INSTAGRAM,Discovery,"€19,99",no,Yes,1,9.0,Yes,2025-02-01
+C11036,18/03/2026,Antwerpen,39.0,Organic,Discovery,"€19,99",No,Yes,0,7.0,No,
+C12157,2025-05-14,Liège,33.0,Instagram,Discovery,15.99,yes,Yes,1,6.0,Yes,2026-04-18
+C11368,2025-05-22,West Vlaanderen,46.0,GOOGLE ADS,Classic,29.99,No,Yes,2,6.0,No,
+C11251,2026-05-29,Oost-Vlaanderen,52.0,REFERRAL,Discovery,"€19,99",No,No,2,,No,
+C11261,02/05/2025,Gent,50.0,Referral,Premium,"€35,99",yes,Yes,2,8.0,No,
+C11684,14/12/2024,Hainaut,56.0,Google Ads,Classic,"€29,99",No,No,0,8.0,Yes,2025-06-23
+C10141,2025-10-18,Antwerpen,42.0,Organic,Premium,44.99,N,No,0,6.0,No,
+C11259,2024-07-10,Vlaams-Brabant,33.0,Instagram,Premium,"€44,99",0,Yes,0,8.0,No,
+C10002,2023-12-10,Brussels,45.0,Facebook Ads,Premium,35.99,TRUE,No,0,9.0,No,
+C11885,01/03/2026,Antwerpen,33.0,Instagram,Discovery,"15,99",Yes,Yes,0,,Yes,2026-03-04
+C11068,13/07/2025,Vlaams-Brabant,25.0,Organic,Discovery,15.99,1,Yes,0,8.0,No,
+C10576,02/06/2024,Vlaams-Brabant,49.0,Facebook Ads,Discovery,19.99,no,Yes,2,8.0,No,
+C11833,2023-10-13,LIMBURG,56.0,Instagram,Discovery,15.99,Yes,Yes,1,7.0,Yes,2023-12-22
+C10339,2023-02-24,Vlaams-Brabant,26.0,Organic,Premium,44.99,0,Yes,0,7.0,No,
+C12342,2024-09-12,Hainaut,23.0,instagram,Discovery,15.99,Yes,No,2,5.0,Yes,2025-10-16
+C10925,2024-10-23,Limburg,38.0,Organic,Classic,"29,99",No,Yes,0,,No,
+C10265,2023-05-06,Vlaams-Brabant,40.0,Instagram,Discovery,"19,99",no,Yes,2,6.0,No,
+C10376,2025-09-28,Oost-Vlaanderen,35.0,Google Ads,Classic,29.99,no,Yes,1,6.0,No,
+C10271,2026-04-08,Limburg,47.0,Referral,Classic,"29,99",No,No,0,6.0,No,
+C10696,2024-02-17,Vlaams-Brabant,34.0,Facebook Ads,Premium,44.99,no,Yes,1,6.0,No,
+C11533,27/11/2025,ANTWERPEN,58.0,influencer,Classic,"29,99",No,Yes,2,7.0,No,
+C10244,07/02/2023,Bruxelles,34.0,Google Ads,Classic,29.99,No,Yes,0,9.0,No,
+C11448,30/06/2026,Namur,39.0,Google Ads,Classic,"€29,99",N,Yes,0,7.0,No,
+C10476,18/01/2025,Antwerpen,40.0,Referral,Classic,23.99,Yes,No,1,9.0,Yes,2025-01-28
+C12089,09/08/2023,Brussels,29.0,Instagram,Discovery,19.99,0,No,0,8.0,Yes,2026-03-07
+C11134,2025-11-13,Vlaams Brabant,47.0,Facebook Ads,Classic,29.99,No,No,0,,No,
+C12020,2025-03-11,brussels,33.0,Organic,Classic,23.99,Yes,Yes,2,7.0,No,
+C11231,2025-09-03,Antwerp,42.0,Referral,Discovery,"€19,99",No,Yes,0,8.0,No,
+C10250,2025-11-15,Brussels,,Google Ads,Classic,29.99,No,No,0,8.0,No,
+C10413,2025-09-16,West-Vlaanderen,,Instagram,Classic,23.99,Yes,Yes,1,,Yes,2026-08-28
+C11611,2024-02-04,limburg,27.0,Organic,Discovery,19.99 EUR,No,No,1,8.0,No,
+C11563,2023-07-24,Hainaut,18.0,Referral,Premium,"35,99",Yes,Yes,1,6.0,Yes,2026-04-13
+C10310,2026-01-02,antwerpen ,42.0,Google Ads,Discovery,"€15,99",yes,No,2,6.0,No,
+C10893,2023-09-19,Namur,26.0,Instagram,Discovery,"15,99",Yes,No,1,5.0,No,
+C12371,15/12/2024,Vlaams-Brabant,36.0, Facebook Ads,Classic,"29,99",FALSE,Yes,0,8.0,No,
+C10015,2024-09-07,Namur,26.0,Google Ads,Premium,"44,99",No,Yes,3,3.0,Yes,2025-09-01
+C10721,2025-05-29,West-Vlaanderen,25.0,Organic,Premium,"€44,99",No,Yes,0,7.0,No,
+C12142,20/05/2025,Oost-Vlaanderen,46.0,Facebook Ads,Discovery,19.99,N,Yes,0,,No,
+C10981,2025-12-16,West-Vlaanderen,43.0,Referral,Discovery,"19,99",FALSE,No,0,9.0,No,
+C12057,2024-02-26,Liège,53.0,influencer,Classic,€ 23.99,yes,No,0,8.0,Yes,2024-10-18
+C11875,23/06/2025,Vlaams-Brabant,60.0,Organic,Premium,35.99,Y,Yes,0,9.0,No,
+C10363,2025-01-31,Oost-Vlaanderen,48.0,Google Ads,Classic,"29,99",No,Yes,0,8.0,No,
+C12039,2026-05-18,Liège,33.0, Referral,Classic,"€29,99",No,Yes,3,,No,
+C10182,2026-01-12,liège,50.0,Influencer,Classic,"23,99",Yes,Yes,6,3.0,Yes,2026-06-01
+C10985,2025-03-06,Brussels,45.0,Influencer,Discovery,"€19,99",No,Yes,0,8.0,Yes,2025-03-25
+C11362,2024-07-20,Antwerpen,40.0,Facebook Ads,Classic,"29,99",No,Yes,2,8.0,Yes,2025-11-28
+C11268,2023-01-30,Vlaams-Brabant,50.0,Instagram,Classic,29.99,FALSE,No,1,7.0,No,
+C11105,04/03/2024,Liège,39.0,Instagram,Classic,"29,99",no,No,2,7.0,Yes,2026-09-15
+C10187,2023-06-25,Liège,39.0,Influencer,Discovery,,FALSE,No,0,8.0,Yes,2025-09-09
+C10619,10/03/2026,Oost-Vlaanderen,50.0,Influencer,Discovery,"€19,99",0,Yes,0,4.0,No,
+C11423,24/05/2025,Vlaams-Brabant,48.0,Facebook Ads,Premium,35.99,Y,Yes,1,8.0,No,
+C10614,2025-02-09,Antwerpen,45.0,Instagram,Discovery,"€19,99",No,Yes,0,,Yes,2026-01-29
+C11421,29/09/2025,Namur,45.0,Instagram,Discovery,19.99 EUR,No,Yes,1,6.0,Yes,2025-10-06
+C10994,2025-10-30,Oost-Vlaanderen,54.0,Google Ads,Classic,"€29,99",0,No,2,9.0,No,
+C11934,2024-04-19,Antwerpen,41.0,Referral,Premium,"35,99",1,No,0,,No,
+C10371,2025-06-10,Limburg,50.0,Referral,Discovery,15.99,Yes,Yes,0,9.0,No,
+C10063,05/05/2026,Henegouwen,37.0,Facebook Ads,Discovery,19.99,0,Yes,3,,Yes,2026-07-18
+C10593,29/03/2023,Limburg,27.0,Instagram,Classic,23.99,Yes,Yes,1,6.0,Yes,2025-04-09
+C12033,2023-12-28,liège,51.0,Influencer,Premium,35.99 EUR,Yes,Yes,2,,Yes,2026-08-11
+C11750,16/03/2023,Hainaut,29.0,Organic,Classic,"29,99",N,Yes,1,7.0,No,
+C10687,20/03/2024,Antwerpen,54.0,Referral,Discovery,"€19,99",No,Yes,1,6.0,No,
+C11573,2023-08-10,Hainaut,39.0,google ads,Classic,"€29,99",No,Yes,0,7.0,Yes,2023-11-18
+C10136,2026-06-28,Brussels,58.0,google ads,Classic,"€29,99",No,No,2,6.0,No,
+C10628,2023-10-24,Liège,52.0, Organic,Classic,"29,99",No,Yes,0,8.0,Yes,2024-03-07
+C10334,2026-06-27,Oost-Vlaanderen,43.0,Facebook Ads,Classic,"29,99",No,Yes,0,6.0,No,
+C11401,2023-12-22,hainaut ,25.0,Instagram,Classic,23.99,Yes,Yes,0,,Yes,2026-05-18
+C11708,2024-10-03,Hainaut,21.0,Instagram,Classic,"€29,99",No,Yes,0,,Yes,2025-08-06
+C11193,2023-10-31,Vlaams-Brabant,30.0,Organic,Classic,23.99,TRUE,Yes,1,7.0,No,
+C12223,2023-06-14,liège,18.0,Facebook Ads,Discovery,"€19,99",N,No,2,,Yes,2024-11-29
+C10710,2024-09-02,LIMBURG,46.0,Influencer,Discovery,15.99 EUR,Yes,No,1,7.0,Yes,2025-04-08
+C11039,01/11/2025,Oost-Vlaanderen,18.0,Organic,Discovery,19.99,FALSE,No,0,8.0,Yes,2025-12-18
+C11580,2024-01-19,Vlaams-Brabant,27.0,Instagram,Premium,35.99,yes,Yes,2,,No,
+C12100,2025-05-22,Brussels,38.0,Referral,Discovery,19.99,No,Yes,0,8.0,No,
+C12248,2023-12-28,Liège,26.0,Referral,Classic,"€29,99",N,Yes,1,,Yes,2025-05-02
+C10465,19/10/2024,Brussels,29.0,Instagram,Discovery,"€19,99",No,Yes,0,,Yes,2025-10-22
+C11288,2024-12-06,Hainaut,21.0,Google Ads,Premium,35.99,TRUE,No,3,,Yes,2025-09-23
+C12082,2025-08-16,liège,47.0,Google Ads,Discovery,19.99,No,Yes,2,,Yes,2026-07-19
+C11760,20/02/2023,Antwerpen,33.0,organic,Classic,"23,99",Yes,Yes,1,8.0,Yes,2025-10-26
+C11480,2023-01-08,Brussels,44.0,Referral,Premium,44.99,FALSE,No,0,8.0,No,
+C11900,10/05/2023,Luik,35.0,Instagram,Premium,"€35,99",Yes,Yes,1,,Yes,2024-07-07
+C11375,2026-04-23,brussels,41.0,Facebook Ads,Classic,29.99,FALSE,Yes,1,9.0,No,
+C10389,2026-02-05,ANTWERPEN,26.0,Facebook Ads,Discovery,19.99,No,Yes,0,9.0,No,
+C11208,05/06/2026,West-Vlaanderen,28.0,Organic,Discovery,"15,99",yes,No,1,9.0,No,
+C11222,2025-06-19,West-Vlaanderen,46.0,Influencer,Classic,23.99,Yes,Yes,0,6.0,No,
+C12051,2024-03-22,Liege,28.0,Instagram,Discovery,"15,99",yes,No,1,,Yes,2026-08-01
+C10816,2023-01-16,Brussels,22.0,Google_Ads,Classic,29.99,No,No,1,8.0,Yes,2024-12-05
+C11067,10/04/2025,East Flanders,21.0,Google Ads,Discovery,19.99,no,Yes,2,9.0,Yes,2026-09-13
+C10274,2024-03-13,Oost-Vlaanderen,31.0,Google Ads,Classic,29.99,FALSE,Yes,1,7.0,Yes,2026-06-29
+C11614,01/04/2024,Vlaams-Brabant,22.0,GOOGLE ADS,Classic,23.99,Yes,Yes,0,10.0,Yes,2025-10-05
+C10865,2023-05-02,Antwerpen,39.0,Instagram,Premium,44.99,No,Yes,1,8.0,No,
+C10101,2024-09-21,Brussels,26.0,Referral,Premium,44.99,N,No,0,6.0,No,
+C11521,2023-10-12,Brussels,43.0,Facebook Ads,Discovery,19.99 EUR,No,No,0,6.0,Yes,2026-01-06
+C10107,06/06/2024,Antwerpen,56.0,influencer,Premium,35.99,Yes,Yes,0,6.0,Yes,2024-06-09
+c11487 ,12/11/2025,Antwerpen,38.0, Facebook Ads,Classic,"€23,99",Yes,No,0,6.0,No,
+C11404,2023-05-02,Hainaut,46.0, Instagram,Discovery,"19,99",N,Yes,0,,Yes,2025-05-13
+C11290,2023-06-07,Oost-Vlaanderen,51.0,organic,Discovery,"€19,99",N,Yes,0,8.0,No,
+C11639,19/07/2025,West Vlaanderen,37.0,Organic,Discovery,"15,99",Yes,No,1,7.0,No,
+C11566,25/04/2024,Limburg,46.0,Google Ads,Classic,29.99 EUR,FALSE,Yes,0,7.0,No,
+C11628,2025-09-19,Oost-Vlaanderen,18.0,Google Ads,Classic,29.99,No,Yes,2,7.0,No,
+C11710,2025-09-08,West-Vlaanderen,44.0,Facebook Ads,Classic,23.99,Yes,Yes,0,10.0,No,
+C11420,10/09/2023,Limburg,47.0,INSTAGRAM,Discovery,"€19,99",0,Yes,2,5.0,Yes,2023-10-28
+C10712,2026-04-14,Hainaut,42.0,Instagram,Discovery,"€15,99",Yes,No,2,6.0,Yes,2026-07-03
+C10072,2026-03-29,Namur,28.0,Influencer,Classic,€ 29.99,no,Yes,4,4.0,No,
+C11709,29/03/2026,Liège,29.0,Referral,Classic,29.99 EUR,no,Yes,5,4.0,Yes,2025-12-14
+C12352,2026-05-03,Oost-Vlaanderen,,Google Ads,Classic,29.99,No,Yes,2,7.0,No,
+C10481,2023-09-09,Namen,36.0,Instagram,Discovery,"19,99",no,Yes,0,,Yes,2023-12-04
+C11578,2025-11-13,West-Vlaanderen,46.0,Facebook Ads,Premium,"44,99",No,Yes,0,8.0,No,
+C11344,2025-07-18,ANTWERPEN,32.0,Organic,Classic,"29,99",FALSE,No,1,7.0,No,
+C12328,20/07/2023,NAMUR,49.0,google ads,Classic,"€29,99",FALSE,Yes,1,6.0,Yes,2024-10-07
+C11359,25/03/2024,Vlaams Brabant,32.0,,Discovery,15.99,Yes,Yes,1,,Yes,2024-05-21
+C10405,2025-07-22,Liège,40.0,Google Ads,Classic,29.99,No,No,3,4.0,No,
+C10757,2025-05-11,LIMBURG,28.0,Facebook Ads,Premium,35.99,Yes,Yes,0,,No,
+C12233,2024-09-13,Vlaams-Brabant,23.0,Instagram,Discovery,"19,99",No,No,0,9.0,No,
+C11535,2024-08-20,antwerpen ,30.0,Organic,Classic,23.99,Yes,Yes,0,6.0,Yes,2024-09-16
+C11837,25/01/2023,Antwerpen,31.0,Google Ads,Discovery,"19,99",N,Yes,1,,Yes,2024-03-29
+C12079,2025-03-14,Brussels,60.0,Instagram,Classic,23.99,Y,Yes,0,,No,
+C10743,10/03/2025,Waals-Brabant,36.0,Instagram,Discovery,15.99,Yes,No,1,8.0,No,
+C10806,2026-02-05,Brabant wallon,45.0,ORGANIC,Discovery,"€19,99",No,No,1,6.0,No,
+C12258,2026-02-19,Oost-Vlaanderen,55.0,Facebook Ads,Discovery,€ 19.99,No,Yes,1,7.0,No,
+C11801,2025-05-10,Antwerpen,44.0,Google Ads,Premium,44.99,0,Yes,0,6.0,No,
+C11736,23/04/2026,Liège,39.0,Facebook Ads,Classic,29.99,No,Yes,6,3.0,Yes,2026-09-11
+C10148,2023-10-31,Antwerpen,40.0,Facebook Ads,Discovery,15.99,Yes,No,0,6.0,Yes,2024-01-10
+C12296,14/08/2025,Vlaams Brabant,18.0,Google Ads,Classic,"23,99",Yes,No,0,8.0,No,
+C11361,2025-11-17,West-Vlaanderen,18.0,Instagram,Premium,"35,99",Yes,No,0,10.0,Yes,2026-03-04
+C10692,2023-05-10,Antwerpen,34.0,Instagram,Premium,"€35,99",Yes,Yes,0,8.0,No,
+C10818,2026-01-29,Limburg,33.0,Instagram,Classic,"€29,99",No,Yes,1,,No,
+C11667,17/03/2025,Brussels,32.0,Referral,Discovery,15.99,1,Yes,0,,No,
+C11366,2023-04-15,Liege,21.0,instagram,Premium,44.99,0,Yes,0,6.0,Yes,2024-07-07
+C11627,2025-10-14,Henegouwen,22.0,,Premium,35.99,Yes,Yes,2,4.0,Yes,2025-11-02
+C10701,2026-04-24,,43.0,Organic,Discovery,19.99,no,No,0,10.0,No,
+C12163,2025-04-01,Vlaams-Brabant,28.0,Organic,Classic,29.99,0,No,0,10.0,Yes,2026-07-09
+C10921,2026-02-21,Namur,36.0,Google Ads,Premium,"35,99",Yes,No,4,1.0,Yes,2026-03-31
+C10905,2026-04-04,Antwerpen,34.0, Google Ads,Discovery,19.99,N,No,0,9.0,Yes,2026-06-10
+C11962,17/06/2025,West-Vlaanderen,31.0,,Classic,29.99 EUR,No,Yes,0,,No,
+C11406,2024-02-18,Hainaut,33.0,Referral,Classic,,No,No,0,8.0,No,
+C11702,28/04/2024,,38.0,GOOGLE ADS,Discovery,19.99,N,Yes,1,,No,
+C11165,2023-02-09,Antwerpen,19.0,Organic,Discovery,19.99,No,No,0,,Yes,2023-05-26
+C10167,2023-08-23,Limburg,40.0,Organic,Discovery,,No,No,0,7.0,No,
+C10730,2025-05-31,Brussels,18.0,Facebook Ads,Discovery,"15,99",Yes,Yes,3,,Yes,2025-09-05
+C12215,2023-07-28,Liège,44.0,Referral,Premium,"44,99",N,Yes,0,,No,
+C10026,2023-04-28,West Vlaanderen,29.0,Google Ads,Discovery,"€19,99",N,Yes,0,,No,
+C11273,2024-06-28,Bruxelles,22.0,Google Ads,Classic,29.99,N,Yes,1,8.0,Yes,2025-11-08
+C12012,21/12/2025,ANTWERPEN,,Influencer,Classic,23.99 EUR,Y,No,0,,No,
+C10997,2024-06-20,Antwerp,52.0,Instagram,Classic,29.99,No,Yes,1,9.0,No,
+C11040,2025-06-21,Hainaut,54.0,ORGANIC,Discovery,15.99,Y,Yes,3,2.0,Yes,2025-07-08
+C11774,13/11/2025,Flemish Brabant,32.0, Organic,Discovery,19.99,FALSE,Yes,0,,No,
+C11189,30/10/2023,Oost-Vlaanderen,25.0,Facebook Ads,Classic,23.99,1,Yes,0,8.0,Yes,2024-01-23
+C11792,17/04/2024,Flemish Brabant,39.0,Referral,Discovery,,1,No,0,7.0,No,
+C10041,2024-07-23,Oost-Vlaanderen,27.0,Referral,Discovery,15.99,yes,Yes,0,7.0,No,
+C11179,2025-05-13,Antwerpen,52.0,Google Ads,Premium,"€44,99",N,Yes,1,8.0,No,
+C11618,2025-11-01,Brussels,31.0,Facebook Ads,Discovery,15.99,Yes,Yes,3,6.0,Yes,2026-07-22
+C11304,01/09/2025,Antwerpen,41.0,Instagram,Premium,"€35,99",Yes,Yes,1,7.0,No,
+C11190,2025-05-23,Antwerpen,55.0,Facebook Ads,Classic,29.99 EUR,No,Yes,0,,No,
+C10609,14/04/2026,liège,54.0,Instagram,Discovery,"15,99",Yes,No,5,,No,
+C11132,2026-03-03,East Flanders,31.0,Facebook Ads,Classic,29.99,FALSE,No,0,5.0,No,
+C11976,23/11/2025,Oost-Vlaanderen,36.0,Google Ads,Discovery,19.99 EUR,No,No,2,6.0,Yes,2025-12-14
+C10441,2023-05-31,antwerpen ,32.0,Organic,Discovery,15.99,Yes,Yes,0,8.0,No,
+C11281,21/12/2024,Brussels,24.0,Organic,Discovery,"15,99",Yes,Yes,0,7.0,Yes,2025-02-26
+C11553,25/11/2025,Vlaams-Brabant,999.0,Facebook Ads,Premium,"44,99",No,Yes,2,,Yes,2026-04-13
+C10493,2023-02-16,Antwerp,36.0,INFLUENCER,Classic,29.99,FALSE,No,0,8.0,Yes,2023-12-21
+C10236,2023-01-30,Vlaams Brabant,40.0,Google Ads,Discovery,19.99,No,Yes,0,7.0,No,
+C10551,2023-01-09,Oost Vlaanderen,24.0,Referral,Discovery,"€19,99",No,No,0,7.0,Yes,2023-01-19
+C10520,2025-10-09,Antw.,36.0,Instagram,Discovery,19.99,N,No,0,,No,
+C11576,2023-04-19,West-Vlaanderen,49.0,,Classic,"€29,99",no,No,0,8.0,Yes,2023-10-23
+C11138,2024-05-30,Vlaams-Brabant,23.0,Organic,Classic,23.99,Y,Yes,1,7.0,Yes,2024-08-25
+C10720,2023-07-18,Flemish Brabant,53.0,facebook ads,Classic,23.99 EUR,Yes,Yes,1,6.0,No,
+C11812,2023-01-02,Namur,30.0,Instagram,Discovery,15.99,Yes,Yes,1,,Yes,2025-04-15
+C12283,2024-03-25,Brabant wallon,44.0,Facebook Ads,Discovery,19.99,N,No,0,9.0,Yes,2026-06-08
+C10058,2025-02-01,Oost Vlaanderen,18.0, Instagram,Discovery,15.99,Yes,No,1,10.0,Yes,2026-04-20
+C10631,2025-10-01,Hainaut,42.0,Google Ads,Discovery,19.99,FALSE,No,2,6.0,Yes,2026-03-13
+C11181,2024-07-21,East Flanders,37.0,Facebook Ads,Discovery,19.99,No,Yes,0,8.0,Yes,2024-09-07
+C11558,2024-12-09,Oost-Vlaanderen,37.0,Instagram,Premium,44.99,No,Yes,1,80.0,No,
+C10592,2023-05-09,Oost-Vlaanderen,57.0,ORGANIC,Classic,29.99 EUR,No,No,1,7.0,Yes,2024-02-16
+C12128,2026-03-09,East Flanders,23.0,Google Ads,Classic,"€29,99",No,Yes,1,,No,
+C10939,21/03/2026,Brussel,24.0,Referral,Discovery,19.99,No,Yes,1,7.0,No,
+C12274,29/06/2026,Antw.,18.0,Instagram,Classic,"€23,99",1,Yes,0,,No,
+C10904,2025-10-30,Namur,52.0,Google Ads,Classic,29.99,No,No,3,,No,
+C11849,2025-10-23,Hainaut,50.0,Google Ads,Classic,29.99,no,Yes,3,3.0,Yes,2026-05-09
+C12347,2024-10-15,West Vlaanderen,32.0,Referral,Discovery,19.99,No,No,0,,No,
+C11461,04/01/2023,Vlaams-Brabant,37.0,Referral,Premium,35.99,Yes,Yes,2,,No,
+C11347,2023-01-16,Limburg,35.0,Referral,Premium,44.99,No,Yes,0,,No,
+C11762,24/11/2023,Oost-Vlaanderen,26.0,Referral,Classic,29.99 EUR,No,No,1,6.0,No,
+C12158,2025-12-12,Henegouwen,30.0,Google Ads,Classic,29.99,no,Yes,2,3.0,Yes,2025-12-18
+C10706,2024-09-21,West-Vlaanderen,35.0,Instagram,Classic,29.99,N,Yes,2,,No,
+C11022,2023-04-10,brussels,35.0,Influencer,Discovery,"€15,99",1,Yes,0,8.0,No,
+C10745,2024-02-20,Brussels,31.0,Influencer,Discovery,15.99,1,No,1,,Yes,2025-03-15
+C11737,2023-07-13,Henegouwen,46.0,Google Ads,Discovery,19.99,0,Yes,2,,Yes,2024-06-27
+C11351,2023-12-23,Antwerpen,41.0,GOOGLE ADS,Discovery,"19,99",N,No,3,4.0,Yes,2024-03-06
+C10513,2025-11-03,West-Vlaanderen,43.0,Google Ads,Classic,"€29,99",No,Yes,1,8.0,No,
+C10081,2023-09-17,Antwerpen,26.0,Instagram,Classic,29.99,FALSE,Yes,1,6.0,Yes,2024-09-07
+C12167,02/01/2026,Antwerpen,39.0, Referral,Classic,23.99,1,Yes,0,8.0,No,
+C10914,2023-09-24,Antwerpen,36.0,Influencer,Classic,"€29,99",No,No,1,8.0,No,
+C12251,2024-01-20,Limburg,51.0, Facebook Ads,Discovery,15.99,Yes,No,0,7.0,Yes,2023-12-26
+C11725,2025-07-07,Vlaams-Brabant,28.0,Referral,Discovery,"€19,99",No,Yes,0,8.0,No,
+C10150,2024-09-07,Oost-Vlaanderen,40.0, Referral,Discovery,"15,99",Yes,Yes,2,7.0,No,
+C10774,2026-03-10,Brussels,41.0, Facebook Ads,Classic,29.99,N,Yes,0,,No,
+C10329,2024-11-03,Henegouwen,27.0,Instagram,Discovery,15.99,Yes,Yes,0,6.0,Yes,2025-02-15
+C10006,2024-03-18,Limburg,40.0,Referral,Classic,"29,99",FALSE,Yes,0,8.0,No,
+C10943,2026-06-22,brussels,22.0,Facebook Ads,Discovery,19.99,No,No,0,9.0,No,
+C11512,2026-02-18,Limburg,50.0,Instagram,Classic,23.99,Yes,Yes,0,6.0,No,
+C12247,15/04/2023,Antwerp,29.0,Facebook Ads,Classic,€ 29.99,No,Yes,1,10.0,No,
+C10909,16/05/2024,Brussels,42.0,Organic,Discovery,"19,99",no,No,1,8.0,No,
+C10468,29/11/2024,Brussels,18.0,Instagram,Discovery,"€15,99",TRUE,Yes,1,8.0,Yes,2026-06-22
+C10181,2023-06-01,West-Vlaanderen,39.0, Instagram,Classic,23.99,Yes,No,0,8.0,No,
+C10164,2026-03-15,Antwerpen,54.0,Organic,Classic,29.99,N,No,0,,No,
+C10451,27/03/2025,Antwerpen,48.0,Instagram,Classic,"29,99",No,Yes,1,7.0,No,
+C10490,2023-08-29,Brussels,37.0,Facebook Ads,Classic,"€23,99",Yes,Yes,1,,Yes,2026-07-07
+c10732 ,2024-09-18,Hainaut,21.0,Referral,Discovery,"€19,99",No,Yes,1,9.0,Yes,2025-11-21
+C11143,2024-01-08,Brussels,18.0,Google Ads,Classic,"€29,99",No,Yes,1,9.0,Yes,2025-02-17
+C11610,04/10/2025,Oost Vlaanderen,27.0,Influencer,Classic,"€29,99",No,Yes,0,6.0,No,
+C11111,02/12/2024,Vlaams-Brabant,25.0,Referral,Discovery,€ 19.99,No,No,1,6.0,Yes,2025-08-28
+C11995,18/12/2024,brussels,39.0,Influencer,Premium,44.99,No,Yes,3,6.0,Yes,2026-09-24
+C12307,2026-01-22,Brussels,,Referral,Classic,"29,99",N,Yes,2,,No,
+C11626,2025-02-19,Liège,54.0,google ads,Classic,"23,99",Yes,No,1,9.0,Yes,2025-12-04
+C11619,15/10/2025,Antwerpen,44.0,Influencer,Premium,35.99,TRUE,No,2,,No,
+C12316,2024-04-29,Antwerpen,43.0,Facebook Ads,Classic,23.99,Yes,Yes,1,7.0,No,
+C11701,2023-06-29,Liège,38.0, Google Ads,Premium,"€44,99",0,No,1,8.0,No,
+C10327,2026-05-30,Henegouwen,39.0,Influencer,Premium,35.99,Yes,No,5,3.0,Yes,2026-07-19
+C10442,2025-07-29,Brussels,43.0,Instagram,Discovery,15.99,Yes,Yes,1,7.0,Yes,2026-09-20
+C11510,09/05/2026,ANTWERPEN,27.0,Facebook Ads,Premium,"44,99",N,Yes,0,7.0,No,
+C11310,06/09/2024,Hainaut,27.0,Facebook Ads,Classic,"€29,99",No,Yes,2,,Yes,2025-08-14
+C10832,2023-07-13,West-Vlaanderen,39.0,Google Ads,Classic,29.99,No,Yes,2,8.0,No,
+C11804,2024-10-15,Liège,39.0,Referral,Classic,"€29,99",No,Yes,0,,No,
+C12356,2023-06-01,Hainaut,54.0,Facebook Ads,Classic,"€23,99",Yes,No,0,6.0,Yes,2025-07-23
+C11241,2025-08-30,Brussel,18.0,Instagram,Discovery,15.99,Yes,Yes,3,5.0,Yes,2025-09-22
+C10086,20/03/2026,Namur,33.0,Instagram,Classic,23.99,yes,Yes,0,7.0,No,
+C12389,2024-01-12,Vlaams Brabant,45.0,Instagram,Discovery,"€19,99",no,Yes,1,8.0,Yes,2026-06-03
+C10777,2023-08-12,Hainaut,58.0,Google_Ads,Classic,29.99 EUR,No,Yes,0,7.0,Yes,2025-10-26
+C11545,2025-01-22,Liège,45.0,Organic,Premium,"€35,99",TRUE,Yes,0,,Yes,2026-09-03
+C10054,26/10/2024,Antwerpen,25.0,Instagram,Classic,29.99,no,Yes,1,10.0,No,
+C11780,2025-05-11,East Flanders,46.0,Instagram,Classic,23.99,Yes,Yes,1,7.0,No,
+C11599,2025-07-18,Limburg,39.0,Google Ads,Classic,"€29,99",no,No,0,,No,
+C12028,15/09/2023,Gent,40.0,Instagram,Discovery,€ 19.99,No,Yes,2,8.0,Yes,2025-02-18
+C11245,07/11/2023,Antwerp,46.0,Instagram,Classic,"€23,99",Yes,Yes,0,9.0,No,
+C10113,2025-07-19,Antwerpen,32.0,Referral,Classic,29.99,No,Yes,2,9.0,No,
+C12290,2023-02-02,Namur,31.0,Referral,Discovery,"€19,99",N,No,1,,Yes,2026-02-06
+C10987,2025-10-13,Liège,31.0,Instagram,Classic,"€23,99",Y,Yes,3,4.0,Yes,2026-02-05
+C11789,30/05/2024,Hainaut,37.0,Influencer,Classic,29.99,No,No,1,4.0,Yes,2025-08-12
+C11623,2024-09-30,Hainaut,30.0,Google_Ads,Classic,23.99,Yes,Yes,0,5.0,Yes,2025-07-17
+C11009,2026-03-19,Flemish Brabant,47.0,Referral,Premium,44.99 EUR,No,Yes,0,,No,
+C11198,2023-06-19,hainaut ,36.0,Google Ads,Discovery,19.99,No,Yes,1,6.0,Yes,2025-08-01
+C10589,2025-01-12,Henegouwen,36.0,Referral,Premium,44.99,No,No,1,6.0,No,
+C10768,2024-02-23,Limburg,38.0,Influencer,Discovery,"€19,99",0,No,1,6.0,Yes,2024-04-06
+C10017,2023-03-27,Brussels,31.0, Instagram,Premium,"€35,99",Y,Yes,1,6.0,No,
+C11971,19/08/2024,Namur,42.0, Referral,Discovery,19.99,no,No,3,6.0,Yes,2026-09-02
+C11941,2023-01-07,Limburg,39.0, Instagram,Classic,"23,99",Yes,Yes,2,6.0,No,
+C10285,16/12/2025,Brabant wallon,38.0,Influencer,Classic,29.99,No,Yes,3,5.0,No,
+C10428,2023-10-14,East Flanders,41.0,Instagram,Discovery,"15,99",Yes,No,0,,No,
+C11285,2024-01-12,Liège,26.0,Instagram,Premium,"35,99",Yes,Yes,1,9.0,Yes,2024-08-21
+C10669,26/09/2024,limburg,49.0,Google Ads,Discovery,"€19,99",No,Yes,0,9.0,Yes,2025-01-09
+C10031,02/05/2023,Limburg,32.0,Influencer,Classic,23.99,Yes,Yes,0,9.0,No,
+C10722,2023-06-25,Brabant wallon,36.0,Instagram,Classic,29.99 EUR,0,Yes,1,7.0,Yes,2025-11-07
+C10951,21/10/2023,West-Vlaanderen,33.0,Instagram,Classic,"29,99",No,Yes,0,6.0,No,
+C11675,10/02/2023,Bruxelles,43.0, Referral,Discovery,19.99,FALSE,Yes,0,8.0,No,
+C10214,20/03/2024,Vlaams-Brabant,40.0,Google Ads,Discovery,19.99,No,Yes,0,6.0,No,
+C12360,2023-04-17,Limburg,18.0,Referral,Discovery,19.99 EUR,No,Yes,0,8.0,No,
+C11164,16/02/2023,Oost-Vlaanderen,46.0,Instagram,Discovery,"19,99",FALSE,Yes,2,5.0,Yes,2023-08-23
+C10326,2025-02-21,Antwerpen,30.0,INSTAGRAM,Discovery,"€19,99",N,No,0,8.0,Yes,2026-09-12
+C10560,2024-12-24,Brussels,30.0,Instagram,Classic,"29,99",0,No,2,7.0,No,
+C11086,2023-04-13,Vlaams-Brabant,50.0,Facebook Ads,Classic,23.99,1,No,0,,No,
+C11738,2024-05-22,brussels,59.0,Google Ads,Discovery,"19,99",No,No,1,8.0,No,
+C10341,2025-11-22,Antwerpen,,Google Ads,Classic,29.99,No,Yes,0,10.0,No,
+C10147,2024-08-31,Oost-Vlaanderen,55.0,Organic,Discovery,19.99,no,Yes,0,6.0,No,
+C11748,2025-01-10,Limburg,41.0,,Discovery,"€19,99",No,Yes,0,6.0,No,
+C11107,27/09/2023,Bruxelles,41.0,Facebook Ads,Classic,29.99,No,Yes,0,9.0,Yes,2024-01-20
+C12032,2023-12-25,liège,46.0, Instagram,Discovery,"€15,99",Yes,Yes,0,,Yes,2025-12-04
+C10966,23/06/2024,Vlaams-Brabant,26.0,Organic,Premium,35.99,Yes,Yes,1,7.0,No,
+C11072,2024-08-20,,30.0,Organic,Discovery,"19,99",0,Yes,0,7.0,No,
+C10155,2023-12-27,Oost Vlaanderen,31.0,Instagram,Classic,,N,Yes,0,6.0,No,
+C11577,2023-09-29,Antwerpen,37.0,Instagram,Premium,35.99,Yes,Yes,0,,No,
+C12288,2025-09-21,LIMBURG,42.0,Referral,Classic,29.99 EUR,No,Yes,1,7.0,No,
+C11002,2024-05-23,Oost-Vlaanderen,40.0,Instagram,Classic,"€23,99",TRUE,Yes,1,9.0,Yes,2026-05-29
+C11752,2023-12-18,Antwerpen,23.0,Google Ads,Premium,"€44,99",no,Yes,0,8.0,No,
+C12043,27/08/2023,NAMUR,39.0,Instagram,Classic,"€23,99",Yes,Yes,1,8.0,Yes,2024-09-02
+C11755,11/06/2025,Oost-Vlaanderen,24.0,INSTAGRAM,Premium,"€35,99",Y,No,0,,No,
+C12161,2025-05-24,Brussels,21.0,Influencer,Premium,"44,99",no,No,2,,No,
+C12301,2023-08-31,,60.0,Instagram,Discovery,"15,99",Yes,Yes,1,8.0,No,
+C11203,2026-04-06,Antwerp,18.0,Google Ads,Classic,29.99,N,Yes,0,,No,
+C11546,2023-05-08,Brussels,52.0,Referral,Classic,29.99,No,No,4,5.0,No,
+C12294,07/06/2026,East Flanders,43.0,Referral,Classic,29.99 EUR,No,Yes,0,7.0,No,
+C11321,11/05/2026,Hainaut,35.0,Organic,Discovery,15.99 EUR,Yes,Yes,7,1.0,Yes,2026-06-01
+C11523,2025-12-16,antwerpen ,142.0,Instagram,Classic,"€29,99",No,Yes,1,3.0,No,
+C11697,2025-10-22,West-Vlaanderen,41.0,Google Ads,Classic,23.99,yes,No,1,,No,
+C12334,18/11/2023,Namur,23.0,Organic,Discovery,€ 19.99,N,No,1,6.0,Yes,2025-12-11
+C12193,2026-06-04,Oost-Vlaanderen,29.0,INFLUENCER,Discovery,"19,99",No,Yes,1,8.0,Yes,2026-08-07
+C10938,12/10/2023,Liège,45.0,INFLUENCER,Discovery,19.99 EUR,No,No,0,7.0,Yes,2025-12-30
+C12195,2025-04-25,Limburg,34.0,Google Ads,Discovery,"€19,99",No,Yes,0,5.0,No,
+C10346,2023-09-18,hainaut ,48.0,Facebook Ads,Discovery,"€19,99",no,No,1,6.0,Yes,2024-10-30
+C12024,2024-07-05,Henegouwen,35.0,,Classic,29.99 EUR,No,No,1,6.0,No,
+C11110,18/09/2024,Waals-Brabant,34.0,Referral,Classic,"29,99",No,Yes,3,,No,
+C12048,2024-05-01,Oost-Vlaanderen,41.0,Google Ads,Premium,€ 44.99,No,No,1,8.0,No,
+C10385,2026-04-15,Bruxelles,22.0,Organic,Premium,"€44,99",0,Yes,1,7.0,No,
+C11498,01/06/2026,East Flanders,28.0,FACEBOOK ADS,Discovery,"15,99",Y,Yes,2,7.0,No,
+C11550,2025-01-29,Brussels,26.0,Google Ads,Discovery,19.99,No,Yes,0,,No,
+C10243,2023-06-04,Brussels,47.0,Facebook Ads,Discovery,15.99,1,Yes,0,8.0,Yes,2025-04-22
+C11414,02/04/2025,Brabant wallon,33.0,Google Ads,Classic,"29,99",No,Yes,2,8.0,No,
+C10936,2023-10-06,Antwerpen,36.0,Referral,Premium,"44,99",No,Yes,0,9.0,Yes,2025-07-28
+C12098,06/06/2024,Hainaut,44.0,Instagram,Premium,"35,99",Yes,Yes,0,8.0,Yes,2024-08-23
+C10312,2026-06-25,Antwerp,18.0,Organic,Classic,29.99,FALSE,Yes,0,,No,
+C12388,2024-12-14,Antwerpen,62.0,Influencer,Premium,"€44,99",N,Yes,1,7.0,No,
+C11444,27/01/2024,Oost-Vlaanderen,24.0,Instagram,Classic,"23,99",Yes,Yes,2,4.0,No,
+C10968,2024-02-22,Antwerpen,31.0,Referral,Classic,23.99,Yes,Yes,1,,Yes,2025-07-14
+C10660,2025-12-27,Antwerpen,41.0,Google Ads,Premium,44.99,No,Yes,0,,Yes,2026-02-13
+C10935,30/01/2024,Limburg,36.0,Instagram,Classic,"€29,99",N,Yes,1,,Yes,2024-03-20
+C10370,2024-07-18,LIMBURG,34.0,Referral,Discovery,"19,99",No,Yes,1,8.0,No,
+C10566,10/04/2025,West-Vlaanderen,27.0, Referral,Classic,23.99,yes,No,2,,No,
+C11860,2023-09-05,West-Vlaanderen,39.0,Google Ads,Classic,€ 23.99,TRUE,No,1,7.0,No,
+C10824,2025-08-20,Antwerp,27.0,Google Ads,Classic,23.99,TRUE,Yes,0,8.0,No,
+C10982,2024-08-10,Namur,18.0,Instagram,Discovery,15.99,TRUE,Yes,0,,Yes,2024-09-13
+C11880,2024-07-06,Brabant wallon,32.0,Instagram,Classic,29.99 EUR,No,Yes,0,10.0,No,
+C11393,2026-04-25,Antwerpen,49.0,Influencer,Discovery,"15,99",Yes,Yes,0,9.0,No,
+C10813,2023-09-07,Oost-Vlaanderen,24.0,Instagram,Discovery,"15,99",Yes,Yes,1,6.0,No,
+C10778,2025-06-18,brussels,40.0,Organic,Discovery,"€19,99",No,Yes,0,7.0,No,
+C11320,2023-02-16,Limburg,61.0,Influencer,Classic,"€23,99",Yes,Yes,1,8.0,No,
+C11441,2026-05-06,West-Vlaanderen,38.0,Referral,Classic,29.99,0,Yes,0,9.0,No,
+C11052,2023-09-08,Namur,44.0,Instagram,Classic,€ 23.99,yes,Yes,1,6.0,Yes,2025-11-01
+C11721,2023-01-10,Hainaut,26.0,Instagram,Discovery,15.99,1,No,2,,Yes,2025-06-15
+C11013,2023-04-03,Oost-Vlaanderen,29.0,Instagram,Classic,"€23,99",Yes,Yes,1,,No,
+C11622,2023-03-20,Oost Vlaanderen,35.0,Organic,Premium,"44,99",No,No,1,8.0,No,
+C11996,2023-07-29,Namur,33.0,Influencer,Discovery,15.99,Yes,No,2,,Yes,2024-06-18
+C12093,2024-05-09,Brabant wallon,50.0,Google Ads,Discovery,"€19,99",FALSE,No,0,8.0,No,
+C10126,2026-06-12,Antwerpen,66.0,Organic,Premium,35.99,Yes,Yes,1,8.0,No,
+C10887,2024-12-25,Antwerpen,69.0,Instagram,Classic,"23,99",TRUE,Yes,0,5.0,No,
+C12262,2026-05-25,Brussels,27.0,Referral,Discovery,"15,99",TRUE,Yes,1,6.0,No,
+C11007,2025-08-29,Liège,37.0,Facebook Ads,Classic,"€23,99",Yes,Yes,1,,Yes,2026-02-22
+C10355,07/02/2024,Oost-Vlaanderen,31.0,Google Ads,Premium,"35,99",1,Yes,2,,Yes,2026-06-17
+C11003,2023-08-29,Oost-Vlaanderen,33.0,google ads,Discovery,19.99,N,Yes,0,,No,
+C10682,2025-03-01,Antw.,26.0,Google Ads,Discovery,19.99,No,Yes,2,7.0,No,
+C10827,2023-05-06,Brabant Wallon,22.0,Facebook Ads,Classic,23.99,Y,No,1,,No,
+C11412,2024-09-14,Oost-Vlaanderen,32.0,Influencer,Discovery,15.99,1,Yes,1,,Yes,2025-10-10
+C10984,2023-09-21,limburg,39.0,Instagram,Premium,"35,99",TRUE,Yes,0,7.0,No,
+C11233,2024-11-04,Oost-Vlaanderen,37.0,Facebook Ads,Premium,€ 35.99,TRUE,No,1,6.0,No,
+C12073,20/08/2024,West Vlaanderen,47.0,Influencer,Classic,23.99,Yes,No,1,6.0,No,
+C10140,2025-12-27,Namen,49.0,Referral,Discovery,15.99,TRUE,No,3,6.0,Yes,2026-06-13
+C10217,16/02/2026,Antwerpen,34.0,google ads,Discovery,"€15,99",TRUE,No,0,9.0,Yes,2026-03-27
+C11949,2024-06-13,Brussels,51.0,Facebook_Ads,Premium,,no,No,0,8.0,Yes,2025-06-22
+C12052,2025-11-02,Brussel,40.0,Influencer,Classic,"€23,99",Yes,No,3,,Yes,2025-11-05
+C12170,2024-09-08,Hainaut,30.0,Google_Ads,Classic,29.99 EUR,No,Yes,0,5.0,Yes,2026-03-02
+C11613,2024-10-31,Oost-Vlaanderen,33.0,Facebook Ads,Classic,"€23,99",Yes,Yes,1,,No,
+C11377,22/08/2025,Limburg,49.0,Facebook Ads,Premium,"€44,99",No,Yes,0,7.0,No,
+C10022,2025-04-08,Antwerpen,45.0,Google Ads,Discovery,"€19,99",FALSE,Yes,0,9.0,No,
+C10711,17/05/2026,Hainaut,44.0,Instagram,Classic,29.99,FALSE,No,2,6.0,No,
+C11157,20/05/2023,Vlaams Brabant,43.0,Organic,Premium,44.99,No,No,0,100.0,No,
+C11391,2024-05-04,Oost-Vlaanderen,25.0, Influencer,Classic,23.99 EUR,Yes,Yes,3,,No,
+C10871,2026-01-05,Vlaams-Brabant,30.0,Influencer,Discovery,"19,99",No,Yes,0,,No,
+C11385,02/12/2025,Brabant wallon,30.0,Google Ads,Classic,"29,99",0,No,0,,No,
+C10010,23/07/2024,Brussels,44.0,Instagram,Premium,"€35,99",Yes,No,1,8.0,No,
+C11651,2025-12-08,Vlaams Brabant,52.0,,Discovery,"€19,99",no,No,1,,No,
+C12305,2024-03-26,liège,39.0,Instagram,Discovery,19.99,N,Yes,1,8.0,Yes,2025-10-18
+C11608,01/07/2023,Brussels,47.0,Instagram,Classic,23.99 EUR,yes,Yes,0,9.0,Yes,2023-08-22
+C11315,22/06/2025,Vlaams-Brabant,47.0,Influencer,Premium,35.99,Yes,No,1,,No,
+C10754,30/10/2025,Oost-Vlaanderen,23.0,,Classic,€ 23.99,Y,No,0,8.0,No,
+C10626,12/09/2024,Brussels,44.0,Instagram,Discovery,€ 15.99,Y,Yes,0,9.0,No,
+C11640,2023-03-28,Vlaams-Brabant,31.0, Instagram,Discovery,15.99,yes,Yes,0,7.0,No,
+C10129,04/08/2025,Gent,41.0,Referral,Premium,44.99,no,No,2,6.0,No,
+C10843,2023-10-09,Liège,18.0,Instagram,Classic,29.99,No,Yes,2,6.0,Yes,2025-06-15
+C10323,2023-08-28,Liège,39.0,Referral,Discovery,15.99 EUR,Yes,Yes,0,8.0,No,
+C11606,2024-12-04,Brussels,37.0,Facebook Ads,Premium,"35,99",Y,No,0,8.0,No,
+C11822,03/07/2025,Brussel,34.0,Referral,Classic,"29,99",N,Yes,1,7.0,No,
+C11284,02/12/2025,Flemish Brabant,41.0,Referral,Premium,44.99,FALSE,Yes,2,7.0,No,
+C12370,2026-06-09,Antwerpen,21.0,Google Ads,Discovery,€ 15.99,Yes,Yes,0,7.0,No,
+C10014,30/01/2023,Antwerpen,52.0,Facebook Ads,Discovery,19.99,No,Yes,0,10.0,No,
+C11947,2025-12-01,Vlaams Brabant,23.0,Referral,Classic,29.99,N,No,0,7.0,No,
+C10215,2023-07-16,Henegouwen,41.0,Organic,Discovery,"€15,99",Yes,No,1,6.0,No,
+C11539,2026-01-21,Oost-Vlaanderen,27.0,Facebook Ads,Discovery,"19,99",FALSE,Yes,0,8.0,No,
+C12143,2024-08-08,Vlaams-Brabant,47.0,Influencer,Classic,"23,99",Y,Yes,2,8.0,No,
+C11182,2024-11-13,Antw.,44.0,Referral,Classic,29.99,no,No,0,6.0,No,
+C11564,2023-09-07,hainaut ,44.0,Referral,Discovery,"19,99",No,Yes,1,6.0,No,
+C11548,03/03/2024,Limburg,21.0,Facebook Ads,Premium,"€44,99",No,Yes,0,10.0,Yes,2024-12-27
+C10864,2023-10-31,West-Vlaanderen,31.0,Organic,Premium,"44,99",No,No,0,8.0,No,
+C10516,2024-08-15,Oost-Vlaanderen,37.0,Organic,Premium,44.99,FALSE,No,0,4.0,No,
+C10597,12/10/2025,Antwerpen,42.0,Google Ads,Discovery,"19,99",0,Yes,0,,No,
+C10195,12/06/2023,Brussels,40.0,Organic,Premium,"35,99",Yes,No,2,,No,
+C11277,09/04/2024,Hainaut,34.0,Google Ads,Classic,29.99,No,No,1,,Yes,2025-11-16
+C10288,2025-09-14,Vlaams-Brabant,39.0,facebook ads,Classic,23.99,Yes,Yes,0,,No,
+C10950,2025-01-29,Oost-Vlaanderen,52.0,Instagram,Classic,"€23,99",Yes,Yes,0,,No,
+C11732,28/05/2023,Antwerp,43.0,Referral,Premium,"€35,99",1,Yes,1,9.0,No,
+C12009,2023-11-19,Antwerpen,32.0,Organic,Discovery,"19,99",No,Yes,0,8.0,No,
+C11120,2023-03-12,Limburg,51.0,Instagram,Classic,23.99,yes,No,1,8.0,No,
+C10549,2025-10-11,Antw.,49.0,Referral,Classic,29.99,no,Yes,0,6.0,No,
+C10156,2025-11-18,West Flanders,,Instagram,Classic,29.99,No,No,0,7.0,No,
+C10419,2024-03-23,Liège,46.0,Facebook Ads,Discovery,"15,99",Yes,No,2,8.0,Yes,2025-05-17
+C10922,2026-01-31,West-Vlaanderen,39.0,Facebook Ads,Classic,"23,99",Y,Yes,1,,No,
+C11830,15/12/2025,,39.0,Organic,Premium,44.99,No,Yes,2,4.0,No,
+C10477,2024-03-03,Brabant wallon,42.0,Referral,Classic,29.99,No,Yes,0,6.0,No,
+C12362,30/01/2023,Limburg,18.0,Organic,Premium,"€44,99",No,Yes,0,7.0,Yes,2025-11-01
+C11562,2025-09-25,Brabant wallon,38.0,Facebook Ads,Premium,35.99,Yes,No,2,7.0,No,
+C10553,2023-08-05,West-Vlaanderen,37.0,Influencer,Classic,23.99,TRUE,No,0,7.0,Yes,2023-10-30
+C11202,2024-02-28,Namen,18.0,Google Ads,Discovery,"€19,99",No,No,1,7.0,Yes,2024-06-01
+C10390,05/05/2024,Oost-Vlaanderen,30.0,Referral,Discovery,"€19,99",no,Yes,1,8.0,No,
+C10578,22/12/2025,West-Vlaanderen,18.0,,Discovery,"19,99",N,No,0,9.0,No,
+C12263,10/12/2025,Hainaut,52.0,Google Ads,Premium,44.99,No,Yes,3,6.0,No,
+C11557,04/09/2023,Oost-Vlaanderen,44.0,Influencer,Classic,"23,99",Y,No,1,6.0,No,
+C12217,2024-07-25,Oost-Vlaanderen,44.0,Organic,Classic,"29,99",0,No,0,,No,
+C10820,2023-11-14,Vlaams-Brabant,28.0,Facebook Ads,Classic,23.99,Yes,Yes,1,4.0,Yes,2024-05-02
+C12340,2023-07-11,West-Vlaanderen,28.0,Instagram,Classic,"29,99",0,Yes,0,,No,
+C11006,27/02/2026,Limburg,27.0,Google Ads,Discovery,15.99,Yes,Yes,2,7.0,Yes,2026-04-05
+C11248,12/02/2025,West-Vlaanderen,25.0,Influencer,Classic,"€23,99",TRUE,Yes,1,8.0,No,
+C11824,2025-08-11,LIMBURG,41.0,Google Ads,Premium,44.99,FALSE,Yes,0,,No,
+C10664,2024-09-27,Antwerpen,56.0,Facebook_Ads,Discovery,19.99,No,No,1,9.0,Yes,2025-03-18
+C12166,2023-03-04,Brussel,29.0,Referral,Discovery,19.99 EUR,no,Yes,0,6.0,Yes,2025-11-25
+C10142,08/02/2023,liège,37.0,Facebook Ads,Discovery,15.99 EUR,Yes,Yes,0,8.0,Yes,2024-02-04
+C12126,12/04/2023,Brabant wallon,30.0,Google Ads,Discovery,"€15,99",Yes,No,0,8.0,Yes,2026-05-01
+C12271,2026-03-27,Namen,50.0,Facebook Ads,Premium,44.99,No,No,2,4.0,No,
+C10421,09/08/2024,Limburg,31.0,Organic,Premium,"€44,99",No,No,0,7.0,No,
+C10799,2024-01-20,Namen,31.0,INSTAGRAM,Discovery,15.99 EUR,yes,Yes,0,5.0,Yes,2025-01-26
+C10615,25/05/2026,Liège,42.0,Instagram,Classic,29.99,No,Yes,3,,No,
+C11318,2025-05-04,,22.0,Organic,Premium,"44,99",FALSE,Yes,0,5.0,Yes,2025-11-08
+C10295,2025-03-08,ANTWERPEN,42.0,Instagram,Discovery,"19,99",No,No,0,6.0,No,
+C10401,2025-11-25,limburg,44.0,Referral,Premium,44.99 EUR,FALSE,Yes,1,4.0,No,
+C10088,2023-04-01,limburg,20.0,referral,Premium,"€44,99",No,Yes,1,7.0,No,
+C11936,01/12/2025,Brabant wallon,38.0,Facebook Ads,Classic,"29,99",No,No,1,,No,
+C10203,2025-11-04,West-Vlaanderen,23.0, Google Ads,Classic,€ 29.99,0,Yes,0,,No,
+C10131,2024-01-19,Namur,27.0,Google_Ads,Premium,44.99 EUR,N,No,0,8.0,Yes,2025-12-13
+C11491,2023-01-29,Antwerpen,23.0,Referral,Discovery,"€19,99",0,Yes,0,6.0,Yes,2023-09-02
+C11778,2026-06-27,Henegouwen,18.0,Facebook Ads,Classic,23.99,Yes,No,2,7.0,No,
+C11402,2024-01-21,Liège,41.0,Facebook Ads,Discovery,"€15,99",Yes,No,0,5.0,Yes,2025-07-09
+C11956,2025-07-11,Liège,58.0,Google Ads,Premium,€ 44.99,No,Yes,2,4.0,Yes,2026-05-18
+C12119,2023-03-24,antwerpen ,46.0,facebook ads,Classic,€ 29.99,No,No,2,,Yes,2025-01-11
+C11902,2026-05-25,limburg,39.0,Influencer,Premium,35.99,TRUE,Yes,3,7.0,No,
+C10724,21/06/2025,West Flanders,37.0,Referral,Classic,,FALSE,Yes,1,8.0,No,
+C11314,2024-07-10,Hainaut,33.0,Influencer,Classic,"29,99",FALSE,Yes,1,7.0,Yes,2024-11-27
+C12325,2024-12-29,Brussels,44.0,Facebook_Ads,Classic,23.99,1,Yes,2,8.0,Yes,2025-05-05
+C10269,2026-04-19,Brussels,25.0,Referral,Classic,"29,99",No,Yes,0,8.0,No,
+C11690,18/11/2023,Antwerpen,48.0,Google_Ads,Discovery,,FALSE,Yes,0,,No,
+C12129,18/03/2025,limburg,23.0,Facebook Ads,Classic,"€29,99",No,No,0,8.0,No,
+C11372,2024-01-18,West-Vlaanderen,28.0,Organic,Discovery,"€19,99",No,Yes,0,6.0,No,
+C10917,2025-01-26,Oost-Vlaanderen,34.0,Instagram,Classic,"€23,99",Yes,No,2,7.0,No,
+C12201,2026-02-08,Vlaams Brabant,34.0,Instagram,Classic,29.99,no,Yes,2,,No,
+C11319,2026-01-24,Liège,34.0,Instagram,Classic,"€23,99",Yes,No,4,3.0,Yes,2026-06-12
+C12090,2024-06-14,Antwerpen,45.0,Instagram,Classic,29.99,No,Yes,0,9.0,No,
+C11922,2025-01-13,Limburg,32.0,,Classic,"29,99",no,Yes,0,8.0,No,
+C11511,2026-05-12,Luik,50.0,Referral,Discovery,15.99,Y,No,0,,Yes,2026-06-19
+C10375,26/11/2024,Vlaams Brabant,20.0,Organic,Classic,29.99,FALSE,No,1,8.0,No,
+C10333,2024-06-02,Hainaut,46.0,Influencer,Discovery,19.99,No,No,0,7.0,Yes,2025-11-12
+C11700,2024-06-15,Antwerpen,22.0,Influencer,Discovery,19.99,No,No,1,4.0,Yes,2025-10-02
+C12297,08/01/2026,Antwerpen,44.0,Organic,Classic,"29,99",FALSE,No,0,10.0,No,
+C11118,2024-03-07,Brussels,30.0,influencer,Discovery,19.99,0,No,1,,Yes,2025-08-12
+C11442,2026-04-05,Vlaams-Brabant,37.0,Organic,Premium,44.99 EUR,No,No,2,8.0,No,
+C10910,01/05/2024,Gent,54.0,Instagram,Classic,23.99,Yes,Yes,1,7.0,No,
+C10776,19/09/2025,Oost-Vlaanderen,34.0,Facebook Ads,Premium,"€44,99",FALSE,Yes,0,9.0,No,
+C11654,22/05/2025,Limburg,45.0,Google Ads,Discovery,"19,99",N,Yes,0,,Yes,2026-05-25
+C10328,13/04/2023,West-Vlaanderen,54.0,Influencer,Classic,23.99,Yes,Yes,0,8.0,Yes,2025-03-25
+C11342,2025-05-22,West-Vlaanderen,41.0,Organic,Premium,"44,99",No,No,0,6.0,No,
+C10320,2025-11-25,antwerpen ,18.0,Google Ads,Premium,44.99,No,No,1,5.0,Yes,2026-04-08
+C11911,2023-12-30,West Flanders,55.0,Organic,Classic,29.99,no,No,1,9.0,No,
+C10012,2025-12-22,hainaut ,37.0,Referral,Discovery,"€19,99",no,No,3,,Yes,2026-04-05
+C10897,14/02/2025,Hainaut,50.0,Google Ads,Classic,"€29,99",No,Yes,2,5.0,No,
+C10171,2025-07-08,West-Vlaanderen,47.0,Google Ads,Discovery,"19,99",FALSE,Yes,1,8.0,Yes,2026-07-30
+C10260,2023-12-10,Liège,46.0,Influencer,Discovery,19.99,No,Yes,0,7.0,Yes,2025-06-17
+C11769,2024-05-30,Henegouwen,45.0,Instagram,Discovery,"19,99",N,No,3,5.0,Yes,2024-10-15
+C10689,2023-10-20,Oost-Vlaanderen,38.0,Facebook Ads,Classic,23.99,Yes,Yes,0,7.0,Yes,2026-07-24
+C10901,2023-10-02,Antwerpen,42.0,Facebook Ads,Classic,29.99,No,No,0,7.0,Yes,2025-03-25
+C10258,13/04/2024,Brussel,42.0,Facebook Ads,Classic,"23,99",TRUE,No,2,10.0,Yes,2025-04-03
+C10844,2023-02-27,Vlaams-Brabant,42.0,Referral,Discovery,"€19,99",FALSE,Yes,2,,No,
+C10138,2026-01-23,hainaut ,44.0,Google Ads,Classic,29.99,no,Yes,3,6.0,No,
+C10319,2023-12-27,West-Vlaanderen,35.0,Influencer,Classic,,FALSE,No,1,7.0,Yes,2025-04-22
+C10653,23/11/2024,Vlaams-Brabant,21.0,Facebook Ads,Premium,35.99 EUR,1,Yes,2,6.0,Yes,2024-12-02
+C11800,2023-03-24,brussels,40.0,Facebook Ads,Discovery,15.99,Yes,Yes,1,9.0,Yes,2023-04-29
+C12321,2026-03-11,Flemish Brabant,31.0,Influencer,Discovery,15.99,yes,Yes,1,7.0,No,
+C10558,2023-03-24,West-Vlaanderen,18.0,Instagram,Classic,"29,99",No,Yes,2,6.0,No,
+C10139,2025-08-22,Brabant wallon,40.0,instagram,Discovery,19.99,No,Yes,0,8.0,Yes,2026-06-06
+C10112,03/05/2024,West-Vlaanderen,22.0,Instagram,Premium,"35,99",Y,No,0,,Yes,2025-03-18
+C10531,2025-02-22,West-Vlaanderen,37.0,Organic,Premium,44.99,N,Yes,2,3.0,Yes,2026-01-11
+C10224,19/06/2024,Limburg,31.0,Google Ads,Classic,"€29,99",No,No,0,7.0,Yes,2025-04-28
+C10723,2024-02-26,antwerpen ,41.0,Google Ads,Classic,29.99,No,Yes,1,,No,
+C12269,2025-11-05,Brussels,41.0,Google Ads,Discovery,"15,99",Y,Yes,1,7.0,No,
+C12354,04/02/2025,Liege,41.0,Google Ads,Premium,"€35,99",Yes,No,3,4.0,No,
+C11433,2026-01-17,Brussels,21.0,Google Ads,Classic,23.99,TRUE,Yes,0,6.0,No,
+C10325,2024-02-13,Antwerpen,41.0,Instagram,Classic,"€23,99",Yes,No,0,,No,
+C11323,2025-02-22,Hainaut,38.0,Google_Ads,Discovery,19.99,No,Yes,0,6.0,Yes,2025-07-13
+C11842,2025-07-23,West-Vlaanderen,35.0,Facebook Ads,Premium,35.99,Yes,Yes,1,,No,
+C11458,2024-12-23,liège,30.0,Google Ads,Discovery,"€19,99",no,Yes,0,7.0,No,
+C12120,31/01/2025,West-Vlaanderen,31.0,Influencer,Discovery,15.99,Yes,Yes,0,8.0,Yes,2025-07-20
+C12225,10/02/2025,Oost-Vlaanderen,46.0,Influencer,Classic,23.99,Yes,Yes,1,7.0,No,
+C10714,2024-10-20,Vlaams Brabant,32.0,Instagram,Premium,44.99,0,Yes,1,6.0,No,
+C10846,2024-01-06,,40.0,Influencer,Discovery,15.99,yes,Yes,0,8.0,Yes,2025-10-26
+C10193,2023-09-08,Antwerpen,32.0,Organic,Classic,23.99,TRUE,No,3,8.0,No,
+C11829,2023-10-11,Vlaams-Brabant,37.0,Google Ads,Discovery,19.99,N,Yes,0,6.0,No,
+C10573,2024-09-24,Oost-Vlaanderen,40.0,Instagram,Classic,23.99,yes,Yes,2,,Yes,2025-02-15
+C10946,2023-10-13,Oost-Vlaanderen,24.0,Referral,Discovery,19.99,no,No,0,9.0,No,
+C10503,2025-09-12,Liège,18.0,Referral,Discovery,15.99,yes,No,3,4.0,Yes,2025-11-18
+C11937,08/01/2025,Oost-Vlaanderen,47.0,Instagram,Classic,"23,99",Yes,No,0,,No,
+C12173,2025-01-19,Hainaut,42.0,Referral,Classic,29.99 EUR,No,Yes,0,7.0,No,
+C10645,2024-06-07,Antwerpen,35.0,Facebook Ads,Classic,"€29,99",FALSE,Yes,0,9.0,Yes,2026-06-15
+C10003,2025-04-14,Antwerp,42.0,,Premium,44.99,N,No,1,7.0,Yes,2025-09-24
+C11994,2025-06-10,Limburg,,Google Ads,Classic,29.99,No,No,0,9.0,Yes,2026-09-14
+C10467,01/12/2024,Namur,41.0,Google Ads,Discovery,15.99,Yes,No,0,9.0,Yes,2025-01-20
+C11345,2024-04-07,Gent,21.0,Organic,Classic,"29,99",0,No,2,8.0,Yes,2026-09-30
+C10005,25/12/2025,Hainaut,60.0,Organic,Discovery,€ 19.99,No,No,0,4.0,Yes,2026-01-15
+C11932,2025-11-22,Vlaams-Brabant,25.0,Instagram,Premium,"€35,99",Y,No,1,8.0,No,
+C12003,2025-01-02,hainaut ,48.0,Google Ads,Classic,"€29,99",0,No,3,4.0,No,
+C10547,2024-05-05,Bruxelles,36.0,Google Ads,Classic,29.99,no,Yes,1,6.0,No,
+C10228,2026-01-10,Limburg,18.0,Instagram,Discovery,19.99,No,Yes,0,,Yes,2026-06-26
+C11063,2026-03-07,East Flanders,56.0,Facebook Ads,Premium,"35,99",Yes,No,1,,No,
+C10542,2025-09-26,Brussel,45.0,Organic,Discovery,19.99,0,No,0,7.0,Yes,2025-11-12
+C10242,19/03/2025,antwerpen ,45.0,Instagram,Classic,"29,99",no,No,1,7.0,No,
+C10898,2025-05-15,West-Vlaanderen,52.0,Google Ads,Discovery,19.99 EUR,N,No,0,10.0,No,
+C11665,12/04/2025,Vlaams-Brabant,49.0,Facebook Ads,Premium,,No,Yes,1,7.0,No,
+C11160,2024-02-09,Limburg,52.0,Google Ads,Discovery,19.99,No,Yes,1,9.0,Yes,2026-06-12
+C11740,2024-07-12,Antwerp,31.0,Instagram,Classic,"23,99",yes,Yes,0,9.0,Yes,2025-12-05
+C11601,2026-05-29,Brussels,24.0,Instagram,Discovery,19.99,no,Yes,1,8.0,No,
+C11987,04/12/2023,Henegouwen,31.0,Facebook Ads,Discovery,19.99,0,Yes,1,,Yes,2024-09-29
+C10842,24/12/2023,Namur,31.0,Instagram,Discovery,"15,99",1,Yes,2,6.0,Yes,2024-07-10
+C11373,2024-05-05,Namur,38.0,Facebook Ads,Discovery,"€19,99",No,Yes,1,80.0,Yes,2025-07-10
+C12060,2026-05-28,Vlaams-Brabant,33.0,Google Ads,Classic,29.99,N,No,0,,No,
+C12272,2023-07-16,ANTWERPEN,,Facebook Ads,Discovery,"15,99",TRUE,No,1,7.0,No,
+C10276,2026-03-16,Vlaams-Brabant,18.0,Facebook Ads,Discovery,19.99,No,Yes,1,,No,
+C10661,08/06/2024,Liege,36.0,Google Ads,Discovery,15.99,Y,Yes,3,7.0,Yes,2025-07-25
+C12250,2023-10-09,Hainaut,31.0,instagram,Discovery,15.99,Yes,No,1,6.0,Yes,2024-12-17
+C10645,2024-06-07,Antwerpen,35.0,Facebook Ads,Classic,"€29,99",FALSE,Yes,0,9.0,Yes,2026-06-15
+C12306,2023-01-22,Oost-Vlaanderen,39.0,Facebook Ads,Classic,23.99,Y,Yes,1,7.0,No,
+C11764,2025-08-18,Brussels,58.0,Organic,Classic,"23,99",Yes,Yes,1,7.0,No,
+C10314,2025-08-19,Bruxelles,35.0,Organic,Classic,29.99,No,Yes,1,6.0,No,
+C11466,2024-01-24,Brussels,51.0, Influencer,Classic,29.99,No,Yes,1,5.0,Yes,2024-09-08
+C11343,2025-10-06,Vlaams-Brabant,28.0,Instagram,Discovery,"€15,99",Yes,Yes,2,7.0,No,
+C11753,2025-03-04,Limburg,47.0, Instagram,Premium,35.99,yes,Yes,0,8.0,No,
+C10691,2025-09-08,Antwerpen,42.0,Organic,Classic,"23,99",yes,Yes,0,8.0,Yes,2026-03-20
+C10612,2023-12-07,Liège,36.0,Facebook Ads,Discovery,€ 15.99,yes,No,1,7.0,Yes,2024-06-17
+C10424,2023-07-18,Namen,30.0,Instagram,Classic,"€29,99",No,No,1,8.0,Yes,2025-09-08
+C10594,2024-05-28,West-Vlaanderen,27.0,Google Ads,Discovery,19.99,FALSE,Yes,2,,No,
+C11698,2024-10-26,Oost-Vlaanderen,35.0,Google Ads,Classic,29.99,no,Yes,0,,Yes,2026-03-11
+C12097,2025-04-28,Brabant Wallon,34.0,Organic,Premium,€ 44.99,FALSE,Yes,2,,No,
+C10622,17/06/2025,Vlaams-Brabant,30.0,Facebook Ads,Discovery,15.99 EUR,Yes,No,0,,Yes,2025-07-23
+C11714,2024-02-15,Henegouwen,36.0,Google Ads,Discovery,19.99,0,Yes,1,6.0,No,
+C11493,2024-11-27,Brabant wallon,35.0,Referral,Classic,29.99,no,Yes,2,8.0,No,
+C11979,2023-11-06,Antwerpen,62.0,INSTAGRAM,Classic,"29,99",FALSE,Yes,0,7.0,Yes,2026-07-20
+C10227,2025-08-29,Brussel,44.0,Influencer,Classic,23.99,Yes,Yes,2,10.0,No,
+C11644,2023-05-13,Antwerpen,36.0,,Classic,29.99 EUR,No,Yes,0,7.0,No,
+C11169,12/02/2026,Oost-Vlaanderen,32.0,Instagram,Classic,29.99 EUR,No,No,3,5.0,No,
+C11965,2024-01-14,BXL,43.0,ORGANIC,Discovery,"€19,99",No,Yes,0,8.0,No,
+C11615,2026-04-05,Limburg,32.0,Facebook Ads,Discovery,15.99,yes,Yes,0,8.0,Yes,2026-06-13
+C10066,06/04/2024,Vlaams-Brabant,37.0,Facebook Ads,Discovery,15.99,yes,Yes,0,7.0,Yes,2025-02-09
+C12162,2023-05-04,LIMBURG,29.0,instagram,Discovery,15.99,Yes,Yes,1,8.0,Yes,2025-08-10
+C10024,28/05/2026,Limburg,41.0,Instagram,Classic,"€29,99",FALSE,No,3,3.0,No,
+C11235,2024-09-11,Antwerpen,40.0,Facebook_Ads,Classic,23.99,1,Yes,0,9.0,Yes,2026-03-31
+C12397,03/03/2023,Henegouwen,54.0,Facebook Ads,Premium,44.99,no,No,1,6.0,No,
+C10144,2025-07-07,Brussels,38.0,Google Ads,Discovery,"15,99",Y,Yes,1,7.0,Yes,2026-05-22
+C10536,2023-03-18,Namur,32.0,Google Ads,Discovery,19.99,No,Yes,0,8.0,Yes,2024-08-09
+C10811,12/11/2024,,32.0,Influencer,Classic,23.99,Yes,No,0,7.0,Yes,2025-06-15
+C11646,08/02/2024,,28.0,Instagram,Discovery,,1,Yes,1,6.0,No,
+C11497,2024-11-09,Namur,34.0,Google Ads,Classic,29.99,No,Yes,2,7.0,Yes,2024-11-29
+C10085,11/05/2023,Oost-Vlaanderen,35.0,Referral,Premium,"35,99",Yes,Yes,1,8.0,No,
+C11254,2024-07-27,Limburg,30.0, Google Ads,Classic,29.99,no,Yes,2,5.0,Yes,2024-08-31
+C11980,2026-01-16,Antwerpen,23.0, Instagram,Classic,23.99,TRUE,Yes,0,6.0,No,
+C11939,2025-11-11,West-Vlaanderen,36.0,Organic,Classic,23.99,Yes,Yes,2,8.0,No,
+C11729,23/06/2025,Namen,18.0,Instagram,Discovery,15.99,Yes,Yes,1,5.0,Yes,2025-07-16
+C11582,2023-10-03,Oost-Vlaanderen,45.0,Influencer,Classic,23.99,Y,Yes,2,8.0,No,
+C10484,2025-08-28,Antwerpen,46.0,Instagram,Classic,"€29,99",No,No,0,7.0,No,
+C12177,2023-01-23,Antwerpen,50.0,Influencer,Classic,"€23,99",TRUE,No,0,,No,
+C12335,2025-10-25,West Flanders,46.0,Google Ads,Classic,29.99,No,Yes,1,8.0,No,
+C12001,2024-09-13,Vlaams-Brabant,27.0,Organic,Classic,"29,99",N,Yes,0,7.0,No,
+C11681,2024-04-03,Liège,42.0,Instagram,Classic,"23,99",Y,Yes,2,6.0,No,
+C12255,2024-06-05,West-Vlaanderen,30.0,Facebook Ads,Classic,"€29,99",No,Yes,1,7.0,No,
+C10624,2024-04-12,Oost-Vlaanderen,20.0,Instagram,Discovery,19.99,No,Yes,0,6.0,No,
+C11653,2023-08-12,Hainaut,35.0,Organic,Premium,"44,99",no,Yes,0,6.0,Yes,2026-08-27
+C10362,2025-02-17,West-Vlaanderen,31.0,Influencer,Classic,"29,99",0,Yes,0,,No,
+C10749,2024-06-28,Vlaams-Brabant,50.0,Google Ads,Premium,44.99 EUR,no,Yes,0,9.0,No,
+C11692,30/01/2023,Liege,47.0,Referral,Classic,"29,99",No,No,0,7.0,No,
+C11026,2024-01-22,West-Vlaanderen,38.0,Instagram,Premium,35.99,Yes,No,0,8.0,No,
+C11030,27/01/2023,Hainaut,45.0,Google Ads,Discovery,15.99,TRUE,No,3,7.0,Yes,2024-01-17
+C12186,2024-04-14,Hainaut,35.0,Facebook Ads,Classic,29.99,N,Yes,2,,No,
+C11335,2023-10-18,Antwerpen,40.0,Facebook Ads,Classic,"23,99",1,No,0,7.0,Yes,2026-04-05
+C11972,2024-05-26,Brussels,35.0,Facebook Ads,Discovery,19.99,FALSE,Yes,0,9.0,Yes,2024-11-15
+C11584,2024-02-10,limburg,45.0,Instagram,Classic,23.99,1,Yes,2,5.0,No,
+C10665,07/04/2024,Oost-Vlaanderen,25.0,Instagram,Classic,"€23,99",Yes,Yes,1,8.0,No,
+C10364,2024-02-28,Luik,23.0,Google Ads,Premium,"€44,99",No,Yes,1,5.0,Yes,2026-09-14
+C12150,2024-12-04,Brussels,36.0,Google Ads,Discovery,19.99,No,Yes,0,6.0,Yes,2025-01-31
+C11239,14/07/2024,liège,55.0,Organic,Discovery,15.99 EUR,1,Yes,2,6.0,Yes,2025-11-23
+C10077,2025-05-15,Hainaut,25.0,Influencer,Premium,35.99,Y,No,5,3.0,No,
+C10027,2023-03-19,Oost-Vlaanderen,60.0,Influencer,Classic,"€29,99",No,No,0,,Yes,2025-08-25
+C10473,2023-12-06,BXL,31.0,Organic,Classic,"€29,99",no,Yes,0,8.0,Yes,2026-01-20
+C10525,2026-01-14,Antwerpen,38.0,Referral,Discovery,19.99,FALSE,No,1,7.0,No,
+C10725,2024-10-12,Antwerpen,49.0,Referral,Classic,"29,99",No,Yes,1,,No,
+C10055,15/02/2023,Brussels,37.0,Instagram,Premium,,Yes,No,1,7.0,Yes,2023-07-18
+C10638,2023-11-01,Hainaut,59.0,Organic,Discovery,"€19,99",No,Yes,1,,Yes,2024-10-11
+C10302,2025-04-13,Namur,42.0,Organic,Discovery,19.99,N,Yes,5,4.0,Yes,2025-10-02
+C10718,19/03/2026,Antwerp,44.0,Organic,Classic,"€29,99",No,No,0,,No,
+C11776,2025-04-23,West-Vlaanderen,28.0,Organic,Discovery,19.99,No,Yes,0,7.0,Yes,2026-03-06
+C10624,2024-04-12,Oost-Vlaanderen,20.0,Instagram,Discovery,19.99,No,Yes,0,6.0,No,
+C10007,2023-01-03,West-Vlaanderen,41.0,Google Ads,Classic,€ 29.99,No,No,1,7.0,No,
+C11280,2023-01-06,Liège,27.0,Google Ads,Premium,44.99,no,Yes,1,8.0,Yes,2024-06-25
+C10803,2026-06-01,Brussels,31.0,Instagram,Premium,35.99,yes,Yes,1,8.0,Yes,2026-06-17
+C11049,2025-04-22,Oost-Vlaanderen,31.0,Instagram,Classic,23.99,Y,Yes,1,7.0,No,
+C10336,2025-02-18,Limburg,18.0,,Premium,35.99,Y,No,0,,No,
+C11596,2025-11-14,liège,42.0,Organic,Classic,23.99,yes,Yes,0,,No,
+C10047,30/07/2025,Limburg,38.0,Instagram,Discovery,"19,99",N,Yes,0,8.0,No,
+C12104,2024-12-22,Hainaut,35.0,INSTAGRAM,Premium,"44,99",N,No,1,,No,
+C10106,2024-12-18,Vlaams-Brabant,40.0,Referral,Discovery,"€19,99",no,Yes,0,,No,
+C10349,2025-08-16,Brussels,37.0,Organic,Discovery,"€19,99",FALSE,Yes,0,,No,
+C11079,04/03/2023,Antwerpen,24.0,Facebook Ads,Premium,35.99,Yes,Yes,2,8.0,Yes,2024-06-08
+C10238,2025-01-13,Brabant wallon,27.0,Referral,Classic,29.99,0,Yes,0,6.0,No,
+C10213,06/07/2023,Limburg,45.0,Instagram,Discovery,19.99,N,No,0,10.0,Yes,2023-08-14
+C11144,2024-12-20,West-Vlaanderen,22.0,Referral,Classic,23.99,Yes,Yes,0,7.0,Yes,2025-12-02
+C11887,2025-06-18,Limburg,42.0,Referral,Classic,"29,99",0,Yes,1,8.0,No,
+C11672,2025-06-08,Oost-Vlaanderen,30.0,Instagram,Classic,23.99,Yes,Yes,0,7.0,No,
+C10793,2024-03-23,East Flanders,34.0,Instagram,Discovery,"€19,99",No,Yes,0,7.0,Yes,2024-06-27
+C11096,2025-10-25,Gent,38.0,INFLUENCER,Premium,44.99,N,No,0,10.0,Yes,2026-03-10
+C11724,2024-01-04,Liege,48.0,Google Ads,Premium,44.99,N,No,1,7.0,No,
+C11650,30/08/2024,West-Vlaanderen,48.0,Google Ads,Classic,29.99 EUR,no,Yes,1,6.0,No,
+C12174,10/05/2024,Antwerpen,18.0,Facebook Ads,Discovery,15.99,yes,No,0,7.0,Yes,2024-07-18
+C10345,30/01/2025,BXL,63.0,Instagram,Classic,23.99,TRUE,Yes,0,9.0,No,
+C10523,04/03/2024,Oost-Vlaanderen,32.0,REFERRAL,Discovery,19.99 EUR,N,Yes,0,,No,
+C10232,2023-11-18,Antwerpen,45.0,Instagram,Discovery,"19,99",No,No,0,10.0,Yes,2025-07-02
+C10644,2026-01-26,West-Vlaanderen,49.0,,Premium,44.99 EUR,No,Yes,1,,No,
+C12314,30/04/2023,BXL,62.0,Facebook Ads,Classic,"23,99",1,Yes,1,6.0,Yes,2023-10-22
+C12122,08/07/2023,hainaut ,37.0,Organic,Discovery,€ 19.99,no,Yes,0,8.0,Yes,2023-11-19
+C11428,31/01/2026,Antw.,34.0,Facebook Ads,Premium,"35,99",Yes,Yes,1,7.0,No,
+C10533,2026-04-24,Brussels,30.0,Referral,Classic,29.99,No,Yes,1,,No,
+C12123,2025-01-10,Antwerpen,47.0,Organic,Discovery,19.99,0,Yes,3,5.0,No,
+C10603,2025-11-15,Liege,32.0,organic,Premium,44.99,N,No,4,2.0,Yes,2026-05-24
+C11489,2023-02-01,West Flanders,50.0, Facebook Ads,Classic,23.99,yes,Yes,1,7.0,No,
+C11763,27/06/2026,Brussels,23.0,Instagram,Discovery,"€19,99",No,Yes,0,8.0,No,
+C11426,2025-03-17,Antwerpen,66.0,Facebook_Ads,Classic,23.99,Yes,Yes,0,9.0,No,
+C11074,2025-02-06,Vlaams-Brabant,47.0,Organic,Classic,"€29,99",FALSE,Yes,1,7.0,No,
+C12134,2025-02-04,Brussels,31.0,Referral,Discovery,15.99,1,Yes,2,7.0,No,
+C10060,18/07/2025,NAMUR,37.0,Google Ads,Classic,"29,99",No,No,5,4.0,Yes,2026-04-22
+C12249,2026-03-07,Antwerpen,30.0,Instagram,Premium,"€44,99",0,Yes,0,6.0,No,
+C10092,2024-12-22,antwerpen ,41.0,Referral,Discovery,19.99,No,No,0,6.0,Yes,2026-08-11
+C10666,2024-09-27,Oost-Vlaanderen,48.0,Facebook Ads,Discovery,€ 15.99,Yes,Yes,2,7.0,Yes,2024-09-30
+C11746,30/04/2024,Antwerpen,26.0,Facebook Ads,Classic,23.99,Yes,Yes,1,8.0,No,
+C12197,29/10/2025,ANTWERPEN,18.0,Instagram,Premium,35.99 EUR,Yes,No,0,,No,
+C10280,20/06/2024,BXL,37.0,Instagram,Classic,29.99,N,Yes,0,7.0,No,
+C11637,2025-05-22,Hainaut,24.0,Google Ads,Premium,€ 44.99,No,No,4,5.0,Yes,2026-07-14
+C10359,2023-12-29,Brussels,33.0,Referral,Discovery,€ 19.99,No,Yes,0,,Yes,2025-04-11
+C11659,2023-11-22,Hainaut,32.0,Instagram,Discovery,"€19,99",No,No,0,8.0,Yes,2025-01-06
+C11543,2024-07-23,antwerpen ,35.0,Facebook Ads,Premium,44.99,No,Yes,2,,No,
+C11397,14/11/2024,Brussel,53.0,Facebook Ads,Premium,44.99,0,Yes,0,8.0,No,
+C12000,31/12/2024,West Flanders,51.0,Organic,Premium,"€35,99",yes,Yes,2,,No,
+C10847,21/09/2023,West Flanders,42.0,Facebook Ads,Discovery,"19,99",FALSE,Yes,0,,No,
+C11206,2023-01-04,NAMUR,35.0,Instagram,Discovery,19.99,N,Yes,2,8.0,Yes,2023-03-02
+C12008,2026-01-11,Brussels,36.0,Instagram,Classic,23.99,Yes,Yes,0,7.0,No,
+C10110,2026-01-14,Hainaut,999.0,Google Ads,Classic,"€23,99",TRUE,Yes,2,5.0,No,
+C10042,2026-03-22,liège,42.0,instagram,Discovery,€ 15.99,Yes,No,2,5.0,Yes,2026-04-11
+C10125,2023-06-30,Oost-Vlaanderen,27.0,Referral,Classic,29.99,No,Yes,1,9.0,Yes,2025-03-13
+C10204,2023-04-25,ANTWERPEN,31.0,Instagram,Classic,23.99,Yes,Yes,1,8.0,No,
+C11473,2025-07-15,ANTWERPEN,36.0,Facebook Ads,Discovery,"€15,99",yes,Yes,0,8.0,Yes,2026-06-22
+C10052,13/12/2025,Oost Vlaanderen,39.0,Instagram,Discovery,19.99,No,No,0,6.0,No,
+C10545,2024-04-08,Vlaams-Brabant,32.0,Organic,Premium,"44,99",No,No,1,7.0,No,
+C10068,30/07/2025,West Flanders,58.0,Facebook Ads,Classic,23.99,Yes,Yes,2,5.0,Yes,2025-09-16
+C11669,03/08/2025,Liege,29.0,Facebook Ads,Classic,29.99,No,No,4,3.0,Yes,2026-03-30
+C11854,31/07/2025,Limburg,44.0,Influencer,Discovery,15.99 EUR,yes,No,1,50.0,Yes,2025-11-26
+C12149,2025-01-05,Flemish Brabant,26.0,Influencer,Classic,€ 29.99,0,No,1,,Yes,2025-08-17
+C11813,2023-07-26,Brussels,32.0,Instagram,Discovery,"€19,99",No,Yes,2,8.0,Yes,2023-11-04
+C11424,19/09/2024,Hainaut,41.0,Instagram,Classic,23.99 EUR,Yes,No,2,7.0,Yes,2024-11-11
+C10183,2026-03-17,East Flanders,35.0,Organic,Premium,44.99,No,No,0,7.0,No,
+C10137,2024-01-15,Hainaut,26.0,Instagram,Premium,€ 44.99,No,Yes,2,8.0,No,
+C10899,2023-07-20,Antwerpen,40.0,Google Ads,Discovery,"€19,99",N,Yes,0,6.0,Yes,2023-08-14
+C10796,21/09/2024,Brussels,18.0,Google Ads,Premium,44.99 EUR,No,Yes,0,8.0,No,
+C10132,29/02/2024,Hainaut,46.0,Instagram,Classic,23.99,Yes,No,2,7.0,Yes,2026-01-21
+C10080,19/11/2025,Antwerpen,60.0, Facebook Ads,Classic,23.99,Yes,Yes,0,,No,
+C11586,02/11/2024,West-Vlaanderen,51.0,Facebook Ads,Classic,"29,99",N,No,1,8.0,No,
+C12109,18/11/2025,Oost-Vlaanderen,34.0,Referral,Classic,"€29,99",0,Yes,1,,No,
+C10758,2023-12-24,West-Vlaanderen,42.0,Facebook Ads,Discovery,15.99 EUR,TRUE,No,2,8.0,No,
+C10541,2025-06-10,Vlaams-Brabant,45.0,Influencer,Discovery,19.99,no,No,1,7.0,No,
+C11019,25/08/2023,Liège,44.0,Referral,Classic,"€23,99",Yes,No,1,4.0,Yes,2026-03-06
+C11677,2026-01-01,Vlaams-Brabant,56.0,facebook ads,Discovery,15.99 EUR,yes,No,2,5.0,Yes,2026-09-07
+C10983,14/05/2024,brussels,25.0,REFERRAL,Discovery,19.99,No,No,0,8.0,Yes,2024-09-23
+C12353,05/08/2024,Antwerpen,48.0,Organic,Discovery,"€19,99",No,Yes,4,,No,
+C10165,02/04/2023,Antwerpen,54.0,,Discovery,19.99,No,No,0,6.0,Yes,2023-12-07
+C10248,2025-07-18,Oost-Vlaanderen,26.0,Referral,Premium,35.99,yes,No,1,10.0,No,
+C11331,2025-03-29,Limburg,57.0,Organic,Premium,"44,99",No,Yes,2,7.0,No,
+C10446,2024-02-29,Antwerpen,44.0,Influencer,Classic,29.99,N,No,0,6.0,Yes,2026-02-10
+C12152,2025-10-16,Oost-Vlaanderen,44.0,Instagram,Classic,"23,99",Yes,No,0,8.0,No,
+C10858,24/04/2026,West-Vlaanderen,33.0,Instagram,Classic,"€29,99",no,Yes,0,6.0,No,
+C11358,15/03/2025,Bruxelles,44.0, Google Ads,Premium,44.99,N,Yes,3,5.0,No,
+C11767,2023-11-13,Waals-Brabant,,Facebook Ads,Classic,29.99,N,No,0,8.0,No,
+C10097,2024-04-14,brussels,47.0,Referral,Discovery,15.99,yes,No,1,8.0,No,
+C11703,31/10/2025,Brabant Wallon,31.0,Facebook Ads,Discovery,15.99,Yes,No,0,5.0,No,
+C10805,04/02/2024,Brussel,45.0,Instagram,Classic,"€29,99",no,No,0,7.0,No,
+C10737,2023-01-18,West-Vlaanderen,37.0,,Classic,"€29,99",No,No,0,8.0,No,
+C11835,25/07/2024,Oost-Vlaanderen,25.0,Instagram,Premium,"35,99",Yes,Yes,0,7.0,No,
+C11901,2024-07-10,Limburg,,Referral,Classic,"€29,99",No,Yes,0,,No,
+C10102,2023-12-25,Brussels,43.0,Influencer,Classic,23.99,Y,Yes,0,7.0,No,
+C10434,2025-02-28,Brabant wallon,48.0,Referral,Premium,44.99,FALSE,Yes,1,,No,
+C10074,2025-11-11,Antwerpen,60.0,Instagram,Discovery,"€15,99",1,Yes,2,6.0,Yes,2026-01-02
+C10577,21/02/2025,,46.0,Instagram,Classic,29.99,No,Yes,1,8.0,No,
+C11754,15/08/2023,Flemish Brabant,32.0,Organic,Premium,€ 35.99,Yes,Yes,2,70.0,Yes,2023-08-19
+C11834,2025-10-30,Limburg,45.0,,Discovery,19.99,N,Yes,0,8.0,No,
+C11230,2023-07-18,West-Vlaanderen,30.0,GOOGLE ADS,Classic,23.99,yes,Yes,0,6.0,Yes,2024-01-14
+C10918,2024-08-30,Brussels,41.0,Google Ads,Discovery,"€19,99",No,Yes,0,10.0,Yes,2025-10-03
+C11326,30/05/2025,Limburg,49.0,Referral,Discovery,19.99 EUR,No,Yes,1,7.0,No,
+C12265,2026-04-20,Henegouwen,49.0,Facebook Ads,Classic,"€23,99",yes,Yes,1,7.0,No,
+C12236,2026-01-14,Gent,31.0,Instagram,Discovery,19.99 EUR,No,Yes,1,,No,
+C12196,2023-12-19,Liège,41.0,REFERRAL,Classic,"€29,99",No,No,1,,Yes,2025-03-26
+C10762,2023-01-31,Oost-Vlaanderen,24.0,Influencer,Discovery,15.99,Y,No,1,7.0,No,
+C10989,2023-07-02,Vlaams-Brabant,34.0,Organic,Discovery,"19,99",No,Yes,2,,No,
+C10388,2023-09-30,hainaut ,38.0,Google Ads,Classic,29.99,no,Yes,3,5.0,No,
+C10235,28/07/2023,hainaut ,39.0,,Classic,"€29,99",No,No,1,5.0,Yes,2026-04-23
+C12121,15/01/2025,Waals-Brabant,30.0,Instagram,Classic,"€23,99",Yes,Yes,0,5.0,Yes,2026-05-12
+C10267,2024-01-16,Vlaams-Brabant,31.0,Facebook Ads,Discovery,15.99,Yes,Yes,0,8.0,No,
+C11329,28/07/2024,Liège,47.0,Google Ads,Classic,"€29,99",N,No,2,6.0,Yes,2025-08-16
+C11735,11/08/2024,Oost-Vlaanderen,50.0,Organic,Premium,"€35,99",Y,Yes,0,10.0,No,
+C10117,2024-08-16,East Flanders,50.0,GOOGLE ADS,Discovery,"19,99",0,Yes,0,8.0,No,
+C10437,2023-01-18,Namur,31.0,Google Ads,Classic,"29,99",No,Yes,0,10.0,Yes,2023-08-31
+C10673,09/10/2025,Hainaut,39.0,Facebook Ads,Classic,"€23,99",Yes,Yes,3,6.0,No,
+C10249,2025-07-01,Antwerpen,39.0,,Premium,"35,99",Yes,No,1,8.0,No,
+C12080,2024-01-31,Gent,46.0,Instagram,Classic,"23,99",Yes,Yes,0,7.0,Yes,2026-04-14
+C11574,07/02/2023,Bruxelles,45.0,Facebook_Ads,Premium,44.99,N,Yes,2,8.0,No,
+c10481 ,2023-09-09,Namen,36.0,Instagram,Discovery,"19,99",no,Yes,0,,Yes,2023-12-04
+C10094,14/04/2025,Hainaut,,Organic,Classic,"29,99",N,Yes,5,3.0,No,
+C12244,2024-06-28,West Flanders,30.0,Organic,Premium,35.99,Yes,No,0,8.0,No,
+C10033,2023-08-18,Namur,,Facebook Ads,Classic,29.99,FALSE,No,0,9.0,Yes,2025-01-08
+C12086,2025-08-26,Oost-Vlaanderen,46.0,Facebook Ads,Premium,"35,99",Yes,Yes,0,,No,
+C12234,2026-06-23,BXL,33.0,Google Ads,Classic,23.99,Yes,No,0,8.0,No,
+C10448,2025-09-21,Hainaut,50.0,Google Ads,Premium,"44,99",No,Yes,2,6.0,No,
+C11469,16/01/2024,Liège,47.0,Influencer,Discovery,15.99,yes,No,0,,Yes,2026-07-26
+C10716,2026-01-29,Antwerpen,50.0,Instagram,Classic,23.99,Yes,Yes,0,7.0,No,
+C11844,10/05/2026,Vlaams-Brabant,56.0,Instagram,Classic,29.99,No,Yes,2,6.0,No,
+C12127,07/10/2024,Antwerpen,18.0,Instagram,Discovery,"19,99",No,No,1,8.0,No,
+C10000,24/04/2023,Oost-Vlaanderen,23.0,Referral,Premium,"€35,99",Yes,No,2,,No,
+C12004,11/02/2023,Flemish Brabant,34.0,ORGANIC,Classic,23.99 EUR,Y,No,1,7.0,No,
+C11101,2026-01-22,Limburg,42.0,Instagram,Classic,"29,99",No,No,2,,No,
+C11108,2025-10-09,Antwerpen,46.0,Instagram,Premium,€ 44.99,No,No,0,,No,
+C12238,2023-02-24,Oost-Vlaanderen,38.0,REFERRAL,Classic,23.99 EUR,Yes,Yes,0,7.0,No,
+C10082,2025-12-20,Antwerpen,49.0,Referral,Classic,23.99,yes,Yes,0,,No,
+C11481,2025-01-07,Oost Vlaanderen,29.0,Google Ads,Classic,23.99 EUR,Yes,Yes,1,8.0,No,
+C11877,2023-12-31,West-Vlaanderen,38.0,Google Ads,Classic,29.99,no,Yes,2,7.0,No,
+C10676,2023-10-10,West-Vlaanderen,47.0,Instagram,Discovery,"€19,99",0,Yes,1,10.0,No,
+C11943,21/05/2024,Limburg,51.0,Organic,Discovery,19.99,No,Yes,1,5.0,No,
+C12078,20/03/2025,antwerpen ,41.0,Referral,Discovery,19.99,no,No,1,10.0,No,
+C11046,20/10/2023,brussels,50.0,Referral,Classic,"€29,99",No,Yes,1,,Yes,2025-01-06
+C11460,16/08/2023,Antwerp,29.0,Influencer,Discovery,"15,99",Y,Yes,1,5.0,Yes,2024-03-08
+C10770,2026-04-21,brussels,30.0,Google Ads,Classic,29.99 EUR,No,No,1,,No,
+C11668,06/08/2025,Antwerpen,37.0,Organic,Classic,"€29,99",No,Yes,0,,No,
+C11771,2023-08-12,Vlaams-Brabant,56.0,Influencer,Classic,"€23,99",Yes,Yes,0,7.0,No,
+C12046,2023-11-09,Brabant Wallon,44.0,Google Ads,Classic,29.99,no,Yes,1,5.0,No,
+C10517,2026-05-14,Hainaut,25.0,Organic,Classic,"29,99",No,No,4,,No,
+C10822,08/11/2023,Limburg,59.0,Facebook_Ads,Discovery,15.99,Yes,Yes,0,10.0,Yes,2023-11-19
+C10404,2025-11-28,Henegouwen,42.0,Facebook Ads,Discovery,"€19,99",No,Yes,2,3.0,No,
+C10384,2023-05-12,Brussels,45.0,Instagram,Classic,23.99,Yes,Yes,0,,Yes,2024-06-20
+C12005,2024-04-17,Waals-Brabant,34.0,GOOGLE ADS,Premium,"€35,99",Yes,Yes,0,8.0,Yes,2026-08-12
+C11950,2023-07-15,West-Vlaanderen,45.0,Facebook Ads,Classic,€ 29.99,No,Yes,1,,Yes,2023-12-12
+C10104,14/10/2024,ANTWERPEN,26.0,REFERRAL,Discovery,19.99 EUR,N,Yes,0,10.0,No,
+C11633,02/02/2024,Gent,23.0,Organic,Classic,29.99,N,No,0,7.0,No,
+C12333,30/08/2025,antwerpen ,50.0,Google Ads,Classic,"29,99",No,No,1,8.0,No,
+C10688,2024-07-09,liège,33.0,Google Ads,Classic,29.99,FALSE,Yes,1,7.0,Yes,2025-12-15
+C11907,2025-11-20,West-Vlaanderen,38.0,Google Ads,Discovery,"€19,99",FALSE,No,0,7.0,No,
+C10826,2026-04-18,brussels,31.0,Influencer,Classic,29.99 EUR,No,Yes,0,7.0,No,
+C11240,17/03/2023,Vlaams-Brabant,62.0,Influencer,Classic,29.99,FALSE,Yes,1,8.0,No,
+C10062,2025-10-14,Liège,38.0,Influencer,Premium,"€35,99",TRUE,No,3,7.0,Yes,2026-01-24
+C11305,11/01/2024,Antw.,51.0,Organic,Discovery,19.99 EUR,no,No,1,5.0,No,
+C10852,2025-01-15,Bruxelles,21.0,Google Ads,Classic,29.99 EUR,No,Yes,6,,No,
+C11970,2023-01-22,Hainaut,18.0,Organic,Classic,29.99,no,No,0,70.0,Yes,2024-06-02
+C11262,08/09/2025,Brabant wallon,18.0,Organic,Classic,29.99,no,Yes,1,8.0,Yes,2026-02-22
+C10223,31/05/2023,West-Vlaanderen,40.0,Instagram,Classic,23.99,Yes,Yes,1,7.0,No,
+C10145,2025-06-21,West Vlaanderen,40.0,Google Ads,Classic,€ 29.99,0,No,3,4.0,No,
+C11088,2025-07-18,Antwerpen,35.0,Instagram,Premium,"35,99",Y,No,0,9.0,Yes,2026-07-10
+C10373,15/02/2025,NAMUR,34.0,Facebook Ads,Classic,,No,No,1,5.0,Yes,2026-09-20
+C12369,24/10/2024,West Flanders,33.0,Facebook Ads,Discovery,"19,99",no,No,0,9.0,No,
+C11142,2025-09-07,hainaut ,34.0,Organic,Discovery,19.99,N,Yes,1,,Yes,2025-12-02
+C12341,2025-12-08,West-Vlaanderen,52.0,Influencer,Classic,"€29,99",No,No,1,7.0,No,
+C12115,2026-04-04,Luik,34.0,Facebook Ads,Discovery,"19,99",No,Yes,3,7.0,Yes,2026-07-17
+C11274,2025-12-03,Antwerpen,46.0,Instagram,Discovery,15.99 EUR,Y,Yes,0,,No,
+C11265,06/06/2026,Liège,39.0,Referral,Discovery,19.99,No,Yes,2,,No,
+C12184,2025-03-08,Vlaams-Brabant,58.0,Influencer,Discovery,15.99,yes,Yes,1,8.0,No,
+C11851,2023-10-03,Vlaams-Brabant,30.0,Google Ads,Classic,"23,99",Yes,Yes,2,,No,
+C10009,17/06/2026,Brabant wallon,25.0,Instagram,Discovery,15.99,yes,Yes,1,8.0,No,
+C10449,23/01/2026,Brussels,32.0,INFLUENCER,Discovery,19.99,FALSE,No,1,8.0,No,
+C10708,2025-01-06,Luik,30.0,Facebook Ads,Discovery,19.99,No,Yes,5,4.0,Yes,2025-07-21
+C10255,2026-03-04,Brussels,23.0,Instagram,Discovery,15.99,Yes,Yes,2,,No,
+C10882,17/05/2025,Namur,18.0,Instagram,Discovery,15.99,Y,No,2,6.0,Yes,2025-07-22
+C11617,2024-10-09,Brussels,54.0,Influencer,Premium,"35,99",yes,No,0,8.0,No,
+C10389,2026-02-05,ANTWERPEN,26.0,Facebook Ads,Discovery,19.99,No,Yes,0,9.0,No,
+C11916,2025-01-01,hainaut ,53.0,Facebook Ads,Discovery,€ 19.99,No,Yes,1,6.0,Yes,2025-06-19
+C12344,08/03/2023,brussels,65.0,Instagram,Discovery,15.99,Yes,Yes,1,7.0,No,
+C11581,2025-12-24,Vlaams-Brabant,41.0,,Discovery,,Yes,Yes,0,6.0,Yes,2026-01-08
+C10908,2024-11-24,Brabant Wallon,26.0, Instagram,Classic,"€29,99",FALSE,Yes,0,10.0,Yes,2024-12-17
+C10924,2026-03-31,Vlaams-Brabant,49.0,referral,Classic,23.99,yes,Yes,1,,No,
+C10751,17/09/2024,,23.0,Referral,Premium,44.99,N,Yes,2,7.0,No,
+C12257,2024-08-18,Liège,38.0,Organic,Premium,"€44,99",0,Yes,4,5.0,Yes,2026-09-29
+C10460,2024-07-09,Hainaut,,Referral,Premium,"44,99",0,Yes,0,6.0,No,
+C11747,07/12/2024,hainaut ,37.0,Referral,Discovery,"15,99",yes,Yes,2,6.0,Yes,2026-09-18
+C11850,2025-02-26,Limburg,38.0,instagram,Classic,23.99,Yes,No,1,8.0,No,
+C11224,12/05/2025,Oost-Vlaanderen,30.0,Organic,Classic,29.99,0,No,1,8.0,No,
+C11168,09/04/2025,ANTWERPEN,40.0,FACEBOOK ADS,Premium,"€44,99",No,Yes,0,9.0,No,
+C10958,07/02/2024,Namur,43.0,Instagram,Premium,44.99 EUR,no,Yes,2,6.0,No,
+C10501,29/09/2023,Liège,41.0,Referral,Discovery,19.99,No,Yes,1,,Yes,2024-05-10
+C11727,2025-09-28,Brabant wallon,31.0,Influencer,Classic,23.99 EUR,Y,Yes,0,9.0,No,
+C10739,25/03/2023,Liège,35.0,Facebook Ads,Classic,"€29,99",No,No,2,,No,
+C10040,06/07/2023,Vlaams-Brabant,49.0,Instagram,Discovery,"€15,99",yes,Yes,0,8.0,Yes,2023-10-13
+C10868,2023-08-01,antwerpen ,42.0,Organic,Discovery,19.99,0,No,3,9.0,No,
+C10731,2026-01-15,Liège,51.0,Facebook Ads,Classic,29.99,No,Yes,2,,No,
+C10539,11/05/2024,Hainaut,36.0,Referral,Discovery,19.99,No,Yes,2,5.0,No,
+C11201,2024-11-30,Hainaut,32.0,Google Ads,Discovery,19.99,FALSE,Yes,2,4.0,Yes,2026-06-08
+C11339,10/11/2025,Liège,53.0,Referral,Discovery,19.99,0,Yes,1,4.0,Yes,2026-01-19
+C10697,13/04/2026,Antwerpen,30.0,Google Ads,Classic,"€29,99",No,No,0,8.0,No,
+C11116,07/10/2023,Namur,42.0,Facebook Ads,Classic,29.99 EUR,No,No,0,8.0,Yes,2024-09-16
+C12031,2023-05-23,Oost-Vlaanderen,34.0,Instagram,Discovery,"15,99",Yes,No,0,7.0,Yes,2023-07-05
+C12007,01/03/2023,Liège,18.0,Facebook Ads,Classic,29.99 EUR,0,Yes,0,7.0,Yes,2026-02-15
+C11371,2026-05-12,Hainaut,29.0,Instagram,Discovery,"€15,99",Yes,Yes,1,5.0,No,
+C11145,2025-02-05,Antwerpen,23.0,Influencer,Discovery,"€15,99",yes,Yes,2,,Yes,2025-04-09
+C11031,30/03/2025,Oost-Vlaanderen,46.0,Referral,Discovery,15.99,Yes,Yes,0,,Yes,2026-05-14
+C10372,2025-08-21,West Flanders,35.0,Influencer,Classic,29.99,no,Yes,2,8.0,Yes,2026-06-16
+C10667,2024-09-07,Antwerpen,40.0,Facebook Ads,Classic,,Yes,Yes,2,6.0,No,
+C11431,2024-03-07,West-Vlaanderen,31.0,Influencer,Discovery,"€15,99",Yes,No,2,,Yes,2024-05-04
+c10875 ,2023-06-01,Liège,39.0,Instagram,Discovery,15.99,Yes,No,0,7.0,Yes,2023-07-28
+C10357,2023-02-14,hainaut ,35.0,Google Ads,Classic,29.99,N,No,2,7.0,Yes,2024-03-18
+C10967,2026-01-04,Oost-Vlaanderen,52.0,Facebook Ads,Classic,"23,99",yes,Yes,1,,No,
+C10783,2024-07-06,Brussels,39.0,Google Ads,Discovery,€ 19.99,FALSE,Yes,0,8.0,No,
+C10735,18/02/2026,Antwerpen,39.0,Organic,Classic,29.99,0,Yes,1,9.0,No,
+C11353,14/09/2023,Oost-Vlaanderen,45.0,Influencer,Classic,"23,99",TRUE,No,1,,Yes,2025-10-27
+C11035,31/12/2023,Brussels,34.0,Instagram,Premium,"44,99",FALSE,No,2,8.0,No,
+C10970,2024-04-23,Brussels,28.0,Influencer,Classic,"€29,99",0,No,0,,No,
+C10470,2025-04-22,Liège,32.0,Facebook Ads,Premium,"€35,99",TRUE,No,0,,Yes,2025-08-04
+C10655,2025-01-31,brussels,21.0,Referral,Classic,29.99,N,Yes,1,80.0,No,
+C12302,2024-04-06,Namur,48.0,Referral,Premium,"€35,99",Yes,Yes,4,5.0,Yes,2026-02-21
+C12279,2025-02-18,liège,50.0,REFERRAL,Classic,"€29,99",No,Yes,2,,Yes,2025-10-14
+C11396,31/07/2025,Antw.,47.0,Google Ads,Classic,"€29,99",No,No,0,7.0,No,
+C11536,08/06/2023,LIMBURG,33.0,Facebook_Ads,Classic,€ 23.99,1,Yes,0,7.0,Yes,2025-06-25
+C12212,2025-02-18,Brussels,33.0,Facebook Ads,Classic,"€23,99",Y,Yes,0,8.0,Yes,2026-01-27
+C12133,26/06/2023,Liège,18.0,Influencer,Premium,44.99,No,No,3,6.0,No,
+C11549,24/11/2025,Antwerpen,50.0,Organic,Discovery,19.99 EUR,FALSE,Yes,2,,No,
+C11328,2025-03-15,brussels,40.0, Organic,Classic,"€29,99",No,Yes,1,9.0,No,
+C11966,2024-02-05,Gent,25.0,Instagram,Classic,"€29,99",no,No,2,,No,
+C12113,18/04/2026,Brussels,57.0,Instagram,Classic,29.99 EUR,no,No,0,,No,
+C11425,2025-07-10,West-Vlaanderen,40.0,Organic,Discovery,"19,99",No,No,1,7.0,No,
+C11464,2024-10-19,Limburg,37.0,Referral,Discovery,"€15,99",Yes,No,1,,No,
+C11555,01/01/2026,Brabant wallon,23.0,Google Ads,Premium,35.99 EUR,yes,Yes,0,9.0,No,
+C12107,03/08/2023,Liège,47.0,ORGANIC,Classic,23.99,Yes,No,3,5.0,No,
+C11250,2024-05-13,Oost-Vlaanderen,28.0,,Discovery,€ 19.99,no,Yes,0,9.0,Yes,2024-06-04
+C11699,08/09/2024,limburg,32.0, Organic,Classic,"29,99",FALSE,Yes,0,7.0,No,
+C11252,2025-09-06,Oost-Vlaanderen,38.0,Referral,Classic,,1,No,1,7.0,No,
+C12374,2024-11-15,Namen,31.0,Referral,Discovery,"19,99",no,Yes,2,6.0,No,
+C12268,2025-01-17,Oost-Vlaanderen,,Influencer,Classic,23.99,Yes,Yes,0,,No,
+C11236,29/10/2023,Brabant wallon,27.0,FACEBOOK ADS,Classic,29.99,No,No,0,,Yes,2024-01-22
+C10885,09/02/2024,Hainaut,25.0,Instagram,Classic,,no,Yes,3,,Yes,2024-12-29
+C10079,2025-03-24,Brussels,999.0,FACEBOOK ADS,Classic,23.99,Y,No,1,7.0,Yes,2025-10-29
+C11172,2024-02-19,Antw.,44.0, Google Ads,Classic,"29,99",No,Yes,1,8.0,No,
+C10814,30/06/2025,Henegouwen,57.0,Instagram,Discovery,"€19,99",no,Yes,3,,Yes,2026-06-02
+C11872,2026-06-18,Brussels,44.0,Referral,Discovery,"€19,99",No,No,0,6.0,No,
+C10671,2023-02-27,Antwerpen,31.0,Influencer,Discovery,"€15,99",yes,No,0,7.0,Yes,2024-10-15
+C12138,15/01/2023,liège,67.0,Instagram,Classic,23.99,Y,Yes,1,8.0,Yes,2023-12-09
+C12044,2024-09-05,Vlaams-Brabant,56.0,google ads,Discovery,19.99,FALSE,Yes,0,10.0,Yes,2025-09-14
+C10057,30/06/2024,West Vlaanderen,34.0,Instagram,Classic,29.99,no,Yes,1,9.0,Yes,2025-12-23
+C10133,2025-04-23,West-Vlaanderen,27.0,Influencer,Premium,35.99,Yes,Yes,1,6.0,No,
+C11140,24/06/2023,Limburg,21.0,Instagram,Discovery,19.99,0,Yes,1,5.0,No,
+C10933,2023-06-30,Oost-Vlaanderen,25.0,instagram,Premium,35.99,Yes,Yes,2,,Yes,2023-08-06
+C10928,13/04/2024,Antwerpen,42.0,Influencer,Discovery,"€19,99",N,No,1,,Yes,2024-06-02
+C10823,2025-02-05,Vlaams-Brabant,31.0, Organic,Premium,44.99,0,Yes,1,,No,
+C11432,06/03/2026,Vlaams-Brabant,38.0, Facebook Ads,Classic,23.99,Yes,Yes,2,7.0,No,
+C11988,2025-11-01,Hainaut,35.0,Instagram,Premium,44.99,FALSE,No,1,7.0,No,
+C11531,08/08/2023,Brussels,-1.0,Google Ads,Discovery,19.99 EUR,N,Yes,2,9.0,Yes,2025-07-22
+C11214,2025-02-09,Antwerpen,56.0,Facebook Ads,Discovery,"€15,99",Yes,Yes,1,,Yes,2025-04-04
+C10504,2024-05-18,Antwerpen,48.0,Google Ads,Discovery,"€19,99",No,No,0,8.0,No,
+C10728,30/04/2026,Brussels,39.0,Organic,Classic,"€29,99",FALSE,No,2,7.0,No,
+C10347,2026-04-08,Namur,34.0,Referral,Classic,29.99,No,Yes,2,4.0,Yes,2026-08-21
+C10386,2023-06-28,Brabant Wallon,29.0,Facebook Ads,Discovery,"19,99",No,Yes,2,8.0,Yes,2024-10-19
+C11024,2025-04-21,Brabant wallon,32.0,Google Ads,Discovery,"€19,99",No,Yes,0,6.0,No,
+C11384,2023-10-24,Oost-Vlaanderen,46.0,Instagram,Classic,"23,99",TRUE,Yes,0,6.0,No,
+C10894,2026-01-06,Brabant wallon,,Influencer,Classic,23.99 EUR,1,No,1,9.0,No,
+C10828,2024-08-05,Liège,52.0,Google Ads,Classic,29.99,0,Yes,1,6.0,No,
+C12383,2024-12-26,Brussels,39.0,ORGANIC,Premium,"44,99",No,Yes,0,7.0,No,
+C10475,28/05/2025,BXL,39.0,Facebook Ads,Classic,29.99 EUR,No,Yes,2,,No,
+C11683,2026-06-23,Namur,33.0,Facebook Ads,Discovery,"€19,99",no,Yes,3,,Yes,2026-08-12
+C12092,2023-01-20,Antwerpen,43.0,Facebook Ads,Discovery,15.99 EUR,TRUE,No,1,6.0,Yes,2023-02-16
+C12276,21/01/2023,Vlaams-Brabant,18.0,Referral,Classic,29.99,N,Yes,0,5.0,Yes,2025-02-26
+C12077,2024-07-21,Limburg,21.0,Organic,Classic,29.99,No,No,1,,No,
+C12035,07/11/2023,Hainaut,49.0,Referral,Classic,23.99,Yes,Yes,2,7.0,No,
+C10652,16/06/2023,Henegouwen,26.0,Organic,Discovery,"€19,99",No,No,1,6.0,Yes,2025-01-20
+C10172,12/06/2023,Brussels,51.0,Google Ads,Classic,€ 29.99,N,Yes,1,7.0,Yes,2025-02-17
+C11474,2024-11-16,West-Vlaanderen,,Referral,Premium,"44,99",0,No,0,7.0,No,
+C11149,02/07/2025,Antwerp,47.0,Referral,Discovery,19.99,no,No,1,5.0,No,
+C10038,20/06/2026,Oost-Vlaanderen,23.0,Referral,Discovery,"19,99",0,Yes,1,,No,
+C11554,04/03/2024,liège,30.0,Google Ads,Classic,29.99,No,Yes,1,5.0,Yes,2025-09-07
+C10713,20/09/2025,Brabant wallon,37.0, Instagram,Premium,"€44,99",No,No,0,9.0,No,
+C10090,2024-03-29,Luik,55.0,Instagram,Premium,35.99 EUR,TRUE,Yes,0,5.0,No,
+C10166,2026-04-13,Bruxelles,26.0,Instagram,Discovery,15.99,Y,Yes,0,8.0,No,
+C11205,2024-05-24,West Vlaanderen,40.0,Instagram,Premium,"44,99",No,No,2,7.0,Yes,2024-08-31
+C10875,2023-06-01,Liège,39.0,Instagram,Discovery,15.99,Yes,No,0,7.0,Yes,2023-07-28
+C11967,2025-09-12,Antwerpen,37.0,Referral,Discovery,€ 15.99,yes,Yes,0,7.0,No,
+C12103,2025-09-24,Limburg,37.0,facebook ads,Premium,"35,99",Yes,Yes,1,6.0,No,
+C12241,2025-03-09,Oost Vlaanderen,55.0,Instagram,Classic,29.99,No,Yes,1,,No,
+C12382,2024-07-18,Brussels,36.0,Google Ads,Classic,29.99,0,Yes,2,9.0,No,
+C11093,2025-01-01,Oost-Vlaanderen,48.0,,Classic,23.99 EUR,Y,Yes,0,6.0,No,
+C11827,02/10/2025,Vlaams-Brabant,42.0,Referral,Premium,"€44,99",N,Yes,0,7.0,No,
+C11155,2024-02-24,West-Vlaanderen,32.0,Google Ads,Classic,"€29,99",No,Yes,3,8.0,No,
+C11324,13/08/2025,Liège,20.0,Instagram,Classic,23.99,Yes,No,0,7.0,Yes,2025-09-04
+C11984,2026-02-21,Liège,21.0,FACEBOOK ADS,Classic,"29,99",no,No,2,,No,
+C11350,29/03/2026,LIMBURG,22.0,Google Ads,Discovery,,Y,Yes,0,10.0,No,
+C10510,2026-01-07,Antwerpen,37.0,Instagram,Premium,44.99 EUR,no,Yes,1,7.0,No,
+C11680,07/09/2024,,53.0,Facebook Ads,Premium,"35,99",Yes,No,2,,No,
+C10499,2025-07-19,Brussels,50.0,Instagram,Premium,44.99,No,No,0,7.0,No,
+C12224,09/02/2026,Vlaams-Brabant,48.0,Organic,Classic,"€23,99",TRUE,No,1,7.0,No,
+C11856,2025-09-12,Henegouwen,37.0,Google Ads,Classic,"€23,99",Y,No,2,3.0,Yes,2026-08-18
+C11388,2025-04-01,Brabant wallon,19.0,Facebook Ads,Classic,29.99,0,No,0,8.0,Yes,2025-10-25
+C11519,2023-05-02,Brabant wallon,52.0,GOOGLE ADS,Discovery,"15,99",yes,No,0,,Yes,2023-11-24
+C11671,24/06/2024,Brussels,44.0,facebook ads,Premium,"35,99",Yes,No,0,9.0,No,
+C10338,2025-01-12,Hainaut,50.0,INSTAGRAM,Discovery,15.99,1,Yes,1,6.0,Yes,2025-07-09
+C12218,26/12/2024,Hainaut,45.0,Organic,Premium,"€35,99",Yes,No,2,,Yes,2026-06-18
+C11188,26/09/2023,Oost-Vlaanderen,37.0,Instagram,Classic,23.99,yes,No,1,6.0,No,
+C10028,01/05/2026,limburg,36.0,referral,Premium,44.99,No,No,1,,No,
+C11540,2023-08-08,West-Vlaanderen,18.0,Instagram,Discovery,"€19,99",No,Yes,2,7.0,Yes,2025-01-28
+C11217,13/12/2024,West-Vlaanderen,47.0,Influencer,Discovery,19.99 EUR,No,No,1,6.0,Yes,2025-03-02
+C12053,15/07/2025,Brussels,30.0,Instagram,Premium,44.99,N,Yes,0,9.0,No,
+C10794,18/10/2023,Vlaams Brabant,48.0,Referral,Classic,"€29,99",no,Yes,1,,No,
+C10945,17/10/2025,Vlaams-Brabant,19.0,Facebook Ads,Classic,23.99,Yes,Yes,0,,No,
+C11416,29/04/2026,Brussels,18.0,Influencer,Classic,"€23,99",TRUE,Yes,2,6.0,No,
+C10169,28/09/2025,Hainaut,46.0,Referral,Classic,29.99,No,Yes,1,4.0,Yes,2026-04-13
+C11903,2024-02-13,Flemish Brabant,21.0,Facebook Ads,Discovery,19.99,No,Yes,0,8.0,No,
+C11676,2023-12-06,Brabant wallon,,Facebook Ads,Classic,23.99 EUR,Yes,Yes,0,7.0,Yes,2026-02-23
+C11197,2026-04-01,Brussels,33.0,Google Ads,Classic,29.99,No,No,0,10.0,No,
+C11542,23/08/2025,West-Vlaanderen,36.0,Google Ads,Discovery,19.99,No,Yes,1,,Yes,2026-05-20
+C11253,2023-09-01,Brabant wallon,58.0,Influencer,Classic,"29,99",N,No,0,9.0,Yes,2025-02-24
+C12037,2025-12-17,East Flanders,38.0,Organic,Premium,44.99,FALSE,No,0,7.0,No,
+C10912,2025-10-16,Antwerpen,26.0, Influencer,Classic,"23,99",1,Yes,0,,Yes,2026-07-27
+C10491,18/06/2025,Liège,45.0,Google Ads,Classic,"29,99",No,Yes,1,4.0,Yes,2025-08-02
+C10953,2026-02-02,Limburg,21.0,Influencer,Premium,44.99,0,No,2,8.0,No,
+C11097,2024-12-31,Waals-Brabant,23.0,Google Ads,Discovery,"19,99",no,Yes,1,,Yes,2025-03-21
+C11032,2024-12-18,Antwerpen,49.0,Google Ads,Premium,44.99,No,No,4,7.0,No,
+C10587,2026-01-31,Brussel,23.0,Organic,Classic,"29,99",N,No,1,7.0,No,
+C10750,2026-03-28,antwerpen ,40.0,Facebook Ads,Premium,"35,99",yes,Yes,3,8.0,No,
+C10657,2024-02-15,Oost-Vlaanderen,50.0,Influencer,Classic,23.99,yes,Yes,0,,No,
+C11866,13/05/2024,Oost-Vlaanderen,54.0,Referral,Discovery,"15,99",Y,No,0,10.0,No,
+C10234,2025-06-09,hainaut ,52.0,Instagram,Discovery,15.99,Yes,Yes,1,5.0,Yes,2026-09-23
+C10732,2024-09-18,Hainaut,21.0,Referral,Discovery,"€19,99",No,Yes,1,9.0,Yes,2025-11-21
+c11130 ,2026-05-25,Oost-Vlaanderen,36.0,Influencer,Discovery,"19,99",N,Yes,0,,No,
+C11186,2025-09-19,West-Vlaanderen,41.0,Organic,Discovery,19.99,no,No,0,6.0,Yes,2026-03-16
+C11156,2025-07-10,East Flanders,37.0,Referral,Discovery,"19,99",N,No,1,6.0,No,
+C12091,2024-01-08,Antwerpen,42.0,Facebook Ads,Classic,29.99,0,Yes,1,,No,
+C11246,2025-07-28,limburg,18.0,Facebook Ads,Discovery,15.99,Yes,Yes,0,,No,
+C12204,2024-06-08,West-Vlaanderen,51.0,Facebook Ads,Discovery,"€19,99",N,No,0,7.0,Yes,2024-07-25
+C10934,2024-08-08,Oost-Vlaanderen,49.0,Influencer,Premium,44.99,No,Yes,0,8.0,No,
+C11209,11/04/2024,Hainaut,26.0, Facebook Ads,Premium,"€44,99",N,No,1,8.0,Yes,2026-01-05
+C11065,2024-02-12,Antwerpen,32.0,organic,Classic,29.99 EUR,no,No,0,,No,
+C11716,14/02/2026,hainaut ,37.0,Referral,Classic,29.99 EUR,0,Yes,2,5.0,Yes,2026-06-20
+C10108,2025-03-13,Antwerpen,40.0,Facebook Ads,Discovery,"19,99",no,No,0,8.0,No,
+C11062,2025-02-09,hainaut ,51.0,REFERRAL,Discovery,19.99,0,Yes,1,5.0,Yes,2025-09-30
+C10568,09/02/2026,Brussels,38.0,Instagram,Premium,44.99,No,No,0,7.0,No,
+C11167,2023-04-21,Oost-Vlaanderen,43.0,Google Ads,Classic,"€29,99",No,No,0,9.0,No,
+C11174,2023-05-27,Brussels,19.0,Organic,Discovery,"€19,99",no,No,0,6.0,No,
+C11588,2023-08-01,Antwerpen,46.0,Influencer,Discovery,"15,99",Y,Yes,1,8.0,Yes,2025-04-22
+C11507,2025-10-02,Brussels,41.0,Influencer,Discovery,19.99,FALSE,Yes,0,,Yes,2026-06-26
+C11492,2025-09-08,Brussels,32.0,Google Ads,Classic,29.99,No,Yes,2,8.0,Yes,2026-04-27
+C10890,2025-11-30,Oost-Vlaanderen,42.0,Referral,Discovery,19.99,No,Yes,1,7.0,No,
+C10947,08/01/2025,Oost Vlaanderen,57.0,Referral,Classic,29.99,N,Yes,0,10.0,Yes,2025-01-30
+C11048,20/04/2025,Antwerpen,63.0,Organic,Premium,44.99,No,Yes,0,9.0,No,
+C11968,2025-03-14,Vlaams-Brabant,42.0, Referral,Discovery,15.99,Yes,Yes,2,7.0,No,
+C11999,2024-09-13,Limburg,23.0, Referral,Classic,23.99,Yes,Yes,0,9.0,No,
+C12076,14/11/2025,Namur,23.0,Referral,Classic,29.99,No,Yes,4,3.0,No,
+C10884,2025-06-22,Vlaams-Brabant,52.0,Influencer,Classic,29.99,N,Yes,0,7.0,No,
+C10143,2024-02-28,Brussels,47.0,Referral,Discovery,"€19,99",no,Yes,0,,No,
+C11759,2025-08-14,Liège,35.0,Organic,Discovery,19.99,No,Yes,1,6.0,Yes,2025-12-05
+C12140,22/02/2026,Vlaams-Brabant,25.0,Google Ads,Discovery,19.99,0,No,3,7.0,No,
+C10850,2023-12-22,Namur,23.0,Instagram,Discovery,"15,99",Yes,Yes,2,6.0,Yes,2026-08-05
+C11587,18/04/2024,Liège,25.0,Influencer,Classic,29.99,No,Yes,0,,Yes,2025-02-07
+C11407,2025-03-08,ANTWERPEN,22.0,Facebook Ads,Discovery,19.99,No,Yes,0,7.0,Yes,2025-03-17
+C10734,2025-05-30,Antwerpen,36.0,Google Ads,Discovery,19.99,No,No,1,8.0,Yes,2026-09-03
+C10717,08/12/2024,West-Vlaanderen,45.0,Google Ads,Classic,"29,99",No,Yes,0,7.0,Yes,2026-06-17
+C12320,07/05/2023,Brabant wallon,39.0,Google Ads,Classic,"29,99",No,Yes,0,6.0,No,
+C10454,05/07/2024,Brussels,26.0,Facebook Ads,Discovery,"€15,99",Y,No,0,4.0,Yes,2025-03-27
+C10264,2026-05-13,limburg,39.0,Influencer,Classic,"€23,99",Yes,No,1,7.0,No,
+C10075,28/11/2023,Brussels,50.0,Referral,Premium,"35,99",yes,Yes,1,6.0,No,
+C11938,2024-02-20,Oost Vlaanderen,26.0,Facebook Ads,Discovery,"19,99",N,Yes,2,8.0,Yes,2026-02-16
+C11256,11/08/2025,Limburg,48.0,Facebook Ads,Classic,"€23,99",TRUE,No,2,9.0,Yes,2026-03-17
+C10444,05/02/2023,Oost-Vlaanderen,40.0,Referral,Classic,23.99,1,Yes,1,6.0,Yes,2023-08-17
+C10395,03/12/2024,liège,48.0,Facebook Ads,Discovery,"€19,99",No,No,1,6.0,Yes,2025-10-25
+C12069,2025-05-13,West Flanders,24.0,Instagram,Classic,23.99,Y,Yes,1,8.0,No,
+C10176,06/12/2025,Vlaams-Brabant,26.0,Google Ads,Premium,44.99,No,Yes,0,6.0,No,
+C11042,2024-06-28,Namur,,Influencer,Classic,"29,99",No,Yes,1,7.0,Yes,2026-08-22
+C12284,2024-01-02,West-Vlaanderen,37.0,Instagram,Premium,"35,99",Yes,Yes,1,8.0,No,
+C12042,04/06/2026,Henegouwen,37.0,Influencer,Discovery,15.99,1,Yes,1,4.0,No,
+C11365,20/06/2023,Hainaut,31.0,Instagram,Discovery,15.99 EUR,Yes,No,2,,Yes,2025-12-28
+C12011,2024-09-04,hainaut ,50.0,Organic,Discovery,19.99,FALSE,Yes,2,,Yes,2025-02-08
+C11903,2024-02-13,Flemish Brabant,21.0,Facebook Ads,Discovery,19.99,No,Yes,0,8.0,No,
+C10595,2025-05-06,West-Vlaanderen,47.0,Google Ads,Discovery,15.99,Y,No,1,,No,
+C10061,2026-02-09,liège,35.0,Organic,Classic,29.99,No,No,2,4.0,No,
+C11904,2025-10-04,Namur,48.0,Influencer,Premium,"€35,99",Yes,No,0,,No,
+C11296,2024-09-11,Brussels,32.0,,Discovery,"€19,99",No,Yes,1,6.0,Yes,2026-07-08
+C11821,2025-08-17,Liège,29.0,Instagram,Premium,35.99,Yes,No,3,3.0,Yes,2026-04-09
+C10872,2026-05-30,Namur,24.0,Google Ads,Classic,29.99 EUR,0,Yes,2,4.0,Yes,2026-08-18
+C10866,24/07/2024,Brussels,41.0,Google Ads,Classic,29.99,N,Yes,0,4.0,No,
+C10216,2024-06-11,West Flanders,42.0,Referral,Premium,44.99,N,Yes,0,6.0,No,
+C10278,2024-01-07,Vlaams-Brabant,50.0,Referral,Classic,23.99,Yes,Yes,0,8.0,No,
+C11548,03/03/2024,Limburg,21.0,Facebook Ads,Premium,"€44,99",No,Yes,0,10.0,Yes,2024-12-27
+C11718,2026-05-13,Antwerpen,42.0,Facebook Ads,Classic,"€23,99",Yes,No,1,10.0,No,
+C11392,2024-09-29,Oost-Vlaanderen,52.0,Google Ads,Discovery,"19,99",0,Yes,0,8.0,Yes,2025-01-07
+C11803,2024-05-28,West Flanders,55.0,referral,Discovery,19.99,No,Yes,0,,Yes,2025-12-05
+C10036,23/01/2025,Limburg,42.0,Influencer,Classic,"€29,99",no,No,0,7.0,No,
+C12277,18/01/2026,brussels,31.0,Influencer,Discovery,,Yes,Yes,2,,Yes,2026-01-23
+C11213,11/10/2025,Liège,18.0,Referral,Classic,"29,99",0,Yes,4,5.0,Yes,2026-07-17
+C10662,10/08/2024,Brussels,31.0,Facebook Ads,Premium,"44,99",FALSE,No,0,9.0,No,
+C12054,2024-01-19,Oost-Vlaanderen,55.0,Facebook Ads,Classic,"€29,99",N,Yes,3,6.0,Yes,2026-07-04
+C12329,2024-03-28,Limburg,18.0,Referral,Premium,44.99 EUR,No,Yes,0,7.0,Yes,2026-08-22
+C12075,29/01/2025,Antwerpen,56.0,Facebook Ads,Classic,23.99 EUR,Y,Yes,1,8.0,Yes,2025-10-15
+C10977,2025-12-31,Hainaut,28.0,Referral,Classic,23.99 EUR,yes,Yes,0,6.0,No,
+C11571,2024-07-09,West-Vlaanderen,52.0,Referral,Classic,23.99,Y,Yes,1,5.0,No,
+C11122,2023-05-04,West-Vlaanderen,44.0,Google Ads,Discovery,19.99,No,No,0,,Yes,2025-01-08
+C11712,2024-05-01,Gent,48.0,Facebook Ads,Discovery,19.99,N,No,0,,No,
+C10738,2026-01-18,Brussels,20.0,Organic,Discovery,€ 19.99,No,Yes,1,8.0,No,
+C10191,2025-10-16,Namur,28.0,Google Ads,Premium,44.99,N,Yes,3,,No,
+C10919,2023-02-13,Antwerpen,59.0,Instagram,Premium,"44,99",no,Yes,0,8.0,No,
+C10456,2026-04-29,West Flanders,31.0,Referral,Classic,29.99,no,Yes,3,5.0,No,
+C11892,2024-04-22,Antwerpen,37.0,Facebook Ads,Discovery,15.99,1,No,0,10.0,Yes,2026-08-09
+C11417,2025-04-20,,37.0,Organic,Premium,"€44,99",N,Yes,0,7.0,No,
+C10675,2025-04-03,Vlaams-Brabant,31.0,Google Ads,Classic,€ 29.99,no,No,1,,No,
+C10760,2024-11-22,Liège,45.0,Organic,Premium,35.99 EUR,Yes,No,2,,No,
+C12330,2023-01-22,East Flanders,41.0,Google Ads,Premium,"35,99",1,Yes,0,,No,
+C12203,2025-07-25,brussels,30.0,Organic,Classic,23.99,Yes,Yes,1,,No,
+C10728,30/04/2026,Brussels,39.0,Organic,Classic,"€29,99",FALSE,No,2,7.0,No,
+C12219,2023-05-10,Liège,44.0,REFERRAL,Premium,44.99,no,Yes,1,5.0,No,
+C11399,2025-07-24,antwerpen ,48.0,Referral,Premium,44.99 EUR,N,No,1,7.0,No,
+C10412,2024-09-15,Gent,24.0,Organic,Classic,29.99,No,Yes,2,8.0,No,
+C11098,2025-09-23,Limburg,46.0,Organic,Classic,"€23,99",TRUE,No,1,8.0,No,
+C11516,21/05/2023,Liège,,Google Ads,Premium,44.99,N,No,0,8.0,Yes,2025-10-09
+C11649,2024-08-07,Antw.,49.0,Google Ads,Classic,"€23,99",Y,Yes,1,9.0,No,
+C11524,2023-07-11,Waals-Brabant,44.0,Organic,Classic,29.99,0,Yes,3,6.0,Yes,2024-03-16
+C10825,2025-03-26,Antwerpen,20.0,Google Ads,Premium,"35,99",Yes,Yes,1,,No,
+C12117,01/08/2023,Hainaut,36.0,Organic,Classic,23.99,TRUE,Yes,1,5.0,No,
+C11926,2026-05-13,Liège,26.0,Referral,Classic,23.99 EUR,Yes,Yes,2,7.0,Yes,2026-07-22
+C10616,2023-06-15,Oost-Vlaanderen,34.0,Influencer,Discovery,"19,99",No,Yes,0,7.0,Yes,2024-09-28
+C10114,2024-02-11,Hainaut,36.0,Referral,Classic,"€29,99",No,Yes,1,,Yes,2026-02-19
+C10417,2023-05-19,West Flanders,46.0,Facebook Ads,Discovery,15.99,Yes,Yes,0,7.0,No,
+C12394,2024-03-02,Vlaams-Brabant,46.0,Google Ads,Premium,44.99 EUR,No,No,0,9.0,No,
+C11625,2024-10-29,Antw.,52.0,FACEBOOK ADS,Discovery,"€19,99",No,No,2,7.0,Yes,2025-07-11
+C10969,2026-03-06,West-Vlaanderen,66.0,Google Ads,Classic,29.99 EUR,N,Yes,0,8.0,No,
+C11945,04/12/2025,Brussels,46.0,Referral,Classic,"29,99",FALSE,Yes,0,8.0,No,
+C10604,2026-04-29,Vlaams-Brabant,26.0,Instagram,Premium,44.99 EUR,N,Yes,0,8.0,No,
+C12399,2024-01-27,Brussels,33.0,Organic,Premium,"€35,99",Yes,Yes,0,8.0,No,
+C10089,2023-05-17,Vlaams-Brabant,43.0,Organic,Discovery,15.99,Yes,Yes,1,7.0,Yes,2023-05-23
+C10848,2024-09-04,East Flanders,50.0,Organic,Premium,44.99,No,No,1,8.0,No,
+C10726,2023-10-27,Brussels,50.0,Influencer,Discovery,"15,99",yes,Yes,1,,Yes,2026-01-13
+C12398,24/05/2024,Hainaut,57.0,Google Ads,Discovery,€ 19.99,FALSE,No,0,,Yes,2025-03-02
+C10753,2024-09-21,Antwerpen,29.0, Organic,Classic,29.99,0,Yes,0,9.0,No,
+C10498,2026-06-09,Hainaut,32.0,Referral,Premium,"44,99",no,No,2,5.0,No,
+C11276,2024-02-05,West Vlaanderen,25.0,Facebook Ads,Classic,23.99,Yes,Yes,2,7.0,No,
+C11921,06/01/2025,Brussels,28.0,Instagram,Classic,29.99,No,No,1,8.0,No,
+C11325,02/03/2023,Brussel,,Instagram,Classic,29.99,no,No,0,,No,
+C11630,2023-03-10,,20.0,Google Ads,Classic,23.99,Y,Yes,1,8.0,Yes,2025-07-23
+C10011,2025-08-14,West-Vlaanderen,44.0,Google Ads,Premium,44.99,FALSE,Yes,0,8.0,No,
+C10396,2024-09-30,Hainaut,49.0,Google Ads,Premium,"44,99",No,No,2,,No,
+C10284,2026-04-14,Liège,33.0,Instagram,Premium,"44,99",No,No,1,6.0,Yes,2026-07-04
+C12390,16/04/2026,Brabant wallon,,Instagram,Classic,"23,99",Y,Yes,2,9.0,No,
+C11066,28/04/2025,Gent,44.0,Referral,Discovery,15.99,Y,No,2,,No,
+C11865,2023-11-21,Antwerpen,33.0,Organic,Discovery,,Y,Yes,0,9.0,No,
+C11191,08/07/2025,LIMBURG,26.0,Organic,Classic,"€23,99",1,No,0,9.0,Yes,2025-09-04
+C11440,2024-07-31,East Flanders,50.0,Facebook Ads,Classic,23.99,Yes,No,1,7.0,No,
+C12286,2025-03-02,Brabant wallon,18.0,Influencer,Classic,23.99,Yes,Yes,1,7.0,Yes,2025-05-29
+C12285,23/10/2024,Oost-Vlaanderen,20.0,Facebook Ads,Classic,29.99,No,No,0,9.0,Yes,2026-07-06
+C12208,2026-06-16,Antwerpen,19.0,Referral,Classic,29.99,No,No,0,,No,
+C11568,29/09/2023,Antwerpen,37.0,Instagram,Premium,44.99,no,No,1,10.0,No,
+C12095,2025-01-23,Antwerpen,56.0,organic,Discovery,19.99,No,Yes,1,7.0,No,
+C11687,2026-02-13,Brussels,18.0,Instagram,Discovery,"19,99",FALSE,Yes,0,7.0,No,
+C10851,2024-11-07,Antwerpen,29.0,Instagram,Classic,29.99,No,Yes,1,7.0,No,
+C10895,2023-07-08,Antwerp,23.0,Facebook Ads,Classic,29.99,N,Yes,1,5.0,Yes,2025-03-14
+C10496,2024-02-11,West-Vlaanderen,40.0,Instagram,Discovery,15.99,yes,No,1,6.0,No,
+C11782,2024-10-22,Brabant wallon,71.0,Google Ads,Discovery,"€19,99",FALSE,Yes,0,8.0,No,
+C10335,2023-05-20,West Vlaanderen,28.0,Referral,Discovery,19.99,No,Yes,0,7.0,No,
+C10515,18/01/2023,West Vlaanderen,45.0,Organic,Discovery,19.99,No,Yes,0,10.0,Yes,2026-08-28
+C11348,2025-11-12,NAMUR,28.0,Organic,Premium,"44,99",no,No,3,4.0,Yes,2026-03-16
+C11015,2024-04-04,Antwerpen,43.0,Referral,Classic,"€29,99",N,No,0,,No,
+C12292,2023-09-07,Oost-Vlaanderen,41.0,Referral,Discovery,"19,99",No,Yes,0,7.0,Yes,2023-10-01
+C11781,2025-04-22,Oost-Vlaanderen,27.0,Facebook Ads,Discovery,15.99,Yes,Yes,1,6.0,No,
+C11785,2024-10-30,Antwerpen,49.0,Referral,Discovery,"19,99",N,Yes,1,10.0,Yes,2025-04-15
+C10356,2023-10-03,West Flanders,39.0,Instagram,Premium,44.99 EUR,0,Yes,0,,No,
+C12327,07/01/2023,Namur,40.0,Referral,Premium,€ 35.99,yes,Yes,0,,Yes,2025-08-18
+C11312,2024-10-07,Brussels,38.0,Influencer,Discovery,15.99,Yes,No,1,9.0,Yes,2025-08-14
+C11635,2024-04-07,Vlaams Brabant,23.0,Influencer,Discovery,"15,99",Yes,No,0,6.0,No,
+C10550,2023-04-26,West Vlaanderen,49.0,Influencer,Discovery,"15,99",Yes,Yes,1,8.0,Yes,2024-04-18
+C11227,2025-03-12,Bruxelles,28.0,Google Ads,Classic,29.99,N,Yes,0,,No,
+C12181,2024-04-23,Antwerpen,42.0,Referral,Premium,"€35,99",Yes,Yes,0,10.0,Yes,2024-12-26
+C10957,2024-09-19,Antwerpen,47.0,Instagram,Classic,"29,99",No,Yes,1,10.0,No,
+C11773,2024-03-22,Antw.,,Referral,Discovery,€ 15.99,Yes,No,3,7.0,Yes,2026-07-06
+C11008,2023-04-20,Hainaut,22.0,Google Ads,Classic,"29,99",no,No,0,7.0,Yes,2025-08-10
+C11092,28/09/2023,Brabant wallon,36.0,Influencer,Discovery,"15,99",yes,No,0,,Yes,2024-08-01
+C12175,2025-06-21,Vlaams Brabant,43.0,Google Ads,Classic,"€29,99",no,No,0,10.0,No,
+C10996,2025-03-17,Gent,56.0,Instagram,Classic,23.99 EUR,Yes,Yes,3,5.0,No,
+C11679,2025-04-13,East Flanders,26.0,Google Ads,Discovery,19.99,N,Yes,1,4.0,Yes,2024-10-19
+C10153,03/10/2025,Antwerpen,27.0,GOOGLE ADS,Discovery,19.99,No,No,0,9.0,No,
+C10580,2024-06-20,Vlaams-Brabant,27.0,Google Ads,Classic,23.99,Yes,Yes,0,7.0,Yes,2024-08-26
+C11470,2026-02-06,West-Vlaanderen,38.0,Influencer,Classic,"23,99",TRUE,Yes,2,8.0,No,
+C10703,2024-01-12,Antwerpen,38.0,Facebook Ads,Classic,"29,99",No,Yes,0,9.0,Yes,2024-06-30
+C11212,25/02/2026,Hainaut,36.0,Facebook Ads,Classic,"€29,99",no,Yes,3,,No,
+C10896,2026-06-27,Hainaut,36.0, Facebook Ads,Classic,23.99,TRUE,Yes,1,6.0,No,
+C10487,07/10/2024,Brabant wallon,34.0,Influencer,Classic,"€23,99",Y,Yes,2,7.0,No,
+C10559,29/03/2025,Antwerpen,33.0, Instagram,Premium,"€44,99",no,Yes,1,5.0,No,
+C11141,13/10/2023,Namur,25.0,Referral,Classic,29.99 EUR,no,Yes,1,9.0,Yes,2025-09-28
+C11119,2023-07-30,Hainaut,,FACEBOOK ADS,Premium,"35,99",Yes,Yes,0,,Yes,2024-05-18
+C10512,08/04/2025,limburg,22.0,Facebook Ads,Premium,35.99,Yes,No,1,5.0,Yes,2025-05-16
+C10633,2025-04-20,Vlaams-Brabant,44.0,Referral,Premium,44.99,No,Yes,0,8.0,No,
+C12102,2023-06-03,Brussels,39.0,Instagram,Classic,23.99,Yes,No,1,8.0,No,
+C11664,2024-07-31,Hainaut,48.0,Instagram,Classic,23.99,1,Yes,1,6.0,Yes,2025-06-13
+C11012,2025-01-23,Antwerp,65.0,Organic,Discovery,19.99,no,No,2,7.0,Yes,2025-09-05
+C11931,2025-02-13,Antwerp,18.0,Organic,Classic,29.99,No,Yes,2,6.0,No,
+C11150,2025-05-28,Henegouwen,43.0,Organic,Classic,"€29,99",No,No,3,5.0,Yes,2026-06-16
+C12289,2026-01-23,hainaut ,38.0,Google Ads,Premium,44.99,0,No,3,,No,
+C10116,2023-09-20,West-Vlaanderen,20.0,Google_Ads,Discovery,"€19,99",FALSE,No,1,7.0,Yes,2025-01-31
+C10740,2026-03-21,Antwerpen,27.0,Organic,Classic,23.99 EUR,Yes,Yes,2,7.0,No,
+C12254,2026-02-22,Antwerp,22.0,Facebook Ads,Premium,44.99,No,Yes,1,8.0,Yes,2026-02-28
+C11974,2025-08-29,West-Vlaanderen,43.0,Facebook Ads,Premium,44.99,N,Yes,1,8.0,No,
+C11081,2024-01-21,Antwerpen,22.0,Influencer,Classic,29.99,0,Yes,3,,Yes,2025-06-16
+C11810,2025-08-28,Oost-Vlaanderen,29.0,Google Ads,Discovery,"€19,99",FALSE,No,0,,No,
+C10830,2024-05-04,Oost-Vlaanderen,23.0,Instagram,Discovery,15.99 EUR,Y,No,1,7.0,Yes,2025-02-18
+C10119,2026-06-11,Brussels,25.0,Referral,Classic,29.99,N,Yes,0,9.0,No,
+C10656,2025-05-09,Oost-Vlaanderen,42.0,Organic,Classic,"29,99",FALSE,No,0,10.0,Yes,2026-04-27
+C12228,10/06/2023,Brussels,31.0,Referral,Discovery,"€19,99",0,Yes,1,6.0,No,
+C12190,2025-11-05,Oost-Vlaanderen,53.0,Instagram,Discovery,"19,99",N,No,0,8.0,No,
+C12393,2023-01-11,Antwerpen,38.0,Instagram,Classic,29.99,0,Yes,1,,Yes,2023-09-30
+C10635,18/05/2026,West-Vlaanderen,41.0,Instagram,Classic,"€29,99",No,Yes,0,7.0,No,
+C10369,2024-08-27,Brussels,39.0,Facebook Ads,Classic,29.99,0,No,0,9.0,No,
+C10268,30/05/2024,Antwerpen,33.0,Influencer,Discovery,"€19,99",No,Yes,0,9.0,Yes,2025-10-16
+C10046,2026-03-06,West-Vlaanderen,35.0,Google Ads,Premium,"44,99",N,No,2,7.0,No,
+C10991,2025-11-20,Oost-Vlaanderen,35.0,Google Ads,Classic,"23,99",Y,No,1,8.0,No,
+C10876,2026-05-02,Antw.,40.0,Facebook Ads,Classic,23.99,Yes,No,1,8.0,No,
+C10773,04/04/2025,Namur,44.0,Instagram,Classic,29.99,No,Yes,6,1.0,Yes,2025-06-13
+C11219,16/07/2025,West-Vlaanderen,44.0,Influencer,Classic,29.99 EUR,no,Yes,0,6.0,Yes,2025-10-31
+C11126,10/10/2024,Antw.,28.0,Facebook Ads,Discovery,15.99,yes,Yes,0,8.0,Yes,2025-08-03
+C10004,2023-05-24,Vlaams Brabant,26.0,Facebook Ads,Discovery,"19,99",No,Yes,1,,Yes,2023-10-04
+C11595,13/05/2024,Limburg,37.0,Instagram,Classic,23.99,Y,Yes,0,,Yes,2024-05-23
+C11077,2026-04-09,Antwerpen,39.0,Referral,Premium,44.99,No,No,1,7.0,No,
+C10837,07/02/2024,Liège,27.0,Influencer,Classic,€ 23.99,Yes,No,4,7.0,No,
+C10681,2024-12-02,West-Vlaanderen,27.0, Facebook Ads,Classic,23.99,yes,Yes,1,,No,
+C11715,2025-07-19,Brussels,48.0,Organic,Classic,"€23,99",Yes,No,0,,Yes,2025-11-08
+C11148,2023-05-20,West-Vlaanderen,47.0,REFERRAL,Discovery,19.99,N,No,1,9.0,Yes,2024-07-15
+C10574,2024-01-04,Antwerpen,,Influencer,Discovery,19.99,no,No,0,9.0,Yes,2024-03-27
+C10050,2025-05-27,Vlaams-Brabant,28.0,Google Ads,Discovery,€ 19.99,No,Yes,0,,No,
+C10853,17/04/2025,Brussels,37.0,Google Ads,Classic,29.99,0,Yes,1,8.0,No,
+C11982,2024-04-01,Vlaams-Brabant,43.0,Referral,Classic,"€23,99",Yes,No,2,6.0,Yes,2024-12-06
+C11823,2024-03-10,Liège,24.0,Facebook Ads,Classic,23.99,Yes,Yes,1,7.0,Yes,2025-04-15
+C10833,2023-10-24,Liège,45.0,Google Ads,Discovery,15.99,Yes,No,3,6.0,Yes,2023-11-09
+C11115,2024-05-07,Oost-Vlaanderen,29.0,Facebook Ads,Discovery,15.99,Yes,Yes,0,6.0,Yes,2026-08-15
+C11166,2025-05-04,Antwerpen,42.0,Instagram,Discovery,19.99,N,Yes,0,10.0,Yes,2025-10-12
+C11906,2023-10-03,Liège,36.0,Instagram,Classic,23.99,Yes,Yes,0,8.0,Yes,2025-10-21
+C10971,2026-03-02,Antwerpen,35.0,Google Ads,Classic,"€29,99",No,Yes,0,,Yes,2026-04-29
+C10399,24/09/2024,West-Vlaanderen,36.0,Facebook Ads,Classic,"29,99",N,Yes,0,7.0,No,
+C10019,19/09/2023,Gent,36.0,Influencer,Classic,29.99,no,Yes,0,8.0,Yes,2025-10-11
+C10684,21/07/2023,Hainaut,29.0,Facebook Ads,Classic,29.99,0,No,1,5.0,Yes,2026-05-18
+C10035,20/04/2025,Antwerpen,57.0,Referral,Classic,29.99,No,No,0,9.0,No,
+C12311,2024-04-01,Antwerp,40.0,Google Ads,Classic,29.99,No,No,0,,No,
+C10524,20/07/2024,Vlaams Brabant,29.0,Referral,Classic,29.99,No,Yes,0,8.0,No,
+C10920,26/07/2023,Flemish Brabant,54.0,Google Ads,Classic,29.99,No,Yes,0,8.0,No,
+C11841,2024-11-28,West Vlaanderen,41.0,Organic,Premium,44.99,No,No,0,,No,
+C11890,2023-07-04,West-Vlaanderen,46.0,Instagram,Classic,"29,99",N,No,1,6.0,No,
+C10537,2025-12-17,Antwerpen,34.0,Google Ads,Classic,29.99 EUR,N,Yes,0,7.0,No,
+C11705,2025-05-19,Brussel,43.0,Influencer,Discovery,15.99,Yes,No,1,8.0,Yes,2026-04-24
+C12392,2024-02-27,Oost-Vlaanderen,45.0,Google Ads,Discovery,"19,99",No,Yes,1,7.0,No,
+C10245,2026-06-25,BXL,48.0,Influencer,Premium,35.99 EUR,Yes,No,4,,No,
+C10784,04/06/2026,Luik,46.0,Influencer,Premium,35.99,Yes,No,3,5.0,No,
+C11409,22/08/2024,Namur,18.0,Google Ads,Discovery,15.99,TRUE,No,0,8.0,Yes,2025-06-28
+C10154,19/04/2023,Brussels,28.0,Instagram,Premium,35.99,Yes,No,2,8.0,Yes,2024-12-27
+C11686,2024-04-11,Liège,30.0,Instagram,Discovery,19.99,No,Yes,1,8.0,Yes,2026-03-08
+C10625,19/10/2024,Vlaams-Brabant,29.0,Referral,Classic,"29,99",No,No,1,8.0,Yes,2026-08-15
+C12345,2023-09-20,Liège,25.0,Google Ads,Premium,35.99,Y,Yes,0,9.0,Yes,2024-08-25
+C11346,2025-11-30,Brussels,41.0,Influencer,Discovery,"19,99",No,No,4,5.0,Yes,2025-12-21
+C10569,2024-05-11,West Flanders,28.0,Influencer,Discovery,"€19,99",no,No,0,7.0,Yes,2024-07-08
+C11758,08/11/2024,Bruxelles,27.0, Instagram,Premium,,Yes,Yes,1,,No,
+C11816,2025-12-28,Oost-Vlaanderen,40.0,Facebook Ads,Discovery,19.99,0,Yes,1,,No,
+C12065,2026-02-06,Waals-Brabant,33.0,Influencer,Classic,29.99,0,No,0,7.0,No,
+C10127,2025-08-09,Antwerpen,34.0, Google Ads,Discovery,19.99,FALSE,Yes,0,,No,
+C10368,2025-06-01,Antwerpen,46.0,Organic,Discovery,"19,99",0,No,3,5.0,No,
+C12006,23/05/2025,Brussels,43.0,Instagram,Premium,"44,99",No,No,0,,No,
+C10980,2023-09-30,Oost Vlaanderen,32.0,Facebook Ads,Discovery,"19,99",No,Yes,1,6.0,Yes,2024-03-05
+C10190,2025-02-09,brussels,30.0,Organic,Premium,"€35,99",Yes,Yes,1,7.0,No,
+C11139,2025-09-14,Antwerpen,56.0,Instagram,Discovery,15.99,TRUE,Yes,1,,Yes,2025-10-24
+C10992,14/07/2024,Antw.,41.0,,Discovery,19.99,FALSE,No,1,8.0,No,
+C10699,2023-08-18,Vlaams-Brabant,38.0,Referral,Discovery,19.99,No,Yes,0,7.0,Yes,2024-03-31
+C10606,2025-03-20,Brussels,42.0,Google Ads,Discovery,19.99,No,Yes,0,,No,
+C10180,03/04/2023,West Vlaanderen,46.0,GOOGLE ADS,Discovery,"19,99",No,No,1,,No,
+C10301,2025-12-11,West-Vlaanderen,27.0,Influencer,Classic,"€23,99",Yes,Yes,1,10.0,Yes,2026-02-22
+C11060,2025-09-28,Limburg,33.0,Instagram,Discovery,15.99,Yes,No,2,8.0,No,
+C12303,2023-08-25,limburg,42.0, Organic,Classic,"€29,99",0,No,2,6.0,Yes,2024-04-18
+C12346,2025-05-08,Vlaams-Brabant,31.0,Organic,Classic,29.99,No,Yes,0,8.0,No,
+C11069,02/04/2024,East Flanders,52.0,Google Ads,Classic,"€29,99",N,No,2,,No,
+C11243,2026-04-17,Brussels,,Influencer,Classic,"23,99",Y,Yes,3,7.0,No,
+C10016,07/01/2023,Oost-Vlaanderen,49.0,Facebook_Ads,Discovery,15.99,1,No,0,9.0,Yes,2023-03-05
+C11528,2023-02-05,Brussels,,Facebook Ads,Classic,29.99,N,No,1,7.0,Yes,2024-12-15
+C10546,2025-08-30,hainaut ,24.0,Google Ads,Discovery,15.99,Yes,Yes,4,4.0,Yes,2026-03-12
+C10658,2025-04-24,Antwerpen,54.0,Google Ads,Discovery,€ 19.99,FALSE,Yes,3,8.0,No,
+C12202,2024-07-30,Namur,29.0,Instagram,Premium,"€44,99",no,Yes,0,,Yes,2026-07-11
+C12231,2024-08-23,Brabant wallon,34.0,Organic,Classic,29.99,No,No,1,7.0,Yes,2025-08-19
+C11504,2026-04-21,Limburg,45.0,Instagram,Premium,"35,99",yes,Yes,0,7.0,No,
+C10959,2024-12-25,Vlaams-Brabant,39.0,,Premium,44.99 EUR,N,Yes,3,,No,
+C10797,2024-10-26,Antwerpen,25.0,Referral,Classic,23.99,Y,Yes,0,9.0,Yes,2024-07-24
+C10225,2026-05-15,Brussels,39.0,Organic,Classic,€ 29.99,N,Yes,3,,No,
+C12074,2023-07-20,West-Vlaanderen,43.0,Referral,Discovery,"€19,99",No,No,0,8.0,No,
+C11799,2024-11-26,Brussels,43.0,Google Ads,Discovery,€ 15.99,Yes,Yes,2,,Yes,2026-01-17
+C10037,2024-01-15,Oost Vlaanderen,34.0,Google Ads,Classic,29.99,No,Yes,1,,No,
+C12085,2026-04-30,ANTWERPEN,18.0,Google_Ads,Discovery,19.99,N,Yes,1,9.0,No,
+C11693,2025-08-21,Antwerpen,37.0,Organic,Premium,44.99,no,No,2,,Yes,2026-08-07
+C11045,2024-03-12,West-Vlaanderen,35.0,Google Ads,Classic,23.99,TRUE,No,0,6.0,Yes,2026-09-03
+C10469,2024-08-18,Oost-Vlaanderen,37.0,Facebook Ads,Discovery,19.99 EUR,No,Yes,0,7.0,No,
+C10954,2023-05-18,Namur,43.0,Facebook Ads,Discovery,€ 15.99,Yes,No,0,10.0,Yes,2025-01-09
+C10977,2025-12-31,Hainaut,28.0,Referral,Classic,23.99 EUR,yes,Yes,0,6.0,No,
+C10639,2025-08-08,Flemish Brabant,38.0,Instagram,Premium,35.99,Yes,No,0,,No,
+C12266,2023-11-09,West-Vlaanderen,53.0,Instagram,Classic,23.99,Yes,No,1,7.0,No,
+C11218,2025-06-25,Brussels,31.0, Referral,Classic,29.99,No,No,0,7.0,No,
+C11158,17/08/2023,Gent,35.0,Organic,Classic,29.99 EUR,no,Yes,1,,Yes,2023-10-29
+C11415,2024-09-02,Oost-Vlaanderen,42.0, Google Ads,Classic,23.99,yes,Yes,1,7.0,No,
+C12211,2024-08-20,Vlaams-Brabant,24.0, Influencer,Classic,23.99,yes,Yes,1,6.0,Yes,2024-09-03
+C11527,2024-01-19,Brussels,30.0,Referral,Discovery,"19,99",N,No,1,7.0,No,
+C12384,2026-06-20,Oost-Vlaanderen,49.0,Influencer,Classic,23.99,1,Yes,0,7.0,No,
+C11300,2025-05-29,Brussels,49.0,instagram,Classic,29.99,No,No,0,8.0,No,
+C12339,2023-06-26,Hainaut,41.0,Influencer,Discovery,15.99,Yes,No,0,7.0,Yes,2024-08-03
+C11603,2024-12-14,Brussels,33.0,Instagram,Discovery,"15,99",Yes,No,1,,Yes,2026-09-02
+C10160,2023-04-17,Namen,48.0,Google Ads,Classic,23.99 EUR,yes,No,2,6.0,Yes,2026-06-26
+C11704,2024-07-28,Hainaut,37.0,Facebook Ads,Classic,"€29,99",No,No,0,6.0,Yes,2026-08-07
+C10956,14/02/2023,brussels,27.0,Organic,Discovery,,N,No,0,8.0,Yes,2025-03-07
+C12379,11/03/2026,Liège,42.0,Referral,Premium,"€44,99",No,Yes,3,6.0,No,
+C10877,31/05/2026,Hainaut,42.0,Referral,Classic,23.99,Y,No,1,,Yes,2026-08-25
+C11919,2023-01-15,Liège,19.0,Instagram,Discovery,15.99 EUR,TRUE,Yes,0,,Yes,2024-12-06
+C11884,2025-01-10,Oost-Vlaanderen,43.0,Instagram,Classic,"23,99",TRUE,Yes,2,8.0,Yes,2025-07-15
+C12200,2026-04-12,Brussels,33.0,Organic,Discovery,19.99,no,Yes,1,8.0,No,
+C10098,19/08/2025,BXL,26.0,Referral,Premium,44.99,no,Yes,1,8.0,No,
+C12309,2024-02-06,West-Vlaanderen,39.0,Organic,Classic,29.99,no,Yes,1,7.0,No,
+C10253,2024-02-14,Antwerpen,33.0,Instagram,Discovery,"19,99",No,No,0,10.0,Yes,2025-03-26
+C10103,2024-01-06,Liège,39.0,,Classic,29.99,FALSE,Yes,0,6.0,Yes,2025-01-24
+C11445,2025-01-09,Hainaut,41.0,Instagram,Discovery,19.99,N,Yes,0,9.0,Yes,2025-07-30
+C11443,2024-05-23,Oost-Vlaanderen,40.0,Organic,Premium,"€44,99",No,Yes,0,,Yes,2026-06-18
+C11648,2025-08-12,Bruxelles,32.0,Influencer,Classic,23.99,Yes,Yes,1,8.0,No,
+C10586,2025-08-31,Namur,31.0,google ads,Classic,29.99,N,No,1,,Yes,2025-11-08
+C10627,04/06/2026,Gent,18.0,Facebook Ads,Discovery,€ 19.99,N,Yes,0,,No,
+C11696,2026-05-20,Antwerpen,36.0,Facebook Ads,Classic,29.99,no,No,0,6.0,No,
+C12101,18/09/2025,Hainaut,18.0,Instagram,Classic,29.99,No,Yes,2,5.0,Yes,2025-12-01
+C12199,2026-03-28,Gent,29.0,Influencer,Classic,"23,99",Yes,No,0,,No,
+C10403,2023-07-08,Vlaams-Brabant,33.0,INSTAGRAM,Classic,"€29,99",No,Yes,0,,Yes,2024-11-16
+C11154,2023-04-12,Henegouwen,38.0,Referral,Classic,29.99,0,Yes,2,6.0,No,
+C11682,2026-04-04,Vlaams-Brabant,19.0,Instagram,Classic,29.99,No,Yes,0,8.0,No,
+C12056,2023-03-02,hainaut ,37.0,Referral,Premium,44.99,N,No,1,7.0,No,
+C12322,2023-01-25,Vlaams-Brabant,28.0,Instagram,Discovery,€ 19.99,No,Yes,1,6.0,Yes,2023-05-10
+C10452,2025-02-20,Brussel,41.0,instagram,Discovery,"€19,99",0,Yes,1,4.0,Yes,2026-03-02
+C11327,2026-01-12,Vlaams-Brabant,47.0,Facebook_Ads,Premium,44.99,No,Yes,0,9.0,No,
+C12049,2026-06-12,antwerpen ,32.0,Google Ads,Premium,44.99,No,Yes,1,9.0,No,
+C10880,16/09/2024,Limburg,20.0,Influencer,Classic,29.99,No,Yes,1,7.0,Yes,2026-07-03
+C12381,2026-06-03,Antwerpen,62.0,Facebook Ads,Classic,29.99,No,Yes,1,7.0,No,
+C10623,24/11/2025,West-Vlaanderen,31.0,REFERRAL,Discovery,19.99,no,No,1,7.0,No,
+C12261,2023-05-01,Antwerpen,40.0,Google Ads,Discovery,19.99,no,No,0,,No,
+C11787,28/04/2024,Antwerpen,37.0,Instagram,Discovery,"€19,99",FALSE,No,0,9.0,No,
+C10262,2024-10-11,Limburg,27.0,Facebook Ads,Classic,"€23,99",Y,Yes,1,5.0,No,
+C11634,2024-10-14,Brussels,35.0,Instagram,Classic,"€29,99",0,No,2,9.0,No,
+C11438,21/06/2026,Antwerpen,37.0,Google Ads,Classic,29.99,N,No,0,,No,
+C12198,06/02/2025,Oost-Vlaanderen,25.0,Influencer,Premium,44.99,No,Yes,1,8.0,No,
+C11969,2023-10-25,Antwerpen,,Google Ads,Discovery,"€15,99",Yes,No,2,5.0,No,
+C11802,2023-06-15,Oost-Vlaanderen,,Instagram,Discovery,15.99,yes,Yes,0,9.0,No,
+C10640,2024-12-11,Antwerpen,42.0,Google Ads,Classic,29.99,N,No,0,,No,
+C12312,2023-02-24,Antwerpen,40.0,Google Ads,Classic,"29,99",FALSE,Yes,1,7.0,No,
+C11959,06/01/2024,Antwerpen,22.0,Influencer,Premium,44.99,no,Yes,2,8.0,No,
+C10488,2023-12-02,Brussels,26.0,Google Ads,Classic,"€29,99",No,No,0,8.0,Yes,2024-04-17
+C11843,2026-03-12,Liège,38.0,Instagram,Premium,44.99,No,No,3,4.0,No,
+C11734,2025-06-20,Namur,23.0,Google_Ads,Classic,29.99,No,Yes,3,5.0,No,
+C10146,16/04/2025,West-Vlaanderen,33.0,Google Ads,Classic,"€29,99",N,Yes,1,9.0,No,
+C11534,2023-03-20,Antwerpen,0.0,Instagram,Discovery,€ 15.99,1,No,0,9.0,No,
+C11986,2025-08-20,Liège,51.0,Facebook Ads,Discovery,15.99,Yes,No,3,1.0,Yes,2025-08-27
+C11369,31/08/2025,Oost-Vlaanderen,64.0,Instagram,Classic,"29,99",No,No,3,7.0,No,
+C12396,2023-10-29,Vlaams-Brabant,56.0,Google Ads,Premium,44.99 EUR,No,Yes,0,7.0,No,
+C10659,2023-01-20,Brabant wallon,52.0,FACEBOOK ADS,Premium,35.99 EUR,1,No,2,8.0,Yes,2024-05-06
+C11794,2025-07-18,Antwerpen,44.0,Referral,Premium,44.99 EUR,No,Yes,0,10.0,No,
+C10186,2023-04-16,West-Vlaanderen,,Organic,Classic,"29,99",No,No,1,8.0,No,
+C11147,06/04/2026,Liège,25.0,Influencer,Premium,35.99,Yes,Yes,1,,Yes,2026-04-29
+C10608,26/01/2025,Brussels,33.0,Organic,Classic,29.99,No,No,2,5.0,No,
+C12191,03/03/2024,Antwerpen,34.0,Google Ads,Classic,"€29,99",no,No,1,,Yes,2026-01-20
+C11930,17/12/2025,Oost-Vlaanderen,41.0,Referral,Discovery,"€19,99",No,No,0,7.0,No,
+C10197,2023-02-16,Antwerpen,43.0,Instagram,Classic,29.99 EUR,FALSE,Yes,1,8.0,No,
+C10293,2023-10-21,Limburg,32.0,Instagram,Classic,23.99,Yes,Yes,0,,No,
+C10766,2025-03-17,Antwerp,19.0,Instagram,Discovery,"15,99",TRUE,No,1,7.0,Yes,2025-07-14
+C10400,2023-09-25,Gent,42.0,Referral,Discovery,"19,99",N,Yes,0,6.0,Yes,2025-10-05
+C10122,2025-08-18,East Flanders,35.0,Instagram,Premium,44.99,N,No,0,7.0,No,
+C10202,2025-07-06,Liège,35.0,Influencer,Discovery,15.99,Yes,No,2,,Yes,2025-07-27
+C10835,2025-11-01,Gent,47.0,Influencer,Discovery,19.99,No,No,1,6.0,No,
+C11439,05/01/2025,West-Vlaanderen,41.0,Referral,Classic,"€29,99",No,Yes,1,9.0,Yes,2025-04-30
+C11733,14/02/2025,Brabant Wallon,42.0,Referral,Premium,"35,99",1,Yes,0,8.0,No,
+C11695,2025-01-20,West Vlaanderen,37.0,Influencer,Classic,"€29,99",N,Yes,0,,Yes,2026-01-27
+C11707,2024-09-22,Brabant wallon,54.0,Referral,Premium,44.99,No,No,0,8.0,No,
+C12377,2024-09-10,Brussels,37.0,Facebook Ads,Premium,"€44,99",No,No,0,7.0,Yes,2025-06-18
+C11153,2024-09-04,Liège,35.0,Organic,Discovery,19.99,no,No,2,7.0,Yes,2025-12-20
+C11661,2024-07-12,Namur,31.0,Instagram,Premium,44.99,no,Yes,0,,Yes,2026-07-23
+C11759,2025-08-14,Liège,35.0,Organic,Discovery,19.99,No,Yes,1,6.0,Yes,2025-12-05
+C10854,21/12/2023,West-Vlaanderen,27.0,Instagram,Classic,"€23,99",Yes,Yes,0,8.0,No,
+C11589,2024-12-19,Antwerpen,45.0,Referral,Discovery,"€19,99",no,Yes,0,8.0,Yes,2026-05-13
+C12267,18/08/2024,Antwerpen,51.0,Referral,Classic,29.99,No,Yes,1,7.0,No,
+C10641,2024-08-14,Brussels,39.0,google ads,Classic,29.99,0,No,1,9.0,Yes,2026-03-28
+C10001,23/01/2023,West-Vlaanderen,28.0,Referral,Premium,44.99,FALSE,No,2,7.0,No,
+C12160,2024-06-21,Brussels,33.0,Google Ads,Premium,44.99,No,No,1,7.0,Yes,2026-04-09
+C10698,2024-08-13,Brussels,20.0,GOOGLE ADS,Classic,29.99,0,No,0,,No,
+C11636,2025-07-25,NAMUR,49.0,Instagram,Discovery,"19,99",FALSE,Yes,1,2.0,Yes,2025-08-02
+C11291,2024-06-14,Antwerp,38.0,Google Ads,Discovery,19.99,No,Yes,0,6.0,Yes,2024-07-18
+C12331,2025-10-29,Limburg,36.0,Influencer,Discovery,19.99 EUR,N,No,2,,Yes,2026-08-02
+C11520,2024-08-02,Oost-Vlaanderen,30.0,Organic,Premium,35.99,Yes,Yes,0,8.0,No,
+C11853,04/02/2025,Hainaut,52.0,Facebook Ads,Premium,€ 35.99,Yes,No,1,,No,
+C11136,2025-08-25,Vlaams-Brabant,38.0,ORGANIC,Premium,"€44,99",no,No,1,7.0,No,
+C12364,2025-05-23,Antwerpen,59.0,influencer,Discovery,19.99,no,Yes,0,,No,
+C11631,03/12/2025,Hainaut,47.0,google ads,Discovery,"€15,99",Yes,No,6,,Yes,2025-12-13
+C11998,2026-05-02,Antwerpen,42.0,Influencer,Classic,23.99,1,No,0,,Yes,2026-05-24
+C10663,01/02/2026,West-Vlaanderen,37.0,Google Ads,Premium,35.99,yes,Yes,1,50.0,No,
+C10683,06/04/2023,Hainaut,44.0,Instagram,Discovery,"€15,99",Yes,Yes,1,8.0,Yes,2026-08-24
+C11257,12/02/2023,Brussels,32.0,Referral,Classic,"29,99",No,No,0,7.0,No,
+C10317,2023-03-23,Vlaams Brabant,45.0, Organic,Classic,23.99,1,No,0,7.0,Yes,2023-04-06
+C10648,2026-01-14,Oost-Vlaanderen,34.0,Influencer,Classic,,N,No,1,,No,
+C11434,2026-02-24,Hainaut,46.0,Instagram,Discovery,"19,99",FALSE,No,1,,Yes,2026-05-20
+C11479,23/10/2023,hainaut ,, Instagram,Discovery,15.99 EUR,Yes,Yes,0,,Yes,2023-11-14
+C10709,2024-07-07,Liège,37.0,Google Ads,Discovery,19.99,0,No,0,9.0,Yes,2024-09-02
+C11282,2023-08-01,West Vlaanderen,36.0,Instagram,Discovery,15.99,Yes,No,0,10.0,No,
+C11768,2026-03-13,Brussels,44.0,Influencer,Classic,€ 23.99,yes,Yes,0,10.0,No,
+C10972,2026-05-05,Oost-Vlaanderen,24.0,Facebook Ads,Discovery,15.99,yes,Yes,1,,No,
+C11306,10/01/2026,Brussels,18.0,Google Ads,Classic,€ 29.99,No,Yes,2,,No,
+C11400,2025-07-07,Namur,48.0,Instagram,Discovery,,1,Yes,4,5.0,Yes,2025-10-02
+C11408,2024-11-08,West Flanders,31.0,,Premium,"44,99",N,No,1,,No,
+C12237,2023-03-19,Brabant Wallon,32.0,Influencer,Discovery,19.99,No,Yes,2,8.0,Yes,2025-12-09
+C11496,2023-05-17,Antwerpen,26.0,Instagram,Discovery,"€19,99",No,Yes,1,6.0,Yes,2025-01-20
+C12038,28/05/2026,Antwerp,34.0,Organic,Classic,29.99 EUR,No,No,0,8.0,Yes,2026-06-10
+C11529,2023-07-16,Vlaams-Brabant,25.0,Organic,Discovery,19.99,N,No,0,8.0,No,
+C11663,2023-10-11,Antwerpen,38.0,Facebook Ads,Classic,29.99,No,Yes,1,,Yes,2023-10-20
+C11354,2025-10-19,Brussels,21.0,facebook ads,Premium,35.99,TRUE,No,0,8.0,No,
+C12387,2025-03-22,Antw.,30.0,Instagram,Premium,35.99,Yes,No,0,4.0,No,
+C12155,2023-08-19,Antwerpen,39.0,Instagram,Classic,"€23,99",Yes,Yes,0,,Yes,2023-09-24
+C11643,2024-06-17,Henegouwen,41.0,Facebook Ads,Discovery,19.99,No,No,2,4.0,Yes,2025-10-06
+C11051,04/06/2025,Antwerpen,,Google Ads,Classic,23.99,1,No,1,8.0,No,
+C10795,21/10/2023,West-Vlaanderen,47.0,Google Ads,Classic,29.99,no,Yes,0,,Yes,2024-09-04
+C11597,2025-12-02,West-Vlaanderen,39.0,,Premium,35.99,Yes,Yes,2,5.0,No,
+C11819,2025-09-27,Flemish Brabant,37.0,Facebook Ads,Classic,"€23,99",Yes,Yes,1,8.0,No,
+C11722,2024-10-13,Limburg,34.0,Organic,Discovery,"19,99",No,Yes,0,6.0,Yes,2026-06-07
+C11183,01/02/2025,Namur,39.0,Facebook Ads,Discovery,15.99,TRUE,No,0,6.0,Yes,2025-02-17
+C11059,25/08/2024,NAMUR,37.0,Referral,Discovery,"€19,99",No,Yes,1,,Yes,2025-05-19
+C10540,09/09/2025,Brussels,51.0,Referral,Classic,29.99,No,No,1,,No,
+C11678,2024-04-28,Limburg,46.0,Organic,Premium,44.99,No,No,0,8.0,No,
+C12355,2024-12-23,Antwerp,19.0,Influencer,Discovery,15.99,Yes,No,0,,Yes,2025-02-18
+C11757,2023-04-13,antwerpen ,44.0,Referral,Classic,€ 29.99,no,Yes,2,,No,
+C11923,2025-03-13,West-Vlaanderen,36.0,Facebook Ads,Discovery,19.99,No,Yes,0,7.0,No,
+C10095,2025-07-25,Vlaams Brabant,30.0,Google Ads,Discovery,19.99,No,Yes,1,9.0,No,
+C11020,2024-07-20,Liège,36.0,Instagram,Premium,"35,99",1,No,2,,No,
+C10563,21/07/2025,Antwerpen,42.0,Instagram,Classic,23.99,TRUE,No,2,6.0,No,
+C10863,2023-02-23,Antwerpen,40.0,Google Ads,Classic,29.99,no,Yes,0,,Yes,2023-04-01
+C11484,2026-06-04,Vlaams-Brabant,34.0,Facebook Ads,Classic,"€23,99",Yes,No,0,,No,
+C11881,14/01/2024,Brussels,33.0,Facebook Ads,Discovery,19.99,No,Yes,1,9.0,Yes,2024-12-06
+C11038,2026-03-02,Antwerpen,28.0, Facebook Ads,Classic,"€29,99",No,Yes,0,8.0,No,
+C10206,01/03/2025,Oost-Vlaanderen,42.0,Organic,Premium,"44,99",no,No,0,7.0,Yes,2026-06-20
+C10392,2023-09-26,Antwerpen,26.0,Organic,Discovery,19.99,No,Yes,2,7.0,No,
+C10870,2023-07-19,Flemish Brabant,35.0,Facebook Ads,Classic,23.99 EUR,Yes,Yes,0,8.0,No,
+C10397,2025-07-19,Limburg,41.0,Facebook Ads,Classic,29.99,FALSE,No,1,,No,
+C12349,2025-05-19,Brussels,29.0,Referral,Discovery,15.99,Yes,Yes,0,,No,
+C11028,2023-03-27,Limburg,38.0,Organic,Discovery,"15,99",1,Yes,1,8.0,No,
+C11485,2025-07-30,Antwerpen,,Google Ads,Discovery,15.99,yes,Yes,0,8.0,No,
+C10960,2023-12-06,Bruxelles,27.0,Google Ads,Classic,"€29,99",N,No,0,7.0,No,
+C11570,2023-03-22,Flemish Brabant,47.0,Facebook Ads,Premium,"35,99",Yes,Yes,0,9.0,Yes,2025-10-17
+C11895,2026-05-05,Namen,27.0,Instagram,Classic,23.99,Y,No,4,4.0,Yes,2026-07-10
+C12146,2024-08-10,Namur,42.0,Organic,Premium,44.99,no,No,2,7.0,No,
+C10804,2025-09-29,Limburg,52.0,Influencer,Classic,29.99 EUR,N,Yes,0,7.0,No,
+C11751,21/06/2025,Vlaams-Brabant,54.0,Facebook Ads,Premium,€ 44.99,No,Yes,1,9.0,No,
+C10502,27/03/2025,hainaut ,40.0,Facebook Ads,Discovery,19.99,FALSE,No,0,5.0,No,
+C10779,2023-12-18,Vlaams-Brabant,41.0,Google Ads,Premium,44.99 EUR,No,Yes,1,4.0,No,
+C11863,2025-02-08,Limburg,38.0,Google Ads,Premium,"35,99",Yes,Yes,0,7.0,Yes,2025-11-27
+C10200,16/06/2024,Vlaams-Brabant,36.0,Google Ads,Premium,"44,99",No,Yes,0,7.0,No,
+C12182,2023-03-25,Antwerpen,26.0,Influencer,Discovery,19.99 EUR,FALSE,Yes,0,,Yes,2026-09-30
+C12088,07/04/2025,Brussels,46.0,ORGANIC,Premium,€ 44.99,N,Yes,1,7.0,No,
+C12278,2024-08-05,Brussels,32.0,Instagram,Premium,44.99,N,Yes,0,8.0,No,
+C11796,2024-09-05,Liège,39.0,Facebook Ads,Classic,29.99 EUR,No,Yes,2,7.0,Yes,2025-08-13
+C10378,2025-10-08,Vlaams-Brabant,38.0,,Discovery,15.99,TRUE,No,0,9.0,No,
+C12336,2024-01-25,Liège,37.0,Facebook Ads,Discovery,19.99,No,Yes,0,6.0,No,
+C10418,2023-07-21,Brussels,35.0,FACEBOOK ADS,Discovery,15.99,Yes,Yes,0,7.0,No,
+C11698,2024-10-26,Oost-Vlaanderen,35.0,Google Ads,Classic,29.99,no,Yes,0,,Yes,2026-03-11
+C10391,26/07/2023,Limburg,44.0,Google Ads,Classic,29.99,0,Yes,0,8.0,Yes,2025-12-19
+C11522,2025-08-12,Antwerpen,31.0,ORGANIC,Classic,29.99,No,Yes,1,,No,
+C11162,23/10/2023,Bruxelles,51.0, Organic,Discovery,15.99 EUR,Yes,No,0,7.0,No,
+C11495,2025-10-06,liège,58.0, Instagram,Classic,23.99,yes,No,1,6.0,Yes,2026-07-23
+C12027,16/02/2025,Vlaams-Brabant,35.0,Facebook Ads,Premium,44.99,0,Yes,1,,Yes,2025-03-12
+C11152,2025-12-30,Bruxelles,35.0,Facebook Ads,Classic,"€23,99",yes,Yes,1,,Yes,2026-03-10
+C11367,2023-06-11,Hainaut,46.0,Influencer,Classic,29.99 EUR,FALSE,Yes,1,5.0,Yes,2026-06-19
+C10064,2025-10-16,Antwerpen,34.0,Facebook Ads,Classic,"29,99",N,Yes,1,8.0,No,
+C12062,2025-08-26,Brussels,41.0,Facebook Ads,Classic,"€23,99",yes,Yes,2,7.0,No,
+C11180,2025-10-22,Vlaams-Brabant,37.0,Referral,Discovery,"15,99",Yes,No,1,,No,
+C10492,2026-02-06,West-Vlaanderen,40.0,Facebook Ads,Discovery,"€19,99",No,No,1,7.0,Yes,2026-04-21
+C10379,2026-02-06,Brussels,44.0,Facebook Ads,Discovery,19.99,0,Yes,0,8.0,Yes,2026-05-13
+C12235,01/02/2023,Oost-Vlaanderen,43.0,Influencer,Classic,29.99,FALSE,No,0,7.0,No,
+C10763,2023-08-14,Vlaams-Brabant,25.0,Organic,Discovery,"€19,99",0,Yes,1,7.0,No,
+C12264,2025-05-31,LIMBURG,42.0,Instagram,Premium,35.99,Y,Yes,0,7.0,Yes,2025-11-24
+C10791,2023-08-13,Brussels,31.0,FACEBOOK ADS,Premium,44.99,0,Yes,0,10.0,No,
+C11076,2024-04-23,West-Vlaanderen,32.0,Influencer,Classic,29.99,N,No,0,,Yes,2024-06-29
+C10878,25/03/2025,Antwerpen,35.0,GOOGLE ADS,Classic,"29,99",No,Yes,0,,No,
+C10337,2025-06-12,Limburg,,Google Ads,Discovery,19.99,FALSE,Yes,0,8.0,No,
+C12343,2023-03-22,antwerpen ,44.0,Influencer,Premium,44.99,No,Yes,0,,Yes,2025-06-07
+C11016,29/09/2024,Antwerpen,52.0,Influencer,Discovery,€ 19.99,0,Yes,2,,Yes,2026-03-11
+C11275,2024-01-14,Vlaams-Brabant,32.0,Google Ads,Classic,29.99,0,Yes,0,8.0,No,
+C10455,2026-06-23,Limburg,3.0, Influencer,Premium,44.99,No,No,1,9.0,No,
+C10815,21/05/2026,,49.0,Organic,Classic,"23,99",1,Yes,0,7.0,No,
+C12317,2026-01-12,Antwerpen,56.0,Google Ads,Classic,"€29,99",No,Yes,0,9.0,No,
+C10995,2023-10-11,Vlaams Brabant,47.0,Instagram,Classic,"23,99",Yes,Yes,0,6.0,No,
+C11981,2023-12-22,Brussels,40.0,Instagram,Discovery,15.99,Yes,No,2,8.0,Yes,2023-10-05
+C10201,2025-07-02,East Flanders,40.0,Referral,Classic,29.99,N,No,3,6.0,No,
+C10161,2024-04-16,Brussels,36.0,Facebook Ads,Classic,23.99,Yes,No,0,,No,
+C11579,2025-04-27,,20.0,influencer,Discovery,15.99,TRUE,No,0,100.0,No,
+C10702,2024-09-07,Liège,25.0,Instagram,Classic,23.99 EUR,Yes,No,0,6.0,No,
+C11500,2023-08-01,Oost-Vlaanderen,41.0,Instagram,Classic,,No,Yes,1,5.0,No,
+C11129,2024-03-08,West-Vlaanderen,45.0,Influencer,Discovery,"19,99",no,No,0,8.0,Yes,2025-01-21
+C11021,2024-11-20,Vlaams-Brabant,34.0,Instagram,Classic,"29,99",FALSE,No,2,8.0,No,
+C11585,2025-07-12,Liège,999.0,Instagram,Discovery,"19,99",No,Yes,3,6.0,Yes,2025-09-24
+C11955,22/01/2023,Antwerpen,999.0,Instagram,Premium,"€35,99",TRUE,No,0,8.0,Yes,2023-03-19
+C12253,2026-04-29,West-Vlaanderen,,Facebook Ads,Discovery,"€15,99",Yes,No,0,9.0,No,
+C10034,2026-03-02,NAMUR,61.0,Organic,Classic,"23,99",Yes,Yes,2,6.0,No,
+C10775,29/12/2025,Brabant wallon,28.0,Referral,Classic,"29,99",No,Yes,2,,No,
+C11478,10/06/2025,Antw.,18.0,Facebook Ads,Classic,"23,99",TRUE,No,2,9.0,No,
+C11390,2024-01-30,brussels,57.0,,Discovery,"€15,99",1,No,1,,Yes,2024-03-09
+C12139,2025-01-05,Oost-Vlaanderen,41.0,Influencer,Discovery,"19,99",no,No,1,6.0,Yes,2026-06-29
+C11363,04/06/2025,Henegouwen,50.0,Instagram,Discovery,15.99,yes,Yes,1,4.0,No,
+C12041,24/07/2024,West Flanders,34.0,Facebook Ads,Classic,23.99,Yes,No,1,,No,
+C10241,2026-06-05,West-Vlaanderen,46.0,Referral,Discovery,19.99,No,Yes,0,9.0,No,
+C12061,15/06/2026,Brussel,46.0,Google Ads,Discovery,19.99,N,Yes,0,8.0,No,
+C12363,2023-07-04,Namur,60.0,Organic,Classic,"29,99",No,No,2,9.0,Yes,2025-10-24
+C10600,19/06/2025,Vlaams-Brabant,39.0,influencer,Discovery,€ 19.99,No,Yes,0,10.0,Yes,2026-04-02
+C11297,2025-10-12,Antwerp,52.0,Instagram,Classic,29.99,N,No,1,,No,
+C12214,2023-02-09,Vlaams-Brabant,29.0,Influencer,Premium,"44,99",No,Yes,1,,No,
+C12068,2025-08-28,Liège,49.0,Influencer,Classic,"€23,99",Y,Yes,1,8.0,Yes,2025-11-01
+C10646,2025-06-23,Liège,45.0,Organic,Classic,"€29,99",0,Yes,3,5.0,Yes,2025-10-16
+C11528,2023-02-05,Brussels,,Facebook Ads,Classic,29.99,N,No,1,7.0,Yes,2024-12-15
+C11267,2024-04-10,Limburg,19.0,Instagram,Classic,"23,99",Yes,No,0,9.0,No,
+C11899,2025-08-19,Antwerp,42.0,instagram,Classic,"23,99",yes,Yes,1,,No,
+C10562,2023-11-24,Henegouwen,46.0,Facebook Ads,Discovery,15.99,Yes,Yes,3,,Yes,2025-11-03
+C10189,20/11/2025,hainaut ,26.0,Influencer,Discovery,19.99,No,Yes,3,4.0,Yes,2026-08-07
+C11806,2025-04-10,Antwerpen,38.0,Referral,Discovery,€ 19.99,No,No,1,9.0,No,
+C10975,2025-03-15,Brussels,43.0,Google Ads,Discovery,"19,99",No,Yes,1,8.0,No,
+C12047,2023-06-01,West Flanders,40.0, Facebook Ads,Classic,23.99 EUR,Y,Yes,1,9.0,Yes,2026-03-18
+C11082,18/10/2024,West-Vlaanderen,31.0,Google Ads,Discovery,"€15,99",TRUE,Yes,1,6.0,No,
+C10474,06/02/2024,Vlaams-Brabant,,Google Ads,Discovery,15.99,Yes,Yes,0,10.0,No,
+C10747,2026-05-04,Limburg,49.0, Facebook Ads,Premium,35.99,Yes,No,0,,No,
+C12300,2024-07-31,Hainaut,25.0,Google Ads,Classic,"29,99",N,Yes,0,6.0,Yes,2025-07-08
+C10021,2024-08-22,Hainaut,55.0,Google Ads,Classic,23.99,yes,Yes,2,9.0,Yes,2025-07-15
+C10459,2023-01-03,West-Vlaanderen,62.0,Facebook Ads,Discovery,"€15,99",TRUE,Yes,0,8.0,No,
+C11184,2024-03-15,limburg,51.0,instagram,Discovery,"€19,99",No,Yes,1,5.0,No,
+C12324,26/06/2026,Vlaams-Brabant,48.0,Google Ads,Discovery,19.99,No,No,2,8.0,No,
+C10955,2023-02-18,Limburg,34.0,Organic,Discovery,"€19,99",No,Yes,1,9.0,Yes,2025-04-24
+C11215,2026-03-05,Antwerpen,34.0,Facebook Ads,Premium,35.99,yes,No,0,9.0,No,
+C11515,19/02/2026,West-Vlaanderen,48.0,Influencer,Classic,23.99,yes,Yes,1,7.0,Yes,2026-04-09
+C12391,2023-10-03,Hainaut,18.0,Instagram,Discovery,15.99 EUR,Y,No,0,5.0,Yes,2024-05-15
+C10769,2025-10-18,Oost-Vlaanderen,21.0,Instagram,Discovery,"15,99",TRUE,Yes,3,5.0,No,
+C11685,2024-07-20,Antwerpen,18.0,Instagram,Classic,29.99,No,Yes,0,9.0,No,
+C10130,06/11/2025,Henegouwen,51.0, Referral,Classic,"29,99",no,Yes,3,4.0,No,
+C12135,2023-10-13,Namur,43.0,,Discovery,19.99,No,No,0,7.0,Yes,2025-06-26
+C11482,2024-11-13,Vlaams-Brabant,44.0,Referral,Discovery,"€19,99",No,Yes,0,9.0,No,
+C10330,02/12/2025,Oost-Vlaanderen,45.0,Instagram,Discovery,15.99,Yes,No,1,8.0,No,
+C11238,2025-12-06,BXL,18.0,Google Ads,Classic,"29,99",FALSE,Yes,0,8.0,No,
+C10466,2025-01-30,Liège,35.0,Instagram,Classic,23.99 EUR,TRUE,Yes,2,,No,
+C12169,2025-06-30,Vlaams Brabant,20.0,Instagram,Classic,23.99,Yes,No,1,8.0,No,
+C11638,2024-10-21,Oost Vlaanderen,40.0,Facebook Ads,Premium,35.99,TRUE,Yes,0,7.0,No,
+C11095,2024-01-01,Liège,27.0, Instagram,Classic,23.99,Yes,No,1,9.0,Yes,2026-05-26
+C11130,2026-05-25,Oost-Vlaanderen,36.0,Influencer,Discovery,"19,99",N,Yes,0,,No,
+C11294,31/01/2025,Antwerpen,25.0,Facebook Ads,Discovery,19.99,N,Yes,0,9.0,No,
+C10860,2024-05-28,West-Vlaanderen,42.0,Influencer,Premium,35.99,Y,No,0,8.0,Yes,2024-06-01
